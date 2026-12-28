@@ -194,4 +194,173 @@ D Seizure, deficit or fracture signs? | Yes | CT within 1 hour | No
 D Vomited 2 or more times? | Yes | CT within 1 hour | No
 D Taking an anticoagulant? | Yes | CT within 8 hours | No
 E Home with written advice and someone to watch
+@acs-med Chest pain with a changed ECG
+S Aspirin 300 mg, ECG within 10 minutes
+D ST elevation? | No | Troponin and risk score. Angiography within 2 to 48 hours by risk. | Yes
+D PCI possible in 120 minutes? | Yes | Primary PCI | No
+D Any reason not to thrombolyse? | Yes | Transfer for PCI now | No
+B Fibrinolysis within 30 minutes, then transfer
+D ST down by half at 60 to 90 min? | No | Rescue PCI | Yes
+E Angiography within 2 to 24 hours
+@htn-med Pressure above 180/120
+S Repeat the reading with the right cuff
+D New organ damage? | No | Tablets. Review in days. | Yes
+D Aortic dissection? | Yes | Esmolol: systolic 120, pulse under 60 | No
+D Ischaemic stroke? | Yes | Treat above 220/120, or 185/110 if thrombolysing | No
+E ICU: lower by up to 25% in the first hour
+@af-med Fast heart with a pulse
+S Pulse above 150, ECG running
+D Low pressure or chest pain? | Yes | Synchronised shock | No
+D QRS wide? | Yes | Regular: treat as VT, amiodarone. Irregular: ask an expert. | No
+D Rhythm regular? | No | Likely AF: control rate, think of stroke | Yes
+B Modified Valsalva, then adenosine 6 mg, 12 mg
+E Not settled: beta blocker or diltiazem
+@arrest Cardiac arrest
+S Start compressions, attach the defibrillator
+D VF or pulseless VT? | No | Adrenaline now, then every 3 to 5 minutes. No shock. | Yes
+B Shock, then CPR for 2 minutes
+D Still VF after shock 2? | No | Check pulse and care after arrest | Yes
+B Adrenaline 1 mg every 3 to 5 minutes
+D Still VF after shock 3? | No | Check pulse and care after arrest | Yes
+E Amiodarone 300 mg. Treat the five H and five T.
+@pneum-med Where should pneumonia be treated?
+S Count CURB-65
+D Score 0 or 1? | Yes | Home: amoxicillin or doxycycline | No
+D Score 2? | Yes | Ward: beta-lactam with macrolide | No
+D Shock or needs a ventilator? | No | Ward with close watch, think of ICU | Yes
+E ICU: beta-lactam with macrolide, add cover by risk
+@pe-med Is it a pulmonary embolism?
+S Breathless, no clear cause
+D Pressure low? | Yes | Urgent echo or CT, then thrombolysis | No
+D High chance (Wells above 4)? | Yes | CT angiography. Start treatment while waiting. | No
+D D-dimer raised? | No | Embolism ruled out | Yes
+D Clot on CT angiography? | No | Look for another cause | Yes
+E DOAC for at least 3 months
+@pleura One-sided pleural fluid
+S Aspirate under ultrasound
+D Pus, or pH below 7.2? | Yes | Chest drain and antibiotics | No
+D Exudate by Light criteria? | No | Treat heart, liver or kidney | Yes
+D ADA over 40, lymphocytes? | Yes | Treat as tuberculosis | No
+D Cancer cells found? | Yes | Stage. Drain or pleurodesis. | No
+E CT, then pleural biopsy
+@aki-med Creatinine has risen
+S Check potassium, ECG and drugs
+D Urgent AEIOU sign? | Yes | Dialysis | No
+D Swollen kidney on ultrasound? | Yes | Relieve the block | No
+D Dry, sodium excretion under 1%? | Yes | Fluids | No
+D Red cell casts? | Yes | Glomerulonephritis: antibodies, biopsy | No
+D White cells, rash, new drug? | Yes | Interstitial nephritis: stop the drug | No
+E Tubular necrosis: support and wait
+@acid-base Metabolic acidosis
+S pH low, bicarbonate low
+D Anion gap above 12? | No | Diarrhoea or renal tubular acidosis | Yes
+D Ketones high? | Yes | Diabetes, alcohol, starvation | No
+D Lactate high? | Yes | Shock, sepsis, metformin | No
+D Kidneys failing? | Yes | Uraemia | No
+D Osmolar gap above 10? | Yes | Methanol or ethylene glycol: fomepizole | No
+E Check salicylate and paracetamol
+@sodium-med Sodium below 135
+S Exclude high glucose and false low values
+D Fits or coma? | Yes | 3% saline 100 to 150 mL now | No
+D Urine osmolality under 100? | Yes | Too much water, beer, poor diet | No
+D Patient dry? | Yes | Normal saline. Find the loss. | No
+D Swollen? | Yes | Heart, liver or kidney: limit water, diuretic | No
+D Cortisol and thyroid normal? | No | Replace the hormone | Yes
+E SIADH: limit water, find the cause
+@gi-bleed Vomiting blood
+S Two wide drips, blood group, airway
+D Signs of cirrhosis? | Yes | Terlipressin or octreotide, ceftriaxone, banding within 12 hours | No
+D Glasgow-Blatchford 0 or 1? | Yes | Home, with early clinic | No
+B Endoscopy within 24 hours
+D Forrest 1a, 1b or 2a? | No | PPI tablets, feed, home early | Yes
+B Clip or heat with adrenaline, PPI for 72 hours
+E Bleeds again: repeat scope, then embolise or operate
+@cirr-med Tap of new ascites
+S Aspirate before antibiotics
+D Neutrophils 250 or more? | Yes | Ceftriaxone with albumin | No
+D Albumin gradient 1.1 or more? | No | Tuberculosis, cancer, pancreas, nephrotic | Yes
+D Fluid protein above 2.5? | Yes | Heart failure or Budd-Chiari | No
+E Cirrhosis: salt limit, spironolactone, furosemide
+@thyroid-med TSH is low
+S Measure free T4 and T3
+D Both normal? | Yes | Subclinical: repeat, treat if high risk | No
+D Eye signs or receptor antibody? | Yes | Graves disease | No
+D Uptake high? | No | Thyroiditis or thyroxine tablets | Yes
+E Toxic nodule or goitre: radioiodine or surgery
+@adrenal-med Is it Cushing syndrome?
+S Exclude steroid drugs
+D Screening tests abnormal? | No | Unlikely. Repeat if signs grow. | Yes
+D ACTH low? | Yes | CT of the adrenals | No
+D Pituitary tumour 10 mm or more? | Yes | Cushing disease: surgery | No
+D Petrosal sinus shows a step? | Yes | Cushing disease: surgery | No
+E Ectopic ACTH: scan chest and abdomen
+@calcium-med Calcium is high
+S Correct for albumin, repeat
+D Above 14, or confused? | Yes | Saline, calcitonin, zoledronic acid | No
+D PTH low? | Yes | Cancer, vitamin D, sarcoid, drugs | No
+D Urine calcium very low? | Yes | Family type (FHH): no surgery | No
+E Primary hyperparathyroidism: scan, consider surgery
+@stroke-med Sudden weakness of one side
+S Glucose, time last well, plain CT
+D Bleed on CT? | Yes | Systolic about 140, reverse clotting drugs | No
+D Within 4.5 hours, no bar? | Yes | Tenecteplase or alteplase, then go on | No
+D Large artery blocked? | Yes | Thrombectomy, up to 24 hours if suitable | No
+E Aspirin, stroke unit, swallow test, find the cause
+@headache-med Headache in the emergency room
+S Ask how fast it came
+D Worst within a minute? | Yes | CT. If late and normal, lumbar puncture. | No
+D Fever and stiff neck? | Yes | Treat for meningitis now | No
+D Over 50, jaw pain, high ESR? | Yes | Steroid now, biopsy after | No
+D Swollen discs or focal signs? | Yes | Scan with venogram | No
+E Migraine, cluster or tension: treat by pattern
+@seizure-med The fit has not stopped
+S Airway, oxygen, glucose, thiamine
+D Still fitting at 5 minutes? | No | Look for the cause | Yes
+B Lorazepam 4 mg by vein, repeat once
+D Still fitting at 20 minutes? | No | Start a long-term drug if needed | Yes
+B Levetiracetam, valproate or fosphenytoin
+D Still fitting at 40 minutes? | No | Monitor, EEG | Yes
+E Anaesthetic, ventilator, EEG
+@mening-med Fever with stiff neck
+S Blood cultures
+D Fits, coma or focal signs? | Yes | Antibiotics and steroid, CT, then tap | No
+B Lumbar puncture, then drugs at once
+D Neutrophils, low sugar? | Yes | Bacterial: go on with antibiotics | No
+D Lymphocytes, low sugar? | Yes | Tuberculosis or cryptococcus | No
+D Odd behaviour or fits? | Yes | Acyclovir, HSV PCR | No
+E Viral meningitis: support
+@gbs-mg Weak in all limbs
+S Measure vital capacity
+D Below 20 mL/kg? | Yes | ICU, plan intubation | No
+D Sensory level or toes up? | Yes | Cord: MRI of the whole spine now | No
+D Reflexes lost? | Yes | Guillain-Barre: IVIG or plasma exchange | No
+D Tires, drooping lids? | Yes | Myasthenia, botulism or snake bite | No
+E Muscle: potassium, CK, thyroid
+@ra-spa One hot swollen joint
+S Aspirate before antibiotics
+D Germs, or cells over 50,000? | Yes | Wash out, antibiotics by vein | No
+D Needle crystals? | Yes | Gout: colchicine, NSAID or steroid | No
+D Rhomboid crystals? | Yes | Pseudogout: check iron, calcium, magnesium | No
+D Blood in the joint? | Yes | Injury or clotting disorder | No
+E Reactive or early inflammatory arthritis
+@sepsis-med Low pressure: which shock?
+S Feel the hands, look at the neck veins
+D Warm hands? | Yes | Sepsis, anaphylaxis, spinal injury | No
+D Neck veins flat? | Yes | Blood or fluid loss: fill, stop the leak | No
+D Lungs full of fluid? | Yes | Heart: ECG, echo, open the artery | No
+D One side of chest silent? | Yes | Tension pneumothorax: decompress | No
+E Tamponade or lung embolism: echo now
+@fever-med Fever for five days in the monsoon
+S Malaria smear and rapid test, blood count
+D Malaria positive? | Yes | Treat by species and severity | No
+D Black scab? | Yes | Scrub typhus: doxycycline | No
+D Red eyes, jaundice, calf pain? | Yes | Leptospirosis: penicillin or ceftriaxone | No
+D Low platelets, rash? | Yes | Dengue: watch haematocrit and warning signs | No
+E Blood culture for enteric fever; consider doxycycline
+@poison-med Snake bite
+S Reassure, immobilise, 20-minute clotting test
+D Drooping lids, weak breath? | Yes | Antivenom, neostigmine with atropine, ventilator | No
+D Blood does not clot? | Yes | Antivenom 10 vials, test again in 6 hours | No
+D Swelling spreading fast? | Yes | Antivenom, no tight band | No
+E No antivenom. Watch for 24 hours.
 `.trim().split('\n').forEach(l=>{const k=l[0],x=l.slice(l[0]==='@'?1:2).trim();if(k==='@'){const i=x.indexOf(' ');(o[x.slice(0,i)]=o[x.slice(0,i)]||[]).push(c={t:x.slice(i+1),n:[]})}else c.n.push([k,...x.split(' | ')])});return o})();

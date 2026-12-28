@@ -16,7 +16,7 @@ Opening `index.html` directly from a folder also works, without the offline and 
 - After changing any file, change `V` in `sw.js` so phones pick up the new version.
 
 ## Files
-- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
+- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
 - `js/plates.js`, `img/`: atlas plates and hidden-label positions
 - `js/memory.js`: revision schedule (FSRS) and exam formats
 - `js/practice.js`: rule-based questions and answer marking
