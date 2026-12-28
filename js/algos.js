@@ -363,4 +363,161 @@ D Drooping lids, weak breath? | Yes | Antivenom, neostigmine with atropine, vent
 D Blood does not clot? | Yes | Antivenom 10 vials, test again in 6 hours | No
 D Swelling spreading fast? | Yes | Antivenom, no tight band | No
 E No antivenom. Watch for 24 hours.
+@wound-sx Close the wound or leave it open?
+S Wash well, remove dead tissue
+D Bite, dirt, pus or old wound? | Yes | Leave open. Close in 3 to 5 days if clean. | No
+D Skin lost, edges do not meet? | Yes | Graft or flap | No
+E Close in layers. Check tetanus cover.
+@periop-sx Fever after an operation
+S Look at the patient, chart and all lines
+D First 48 hours? | Yes | Lung: breathing exercises. Wound red and very painful? Think of streptococcus. | No
+D Bowel join, fast pulse? | Yes | CT for a leak today | No
+D Calf swollen, or breathless? | Yes | Scan for a clot | No
+D Wound red or wet? | Yes | Open it, send pus | No
+E Urine, blood cultures, line site, then CT for a deep abscess
+@trauma-sx Shock after injury
+S xABC, two wide drips, call for blood
+D Bleeding you can see? | Yes | Press, pack, tourniquet | No
+D Silent side of the chest? | Yes | Decompress, chest tube | No
+D Pelvis unstable? | Yes | Binder, then embolise or pack | No
+D FAST shows fluid? | Yes | Laparotomy | No
+E Look at long bones, heart, spinal cord
+@chest-tr Chest injury with trouble breathing
+S Oxygen, look, feel, listen
+D Hole that sucks air? | Yes | Dressing on three sides, tube elsewhere | No
+D Silent and resonant, low BP? | Yes | Tension: decompress now | No
+D Silent and dull? | Yes | Blood: chest tube. Over 1,500 mL: theatre. | No
+D Neck veins full, lungs clear? | Yes | Tamponade: open or drain | No
+E Flail chest: pain block, oxygen, ventilate if tiring
+@abdo-tr Blunt injury of the belly
+S Primary survey, FAST
+D Pressure stays low? | Yes | FAST positive: laparotomy. Negative: look elsewhere. | No
+D Rigid belly or free air? | Yes | Laparotomy | No
+B CT with contrast
+D Contrast leaking from organ? | Yes | Embolise | No
+E High care bed, repeat examination and Hb
+@head-tr Severe head injury
+S Airway, oxygen, systolic above 100 to 110, CT
+D Large clot with shift? | Yes | Remove it now | No
+D GCS 8 or less, scan abnormal? | No | Watch, scan again if worse | Yes
+B Measure the pressure. Head up, sedation, normal CO2.
+D Still above 22 mmHg? | No | Continue | Yes
+E Mannitol or 3% saline, drain CSF, then remove bone
+@breast-ben A lump in the breast
+S Examine both breasts and armpits
+D Under 40? | No | Mammogram and ultrasound | Yes
+B Ultrasound
+D Simple cyst? | Yes | Leave it, or aspirate if painful | No
+B Core biopsy
+D All three tests benign? | Yes | Reassure or remove by wish | No
+E Remove it, or treat as cancer
+@breast-ca Which treatment first?
+S Core biopsy with ER, PR, HER2
+D Spread to other organs? | Yes | Drugs for life, chosen by receptors | No
+D Inflamed, fixed or large? | Yes | Chemotherapy first | No
+D HER2 or triple negative, over 2 cm? | Yes | Drugs first, then surgery | No
+D Can the breast be kept? | Yes | Lumpectomy, sentinel node, radiotherapy | No
+E Mastectomy with sentinel node, rebuild if she wishes
+@thyroid-sx Noisy breathing after thyroidectomy
+S Sit up, oxygen, call the surgeon
+D Neck tense and swollen? | Yes | Open the wound at the bedside | No
+D Cords still near midline? | Yes | Both nerves: tube, then tracheostomy | No
+D Tingling, spasm? | Yes | Calcium gluconate by vein | No
+E Soft airway after a large goitre: tube
+@oeso-sx Trouble in swallowing
+S Endoscopy for every new case
+D Growth or narrowing seen? | Yes | Biopsy. Cancer: stage. Benign: dilate, PPI. | No
+D Rings, allergy history? | Yes | Biopsy for eosinophils | No
+B High-resolution manometry
+D Sphincter will not relax? | Yes | Achalasia: myotomy, POEM or balloon | No
+E Spasm or weak movement: treat reflux, calcium blocker
+@obstruct Blocked bowel
+S Drip, stomach tube, catheter, look at the groins
+D Constant pain, fever, lactate? | Yes | Theatre now | No
+D Hernia that is stuck? | Yes | Repair today | No
+D Large bowel on the scan? | Yes | Volvulus: untwist. Cancer: stent or operate. | No
+D Contrast in colon by 24 hours? | Yes | Feed and go home | No
+E Operate for adhesions
+@append Pain in the right lower side
+S Pregnancy test in women, Alvarado score
+D Score 4 or less? | Yes | Look for another cause, review | No
+D Lump or abscess? | Yes | Antibiotics, drain pus | No
+D Score 7 or more, typical? | Yes | Keyhole removal | No
+D Scan shows appendicitis? | Yes | Keyhole removal | No
+E Watch and examine again in 12 hours
+@hernia-sx Lump in the groin
+S Examine standing and lying
+D Tense, tender, does not go back? | Yes | Emergency surgery | No
+D Below and outside the tubercle? | Yes | Femoral: repair soon | No
+D Child? | Yes | Tie the sac, no mesh | No
+D Causes trouble? | No | A man may wait and watch | Yes
+E Mesh repair, open or keyhole
+@anorectal Bleeding from the anus
+S Ask about pain, age, change of habit
+D Over 40 to 45, or warning signs? | Yes | Colonoscopy | No
+D Sharp pain on passing stool? | Yes | Fissure: fibre, diltiazem | No
+D Mucus, loose stool with blood? | Yes | Sigmoidoscopy for colitis | No
+D Piles that stay out? | Yes | Haemorrhoidectomy | No
+E Fibre, then rubber bands
+@liver-sx Lump in the liver
+S Ultrasound, then CT or MRI with contrast
+D Fever and fluid? | Yes | Abscess: amoebic test, metronidazole, drain by size | No
+D Cyst with inner walls? | Yes | Hydatid: albendazole first | No
+D Cirrhosis? | Yes | Bright then washout: liver cancer | No
+D Cancer elsewhere? | Yes | Likely spread | No
+E Haemangioma, FNH or adenoma: tell apart by MRI
+@panc-sx Yellow with pale stool
+S Liver tests, ultrasound of the ducts
+D Fever, pain, jaundice? | Yes | Antibiotics, urgent ERCP | No
+D Stone in the duct? | Yes | ERCP, then remove the gallbladder | No
+B CT of the pancreas
+D Vessels clear, no spread? | Yes | Whipple operation | No
+E Biopsy, stent, chemotherapy
+@limb-sx Sudden cold leg
+S Heparin by vein, pain relief
+D Fixed, stiff, no Doppler sound? | Yes | Dead limb: amputate | No
+D Weak, numb past the toes? | Yes | Theatre now, then fasciotomy | No
+D Sudden, AF, no past pain? | Yes | Embolus: balloon | No
+E Clot on narrowing: CT angiography, dissolve or bypass
+@stone-sx Stone in the ureter
+S NSAID, urine test, plain CT
+D Fever or single kidney? | Yes | Drain now: stent or nephrostomy | No
+D Over 10 mm? | Yes | Ureteroscopy or shock waves | No
+D Pain controlled? | No | Stent or early ureteroscopy | Yes
+E Wait 4 to 6 weeks, tamsulosin, strain the urine
+@prostate-sx Old man with a poor stream
+S IPSS score, finger examination, urine, PSA
+D Hard nodule or high PSA? | Yes | MRI, then biopsy | No
+D Retention, stones, kidney harm? | Yes | Catheter, then TURP or laser | No
+D Score 8 or more? | No | Advice and watch | Yes
+D Large prostate? | Yes | Tamsulosin with finasteride | No
+E Tamsulosin alone
+@testis-sx Swelling in the scrotum
+S Can you get above it? Does it glow?
+D Sudden severe pain? | Yes | Torsion: explore now | No
+D Cannot get above it? | Yes | Inguinal hernia | No
+D Hard lump in the testis? | Yes | Ultrasound, AFP, hCG, removal through the groin | No
+D Glows with light? | Yes | Hydrocele or cyst | No
+E Bag of worms: varicocele. Tender: infection.
+@urethra-sx Pelvic fracture and no urine
+S Do not pass a catheter yet
+D Blood at the tip? | No | One gentle try with a catheter | Yes
+B Retrograde urethrogram
+D Urethra torn? | No | Catheter, then cystogram | Yes
+E Tube above the pubis, repair at 3 months
+@newborn-sx Baby who vomits
+S Drip, stomach tube, check salts
+D Green vomit? | Yes | Contrast study now for volvulus | No
+D Froths, tube coils at 10 cm? | Yes | Oesophageal atresia: suction, repair | No
+D 3 to 6 weeks, forceful? | Yes | Pylorus: correct salts, Ramstedt | No
+D Spells of pain, red jelly? | Yes | Intussusception: air enema | No
+E Reflux, infection, raised brain pressure
+@transpl-sx New kidney, creatinine rising
+S Check fluid, catheter, drugs
+D Ultrasound abnormal? | Yes | Vessel clot, block, lymphocele: fix | No
+D Tacrolimus level high? | Yes | Lower the dose | No
+D BK virus in blood? | Yes | Lower immune drugs | No
+B Biopsy
+D T cells in tubules? | Yes | Steroid pulses | No
+E Antibody type: plasma exchange, immunoglobulin
 `.trim().split('\n').forEach(l=>{const k=l[0],x=l.slice(l[0]==='@'?1:2).trim();if(k==='@'){const i=x.indexOf(' ');(o[x.slice(0,i)]=o[x.slice(0,i)]||[]).push(c={t:x.slice(i+1),n:[]})}else c.n.push([k,...x.split(' | ')])});return o})();

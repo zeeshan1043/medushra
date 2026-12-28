@@ -16,7 +16,7 @@ Opening `index.html` directly from a folder also works, without the offline and 
 - After changing any file, change `V` in `sw.js` so phones pick up the new version.
 
 ## Files
-- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
+- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`, `js/content-surg.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
 - `js/plates.js`, `img/`: atlas plates and hidden-label positions
 - `js/memory.js`: revision schedule (FSRS) and exam formats
 - `js/practice.js`: rule-based questions and answer marking
@@ -29,5 +29,5 @@ Opening `index.html` directly from a folder also works, without the offline and 
 Medical content is a draft and has not been signed off by a doctor.
 Plates: OpenStax Anatomy and Physiology 2e and Microbiology, from releases offered under CC BY 4.0
 (before 19 March 2026; newer releases are non-commercial). Keep the credits screen in the app.
-Fonts: Cormorant and Hanken Grotesk (SIL Open Font Licence). The heart emblem is original.
+Fonts: Cormorant and Hanken Grotesk (SIL Open Font Licence). The heart emblem and the 3D subject covers are original.
 Confirm this position with OpenStax or a lawyer before charging for the app.
