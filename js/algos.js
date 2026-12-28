@@ -520,4 +520,178 @@ D BK virus in blood? | Yes | Lower immune drugs | No
 B Biopsy
 D T cells in tubules? | Yes | Steroid pulses | No
 E Antibody type: plasma exchange, immunoglobulin
+@anc-og Rh negative mother
+S Antibody test (indirect Coombs)
+D Antibodies present? | Yes | Titre, brain artery Doppler, no anti-D | No
+D Bleed, injury or needle test? | Yes | Anti-D within 72 hours | No
+B Anti-D 300 micrograms at 28 weeks
+D Baby Rh positive? | No | No more anti-D | Yes
+E Anti-D within 72 hours of birth
+@fetal-og Small baby on scan
+S Check the dates first
+D Small and even, early? | Yes | Test genes and infection | No
+B Umbilical artery Doppler
+D Flow reversed? | Yes | Steroid, deliver from 30 to 32 weeks | No
+D Flow absent? | Yes | Steroid, deliver by 34 weeks | No
+E Scan every 2 weeks, deliver at 37 weeks
+@prenat-og Down syndrome screening
+S Combined test at 11 to 14 weeks
+D NT 3.5 mm or more? | Yes | Offer needle test, heart scan | No
+D High chance? | No | Scan at 18 to 20 weeks | Yes
+D Wants proof now? | No | Cell-free DNA first | Yes
+D Under 14 weeks? | Yes | Villus sampling | No
+E Amniocentesis
+@labour-og Slow labour after 5 cm
+S Plot the partograph
+D Fetal heart abnormal? | Yes | Left side, fluids, deliver if no better | No
+D Contractions weak? | Yes | Rupture membranes, oxytocin | No
+D Head turned back? | Yes | Pain relief, wait, or turn | No
+D Moulding +++ or large caput? | Yes | Disproportion: caesarean | No
+E Examine again in 2 hours
+@malpres-og Breech at term
+S Scan: type, fluid, placenta
+D Another reason for surgery? | Yes | Caesarean at 39 weeks | No
+B Offer version from 36 to 37 weeks
+D Turned head down? | Yes | Wait for labour | No
+D Footling, or over 3.8 kg? | Yes | Caesarean at 39 weeks | No
+E Discuss: caesarean, or skilled breech birth
+@operat-og Trouble in the second stage
+S Fetal distress or no progress
+D Cervix fully open? | No | Caesarean | Yes
+D Head felt above the brim? | Yes | Caesarean | No
+D Position known, bladder empty? | No | Fix this first | Yes
+D Under 34 weeks? | Yes | Forceps, not vacuum | No
+E Vacuum or forceps. Stop after 3 pulls.
+@pph-og Heavy bleeding after birth
+S Call for help. Give the MOTIVE bundle.
+D Uterus soft? | Yes | Massage, more uterotonics, balloon | No
+D Placenta incomplete? | Yes | Remove by hand | No
+D Tear seen? | Yes | Stitch in theatre | No
+D Blood does not clot? | Yes | Fibrinogen, plasma, platelets | No
+E Still bleeding: theatre. Think of rupture.
+@puerp-og Fever after birth
+S 38 °C or more after 24 hours
+D Tender uterus, foul lochia? | Yes | Clindamycin with gentamicin | No
+D Hot, painful breast? | Yes | Flucloxacillin, keep feeding | No
+D Wound red or leaking? | Yes | Open, clean, antibiotics | No
+D Burning urine, loin pain? | Yes | Urine culture, antibiotics | No
+E Look for clots in leg and pelvis, and in the chest
+@miscar-og Bleeding before 20 weeks
+S Positive test, stable. Vaginal scan.
+D Sac in the uterus? | No | Think ectopic: hCG twice | Yes
+D Fever or foul discharge? | Yes | Antibiotics, then empty the uterus | No
+D Cervix open? | Yes | Inevitable or incomplete: empty | No
+D Heartbeat seen? | Yes | Threatened: reassure, repeat scan | No
+E CRL 7 mm or more: missed. Smaller: repeat in 7 to 10 days.
+@ectopic-og Pain with a positive pregnancy test
+S Pulse and pressure
+D In shock? | Yes | Theatre now | No
+B Vaginal scan
+D Pregnancy in the uterus? | Yes | Not ectopic (rarely both) | No
+D Heartbeat or mass over 4 cm? | Yes | Keyhole surgery | No
+D hCG under 5000, can return? | No | Surgery | Yes
+E Methotrexate, hCG on days 4 and 7
+@molar-og After suction for a mole
+S hCG every week
+D Falling to normal? | Yes | Monthly for up to 6 months | No
+B Level or rising: scan, chest X-ray, score
+D Score 7 or more? | Yes | EMA-CO | No
+E Methotrexate or actinomycin D
+@gdm-og Sugar test in pregnancy
+S 75 g glucose, first visit
+D 2-hour value 200 or more? | Yes | Diabetes: treat now | No
+D 140 or more? | Yes | Diet and walking for 2 weeks | No
+B Repeat at 24 to 28 weeks. Treat if 140 or more.
+D After diet, 120 or more? | Yes | Metformin or insulin | No
+E Go on with diet. Test again 6 weeks after birth.
+@twin-og Two hearts on the scan
+S Scan at 11 to 14 weeks
+D Lambda sign? | Yes | Scan every 4 weeks, birth at 37 to 38 | No
+D Wall between them? | No | One sac: caesarean at 32 to 34 | Yes
+B Scan every 2 weeks from 16 weeks
+D Fluid too much and too little? | Yes | Transfusion: laser | No
+E Birth at 36 to 37 weeks
+@preterm-og Water breaks before 37 weeks
+S Sterile speculum: pool, ferning
+D Signs of infection? | Yes | Antibiotics, deliver now | No
+D 34 weeks or more? | Yes | Deliver, or watch to 37 | No
+B Steroid and antibiotic course
+D Labour under 32 weeks? | Yes | Magnesium for the brain | No
+E Watch in hospital until 34 to 37 weeks
+@infect-og Contact with chickenpox
+S Had it before, or vaccine?
+D Sure of immunity? | Yes | Reassure | No
+B Test IgG
+D IgG found? | Yes | Immune: reassure | No
+D Contact within 10 days? | Yes | Immunoglobulin or aciclovir | No
+E Watch. If a rash comes: aciclovir within 24 hours.
+@amenor-og No first period by 15
+S Pregnancy test, examine
+D Breasts grown? | No | FSH: high is ovary, low is brain | Yes
+D Uterus present? | No | Karyotype: XX agenesis, XY insensitivity | Yes
+D Monthly pain, blue bulge? | Yes | Imperforate hymen: cut | No
+E Go on as in secondary: prolactin, TSH, PCOS
+@pcos-og PCOS: what does she want?
+S Food, movement, weight for all
+D Wants a baby now? | Yes | Letrozole | No
+D Oestrogen safe? | No | Cyclic progestogen or hormonal IUD | Yes
+B Combined pill for 6 months
+D Hair still a problem? | Yes | Add spironolactone | No
+E Go on. Check glucose and lipids.
+@aub-og Heavy periods
+S Pregnancy test, Hb, speculum
+D In shock? | Yes | Resuscitate, stop the bleeding | No
+D 45 or over, or at risk? | Yes | Biopsy the lining | No
+D Lump in the cavity on scan? | Yes | Remove by hysteroscope | No
+B Hormonal IUD, tranexamic acid or pill
+D Drugs failed, family complete? | Yes | Embolise, ablate or remove uterus | No
+E Review after 3 to 6 months
+@infert-og No pregnancy after a year
+S See both partners
+D Semen abnormal? | Yes | Repeat. Severe: ICSI | No
+D Ovulating? | No | Letrozole, treat prolactin or thyroid | Yes
+D Both tubes blocked? | Yes | IVF | No
+D 35 or over? | Yes | IVF early | No
+E Unexplained: IUI with letrozole, then IVF
+@contra-og Can she take the combined pill?
+S Pressure, migraine, clots, smoking
+D Clot, stroke, breast cancer? | Yes | Copper IUD | No
+D Aura, or smoker of 35 or over? | Yes | Progestogen or copper | No
+D Baby under 6 weeks, feeding? | Yes | Progestogen, copper or lactation | No
+D 140/90 or more? | Yes | Progestogen or copper | No
+E Combined pill is safe
+@pid-og Vaginal discharge
+S Speculum, pH, microscope
+D Tender on moving the cervix? | Yes | Treat as PID | No
+D pH 4.5 or less, curd, itch? | Yes | Candida: azole | No
+D Clue cells? | Yes | Bacterial vaginosis: metronidazole | No
+D Moving organisms? | Yes | Trichomonas: treat both | No
+E Pus from the cervix: ceftriaxone, doxycycline
+@prolapse-og Leaking urine
+S Urine test, diary for 3 days
+D Leaks day and night? | Yes | Dye test for a fistula | No
+D Leaks on coughing only? | Yes | Floor exercises, then sling | No
+D Sudden strong need? | Yes | Bladder training, then mirabegron | No
+E Overflow: measure urine left behind
+@cervix-og Positive HPV test
+S Look with acetic acid (VIA) or smear
+D Looks like cancer? | Yes | Biopsy, stage | No
+D VIA or smear positive? | No | Repeat HPV in 12 months | Yes
+B Colposcopy with biopsy
+D CIN 2 or 3? | Yes | LLETZ or thermal treatment | No
+E CIN 1: repeat test in 12 months
+@endoca-og Bleeding after menopause
+S Speculum, vaginal scan
+D Lining over 4 mm? | No | Watch. Bleeds again: biopsy | Yes
+B Biopsy of the lining
+D Cancer? | Yes | MRI, remove uterus and ovaries | No
+D Overgrowth with atypia? | Yes | Remove the uterus | No
+E Without atypia: hormonal IUD
+@ovaryca-og A mass on the ovary
+S Pregnancy test, vaginal scan
+D Sudden pain and vomiting? | Yes | Torsion: operate now | No
+D Simple and under 5 cm? | Yes | Leave alone | No
+B CA-125. Under 40: AFP, hCG, LDH
+D Risk index over 200? | Yes | Cancer centre | No
+E Repeat scan, or keyhole removal
 `.trim().split('\n').forEach(l=>{const k=l[0],x=l.slice(l[0]==='@'?1:2).trim();if(k==='@'){const i=x.indexOf(' ');(o[x.slice(0,i)]=o[x.slice(0,i)]||[]).push(c={t:x.slice(i+1),n:[]})}else c.n.push([k,...x.split(' | ')])});return o})();

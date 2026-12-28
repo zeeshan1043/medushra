@@ -16,10 +16,12 @@ Opening `index.html` directly from a folder also works, without the offline and 
 - After changing any file, change `V` in `sw.js` so phones pick up the new version.
 
 ## Files
-- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`, `js/content-surg.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
+- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`, `js/content-surg.js`, `js/content-obg.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
 - `js/plates.js`, `img/`: atlas plates and hidden-label positions
 - `js/memory.js`: revision schedule (FSRS) and exam formats
 - `js/practice.js`: rule-based questions and answer marking
+- `js/path.js`: order of units and topics, progress, milestones
+- `js/models.js`, `models/`, `vendor/three3d.js`: 3D models and their facts
 - `js/labs.js`: simulations
 - `js/charts.js`: charts
 - `img/ink/`: sketch plates; `img/*.webp`: the same plates in colour
@@ -29,5 +31,6 @@ Opening `index.html` directly from a folder also works, without the offline and 
 Medical content is a draft and has not been signed off by a doctor.
 Plates: OpenStax Anatomy and Physiology 2e and Microbiology, from releases offered under CC BY 4.0
 (before 19 March 2026; newer releases are non-commercial). Keep the credits screen in the app.
-Fonts: Cormorant and Hanken Grotesk (SIL Open Font Licence). The heart emblem and the 3D subject covers are original.
+Fonts: Cormorant and Hanken Grotesk (SIL Open Font Licence). The heart emblem and the 3D subject covers and 3D models are original.
+3D viewer: three.js (MIT licence).
 Confirm this position with OpenStax or a lawyer before charging for the app.

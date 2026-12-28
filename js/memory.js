@@ -93,7 +93,8 @@ var M=(()=>{
     const after={};a.forEach(x=>{if(dueIds.has(x.id))after[x.id]={c:pack(e.next(unpack(x.c),new Date(now),3).card)}});
     return{skip:av((x,t)=>R(x,t)),keep:av((x,t)=>R(after[x.id]||x,t)),n:a.length,due:Object.keys(after).length};
   }
-  function newTopic(){ // highest yield first, pulled towards weak subjects
+  function newTopic(){ // the course being followed comes first, then highest yield, pulled towards weak subjects
+    const p=PATH.next();if(p)return p;
     const learned=new Set(all().filter(x=>x.te).map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x])),w=t=>{const s=ss[t.subj];return t.hy+(s.n>=2?2*(1-s.ok/s.n):0)};
     return TOPICS.filter(t=>!learned.has(t.id)).sort((a,b)=>w(b)-w(a))[0]||null}
   function plan(){ // today's three steps
