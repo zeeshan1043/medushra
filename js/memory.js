@@ -15,7 +15,7 @@ var EXAMS={
 var M=(()=>{
   const dkey=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
   const midnight=(t=Date.now())=>{const d=new Date(t);d.setHours(0,0,0,0);return+d};
-  const prof=()=>({name:'',exam:'neetpg',date:'',goalQ:20,goalR:30,ret:.9,level:'MBBS',...S.get('profile',{})});
+  const prof=()=>({name:'',exam:'neetpg',date:'',goalQ:20,goalR:30,ret:.9,level:'MBBS',goalT:0,...S.get('profile',{})});
   const daysLeft=()=>{const p=prof();if(!p.date)return null;const[y,m,d]=p.date.split('-').map(Number);return Math.round((new Date(y,m-1,d)-midnight())/DAY)};
   /* Intervals never run past the exam, and target recall rises in the last 30 days. */
   function engine(){
@@ -96,12 +96,23 @@ var M=(()=>{
     return{skip:av((x,t)=>R(x,t)),keep:av((x,t)=>R(after[x.id]||x,t)),n:a.length,due:Object.keys(after).length};
   }
   function newTopic(){ // the course being followed comes first, then highest yield, pulled towards weak subjects
-    const p=PATH.next();if(p)return p;
+    const o=PATH.all(),c=PATH.cur(),only=pace().only,p=c&&only&&PATH.order(c).find(t=>!o[t.id].l&&t.hy===3)||PATH.next();if(p&&(!only||p.hy===3))return p;
     const learned=new Set(all().filter(x=>x.te).map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x])),w=t=>{const s=ss[t.subj];return t.hy+(s.n>=2?2*(1-s.ok/s.n):0)};
     return TOPICS.filter(t=>!learned.has(t.id)).sort((a,b)=>w(b)-w(a))[0]||null}
+  /* How many new topics a day the exam date asks for. The last fifth of the time (1 to 6 weeks) is kept for revision and tests.
+     If all topics do not fit at 6 a day, only the high-yield ones are counted, and the student is told so. */
+  function pace(){
+    const o=PATH.all(),mid=midnight(),L=logs().filter(l=>l.k==='l'&&TOPIC[l.tp]),today=new Set(L.filter(l=>l.t>=mid).map(l=>l.tp)).size;
+    const left=TOPICS.filter(t=>!o[t.id].l),hy=left.filter(t=>t.hy===3),n=left.length+today,h=hy.length+Math.min(today,1)*today,d=daysLeft(),own=prof().goalT;
+    const wk=new Set(L.filter(l=>l.t>=mid-6*DAY).map(l=>l.tp)).size;
+    let rev=0,st=null,only=0,need=3;
+    if(d!==null&&d>0){rev=Math.min(42,Math.max(Math.min(7,d-1),Math.round(d/5)));st=Math.max(1,d-rev);need=Math.ceil(n/st);if(need>6){only=1;need=Math.ceil(h/st)}}
+    const tight=need>8,goal=n?Math.min(n,own||Math.min(8,Math.max(1,need))):0,scope=only?h:n,fin=goal?Math.ceil(scope/goal):0;
+    return{goal,need,today,left:left.length,hyLeft:hy.length,only,tight,d,rev,st,own,wk,scope,fin,late:st!==null&&fin>st}}
+  const PQ=10; // mixed questions in the daily plan
   function plan(){ // today's three steps
-    const L=logs().filter(l=>l.t>=midnight()),d=due().length,n=newTopic(),q=L.filter(l=>l.k==='q'&&l.src!=='lesson'&&l.src!=='retest').length,ln=L.filter(l=>l.k==='l').pop();
-    return[{k:'rev',done:!d,n:d},{k:'learn',done:!!ln||!n,t:ln?TOPIC[ln.tp]:n},{k:'mcq',done:q>=5,n:Math.min(q,5)}]}
+    const pc=pace(),L=logs().filter(l=>l.t>=midnight()),d=due().length,n=newTopic(),q=L.filter(l=>l.k==='q'&&l.src!=='lesson'&&l.src!=='retest').length;
+    return[{k:'rev',done:!d,n:d},{k:'learn',done:pc.today>=pc.goal||!n,t:n,n:pc.today,of:pc.goal},{k:'mcq',done:q>=PQ,n:Math.min(q,PQ),of:PQ}]}
   function week(){const has=new Set(S.list('log-').filter(d=>(d.rows||[]).length).map(d=>d._id.slice(4)));return Array.from({length:7},(_,i)=>{const t=midnight()-(6-i)*DAY+DAY/2;return{t,on:has.has(dkey(t))}})}
   function next(){ // the single most useful thing to do now
     const D=due(),L=logs(),wk=Date.now()-21*DAY,forg={};
@@ -115,5 +126,5 @@ var M=(()=>{
     if(n){const s=ss[n.subj];return{h:n.name,p:s.n>=2&&s.ok/s.n<.6?`${n.subj} is a weak area: ${s.ok} of ${s.n} correct so far.`:`New ${n.subj} topic. Nothing is due, so this is a good time to learn.`,go:'topic-'+n.id,b:'Learn topic'}}
     return{h:'Mixed questions',p:'Every topic is in your revision schedule and nothing is due today.',go:'qbank',b:'Practise'};
   }
-  return{dkey,midnight,prof,daysLeft,rec,setRec,all,add,learnTopic,preview,rate,undo,R,due,overdue,answer,topicOf,topicStats,subjStats,streak,coach,suggestTech,curve,next,newTopic,plan,week,log,logs};
+  return{dkey,midnight,prof,daysLeft,rec,setRec,all,add,learnTopic,preview,rate,undo,R,due,overdue,answer,topicOf,topicStats,subjStats,streak,coach,suggestTech,curve,next,newTopic,pace,plan,week,log,logs};
 })();
