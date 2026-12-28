@@ -58,7 +58,7 @@ E Still fast: beta blocker or diltiazem
 S Took too much paracetamol
 D Within 1 to 2 hours? | Yes | Activated charcoal, then go on | No
 B Blood level at 4 hours or later
-D Above the line, or time unknown? | No | No antidote. Observe. | Yes
+D Above the line on the chart? | No | No antidote. Observe. | Yes
 B N-acetylcysteine
 D pH below 7.3, or liver failure? | Yes | Speak to a transplant centre | No
 E Continue until INR and liver enzymes recover
@@ -88,7 +88,7 @@ E Lower the dose slightly and recheck
 @antidotes Snake bite
 S Reassure, splint the limb, reach hospital
 B 20-minute whole blood clotting test
-D Blood does not clot, or bleeding? | Yes | Antivenom, 10 vials | No
+D Bleeding, or blood not clotting? | Yes | Antivenom, 10 vials | No
 D Drooping lids or weak breathing? | Yes | Antivenom, neostigmine with atropine, ventilate | No
 D Swelling spreading fast? | Yes | Antivenom | No
 E Observe 24 hours. Repeat the test.
@@ -190,7 +190,7 @@ E Scleritis or other cause: specialist the same day
 @head-ct Head injury: who needs a CT?
 S Head injury
 D GCS below 13, or below 15 at 2 hours? | Yes | CT within 1 hour | No
-D Seizure, deficit or fracture signs? | Yes | CT within 1 hour | No
+D Fit, weakness or fracture signs? | Yes | CT within 1 hour | No
 D Vomited 2 or more times? | Yes | CT within 1 hour | No
 D Taking an anticoagulant? | Yes | CT within 8 hours | No
 E Home with written advice and someone to watch
@@ -200,7 +200,7 @@ D ST elevation? | No | Troponin and risk score. Angiography within 2 to 48 hours
 D PCI possible in 120 minutes? | Yes | Primary PCI | No
 D Any reason not to thrombolyse? | Yes | Transfer for PCI now | No
 B Fibrinolysis within 30 minutes, then transfer
-D ST down by half at 60 to 90 min? | No | Rescue PCI | Yes
+D ST halved at 60 to 90 minutes? | No | Rescue PCI | Yes
 E Angiography within 2 to 24 hours
 @htn-med Pressure above 180/120
 S Repeat the reading with the right cuff
