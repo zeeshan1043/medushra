@@ -6,10 +6,10 @@ var TOPIC=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
 var TECH={concept:'Concept',flow:'Flowchart',mnemonic:'Mnemonic',compare:'Comparison',story:'Story',palace:'Memory palace'};
 /* Exam formats live here only. Check each against the official bulletin before every cycle. */
 var EXAMS={
-  neetpg:{n:'NEET PG',q:180,min:210,right:4,wrong:-1,by:'NBEMS',note:'2026 paper: 5 locked sections of 36 questions, 42 minutes each. The section lock is not simulated here.'},
-  inicet:{n:'INI-CET',q:200,min:180,right:1,wrong:-1/3,by:'AIIMS',note:'4 locked sections of 50 questions, 45 minutes each. The section lock is not simulated here.'},
-  fmge:{n:'FMGE',q:300,min:300,right:1,wrong:0,by:'NBEMS',note:'Held as two 150-minute parts. Pass mark 150 of 300.'},
-  univ:{n:'University MBBS',q:100,min:100,right:1,wrong:0,by:'your university',note:'Generic format. Formats differ between universities.'}
+  neetpg:{n:'NEET PG',q:180,min:210,right:4,wrong:-1,sec:[5,42],mini:[36,42],by:'NBEMS',note:'2026 pattern: 5 locked sections of 36 questions, 42 minutes each.'},
+  inicet:{n:'INI-CET',q:200,min:180,right:1,wrong:-1/3,sec:[4,45],mini:[50,45],by:'AIIMS',note:'4 locked sections of 50 questions, 45 minutes each.'},
+  fmge:{n:'FMGE',q:300,min:300,right:1,wrong:0,sec:[2,150],mini:[50,50],pass:150,by:'NBEMS',note:'Held as two 150-minute parts. Pass mark 150 of 300.'},
+  univ:{n:'University MBBS',q:100,min:100,right:1,wrong:0,sec:[1,100],mini:[25,25],by:'your university',note:'Generic format. Formats differ between universities.'}
 };
 var M=(()=>{
   const dkey=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};

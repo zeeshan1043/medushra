@@ -1,6 +1,7 @@
 /* Topic content, part A. AI-written sample content: NOT clinically reviewed.
    Question options: the first option is always correct; the app shuffles them.
    why[i] explains option i. card = index of the fact the question tests. */
+var COURSE={};
 var SUBJECTS=['Anatomy','Physiology','Biochemistry','Pathology','Pharmacology','Microbiology','Forensic Medicine','Community Medicine','General Medicine','General Surgery','Obstetrics and Gynaecology','Paediatrics','Ophthalmology','ENT','Orthopaedics','Dermatology','Psychiatry','Anaesthesiology','Radiology'];
 var TOPICS=[
 {id:'cn-exits',subj:'Anatomy',sys:'Nervous system',name:'Cranial nerve exits',hy:3,
