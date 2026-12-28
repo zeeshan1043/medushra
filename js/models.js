@@ -1,5 +1,5 @@
-/* Interactive 3D models. Each part is a separate mesh in models/<key>.glb; the name here must match the mesh name.
-   p: part -> one line to learn. t: topics that show the model. dir: starting view. push: how far a part moves when taken apart.
+/* Interactive 3D models. Source meshes and the renderer are kept outside the app.
+   p: part -> one line to learn. t: topics that show the model. dir: starting view. push: how far a part moves when taken apart (used by the renderer).
    Teaching models, simplified. Draft, awaiting doctor review. */
 var MODELS={
 heart:{n:'The heart',s:'Chambers, great vessels and coronary arteries',dir:[-.1,.12,-1],t:['coronary','heartel-ph','output-ph','thorax-an','heart-ra','cardiac-cycle','acs-med','mi-path','atheroma','hf-med','valve-med','ie-med','antianginal','chd'],p:{
@@ -111,29 +111,62 @@ fskull:{n:'The fetal skull',s:'Bones, sutures, fontanelles and diameters',dir:[-
  'Mentovertical diameter':'13.5 to 14 cm. The largest, in a brow presentation, which cannot deliver at term.',
  'Biparietal diameter':'9.5 cm. The head is engaged when this has passed the pelvic inlet.'}}
 };
-var M3=(()=>{const ic=(k,c='')=>`<svg class="i ${c}" viewBox="0 0 256 256" aria-hidden="true"><path d="${UI[k]}"/></svg>`;let v=null,key=null,sel=null,quiz=null,load=null;const $=s=>document.querySelector(s),E=x=>String(x).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+/* The viewer shows pictures of each model rendered beforehand from 32 sides, level, from above, from below and taken apart.
+   No graphics chip is used, so it cannot stop the page. One pack file per view: models/<key>-<view>.bin
+   = 4 bytes header length, header JSON {p:[[part,colour]],m:[per side, per part: [x,y,area] in 1/1000 or 0],a:[picture sizes],b:[part map sizes]}, pictures, part maps (run lengths). */
+var M3=(()=>{const N=32,Q=234,ic=(k,c='')=>`<svg class="i ${c}" viewBox="0 0 256 256" aria-hidden="true"><path d="${UI[k]}"/></svg>`,$=s=>document.querySelector(s),E=x=>String(x).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';'),still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let v=null,key=null,sel=null,quiz=null,at='';
   const ofTopic=id=>Object.keys(MODELS).filter(k=>MODELS[k].t.includes(id));
-  const lib=()=>window.M3V?Promise.resolve():load||(load=new Promise((r,j)=>{const s=document.createElement('script');s.src='vendor/three3d.js';s.onload=r;s.onerror=()=>{load=null;j(1)};document.head.append(s)}));
+  function view(el,k,on){
+    const cv=document.createElement('canvas'),g=cv.getContext('2d'),mk=document.createElement('canvas'),mg=mk.getContext('2d');cv.setAttribute('aria-hidden','true');mk.width=mk.height=Q;el.appendChild(cv);
+    const packs={},pics=new Map();let row=0,f=0,z=1,part=0,dead=false,raf=0,w=0,h=0,spin=false,vel=0,goal=null,last=0,W=0;
+    const load=r=>packs[r]||(packs[r]=fetch(`models/${k}-${r}.bin`).then(x=>{if(!x.ok)throw 0;return x.arrayBuffer()}).then(b=>{const n=new DataView(b).getUint32(0,true),d=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n)));let o=4+n;d.A=d.a.map(s=>{const x=new Blob([new Uint8Array(b,o,s)],{type:'image/webp'});o+=s;return x});d.B=d.b.map(s=>{const x=new Uint8Array(b,o,s);o+=s;return x});packs[r].d=d;return d}).catch(e=>{delete packs[r];throw e}));
+    const cur=()=>((Math.round(f)%N)+N)%N,data=()=>packs[row]&&packs[row].d;
+    function pic(r,i){const id=r+':'+i,o=pics.get(id);if(o){pics.delete(id);pics.set(id,o);return o.i}const d=packs[r]&&packs[r].d;if(!d)return null;const s={i:null};pics.set(id,s);
+      const u=URL.createObjectURL(d.A[i]),im=new Image();im.onload=()=>{URL.revokeObjectURL(u);const fin=()=>{s.i=im;if(!dead&&r===row)paint()};im.decode?im.decode().then(fin,fin):fin()};im.onerror=()=>pics.delete(id);im.src=u;
+      while(pics.size>20)pics.delete(pics.keys().next().value);return null}
+    function map(i){const d=data();if(!d)return null;if(d.M&&d.Mi===i)return d.M;const o=new Uint8Array(Q*Q),b=d.B[i];let p=0;for(let j=0;j<b.length;j+=2){o.fill(b[j+1],p,p+b[j]);p+=b[j]}d.M=o;d.Mi=i;return o}
+    const size=()=>{const b=el.getBoundingClientRect();if(!b.width)return;w=b.width;h=b.height;const r=Math.min(devicePixelRatio||1,2);cv.width=w*r;cv.height=h*r;g.setTransform(r,0,0,r,0,0);W=Math.min(w,h);paint()};
+    const box=()=>{const s=W*z,d=data(),c=z>1&&part&&d&&d.m[cur()][part-1];let x=(w-s)/2,y=(h-s)/2;if(c){x=Math.min(0,Math.max(w-s,w/2-c[0]/1000*s));y=Math.min(0,Math.max(h-s,h/2-c[1]/1000*s))}return[x,y,s]};
+    let shown=null;
+    function paint(){if(dead||!w)return;const i=cur();let im=pic(row,i);for(const j of[1,-1,2])pic(row,(i+j+N)%N);if(!im){if(!shown)return;im=shown}else shown=im;const[x,y,s]=box();g.clearRect(0,0,w,h);g.imageSmoothingQuality='high';g.drawImage(im,x,y,s,s);
+      if(part){const M=map(i);if(M){const D=mg.createImageData(Q,Q),c=getComputedStyle(document.documentElement).colorScheme.includes('dark')&&matchMedia('(prefers-color-scheme:dark)').matches?[36,28,25]:[250,243,230];for(let p=0;p<M.length;p++)if(M[p]!==part){D.data[p*4]=c[0];D.data[p*4+1]=c[1];D.data[p*4+2]=c[2];D.data[p*4+3]=196}mg.putImageData(D,0,0);g.globalCompositeOperation='source-atop';g.drawImage(mk,x,y,s,s);g.globalCompositeOperation='source-over'}}
+      on.frame&&on.frame(n=>{const d=data(),j=d?d.p.findIndex(q=>q[0]===n):-1,c=j>=0&&d.m[i][j];return c?[x+c[0]/1000*s,y+c[1]/1000*s]:null})}
+    function step(t){raf=0;if(dead)return;const dt=Math.min(50,t-last||16);last=t;const a=cur();if(goal!==null){const d=goal-f;if(Math.abs(d)<.3){f=goal;goal=null}else f+=d*Math.min(1,dt/90)}else if(spin)f+=dt/1000*5;else if(Math.abs(vel)>.002){f+=vel*dt;vel*=Math.pow(.994,dt)}else vel=0;if(cur()!==a)paint();if(goal!==null||spin||vel)kick();else last=0}
+    const kick=()=>{if(!raf&&!dead&&!document.hidden)raf=requestAnimationFrame(step)};
+    const stop=()=>{if(spin){spin=false;on.spin&&on.spin(false)}};
+    const to=r=>{if(r===row)return Promise.resolve();el.classList.add('wait');return load(r).then(()=>{if(dead)return;row=r;el.classList.remove('wait');paint();on.row&&on.row(r)}).catch(()=>el.classList.remove('wait'))};
+    let dn=null;
+    cv.addEventListener('pointerdown',e=>{dn={x:e.clientX,y:e.clientY,t:Date.now(),f,m:0,px:e.clientX,pt:e.timeStamp,dy:0};vel=0;goal=null;stop();if(e.pointerType==='mouse')try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+    cv.addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-dn.x,dy=e.clientY-dn.y;if(Math.hypot(dx,dy)>6)dn.m=1;if(!dn.m)return;f=dn.f-dx/Math.max(220,W)*N*.62;const dt=e.timeStamp-dn.pt;if(dt>0)vel=.6*vel+.4*(-(e.clientX-dn.px)/Math.max(220,W)*N*.62/dt);dn.px=e.clientX;dn.pt=e.timeStamp;if(e.pointerType==='mouse'&&row!==3&&Math.abs(dy-dn.dy)>70){const d=Math.sign(dy-dn.dy);dn.dy=dy;tilt(d)}paint()});
+    const up=e=>{if(!dn)return;const d=dn;dn=null;if(d.m){if(e.timeStamp-d.pt>80)vel=0;kick();return}if(e.type==='pointercancel'||Date.now()-d.t>600)return;const b=cv.getBoundingClientRect(),[x,y,s]=box(),X=Math.floor((e.clientX-b.left-x)/s*Q),Y=Math.floor((e.clientY-b.top-y)/s*Q),M=map(cur()),D=data();if(!M)return;let n=0;for(let r=0;r<=5&&!n;r++)for(let a=0;a<8&&!n;a++){const i=Math.round(X+r*Math.cos(a*.785)),j=Math.round(Y+r*Math.sin(a*.785));if(i>=0&&j>=0&&i<Q&&j<Q)n=M[j*Q+i]}on.pick(n?D.p[n-1][0]:null,1)};
+    cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+    const ORD=[2,0,1],tilt=d=>{if(row===3)return;const i=Math.max(0,Math.min(2,ORD.indexOf(row)+d));to(ORD[i])};
+    const ro=new ResizeObserver(size);ro.observe(el);const vis=()=>{if(!document.hidden&&(spin||vel))kick()};document.addEventListener('visibilitychange',vis);
+    const ready=load(0).then(d=>{if(dead)return d.p;size();return d.p});
+    return{ready,tilt,get apart(){return row===3},apart_(b){return to(b?3:0)},zoom(q){z=Math.max(1,Math.min(3,z/q));paint()},spin(b){spin=b;vel=0;goal=null;if(b)kick()},
+      select(n,turn){const d=data();part=n&&d?d.p.findIndex(q=>q[0]===n)+1:0;if(!part||!turn)return paint();const best=D=>{let b=-1,a=0;D.m.forEach((m,i)=>{const c=m[part-1];if(c){const s=c[2]*(1-.012*Math.abs(((i-f)%N+N*1.5)%N-N/2));if(s>a){a=s;b=i}}});return[b,a]};
+        const face=()=>{const[b]=best(data());if(b<0)return paint();let g0=b+N*Math.round((f-b)/N);if(still())f=g0;else{goal=g0;vel=0;kick()}paint()};const[,a]=best(d);if(a<90&&row!==3)load(3).then(D=>{if(best(D)[1]>a*1.5)return to(3)}).then(face,face);else face()},
+      reset(){z=1;part=0;vel=0;goal=null;f=0;to(0).then(paint);paint()},dispose(){dead=true;cancelAnimationFrame(raf);ro.disconnect();document.removeEventListener('visibilitychange',vis);pics.clear();cv.remove()}}}
   const html=(k,big)=>{const m=MODELS[k],P=Object.keys(m.p);return`<div class="m3" data-m3="${k}"><div class="m3v ${big?'big':''}" id="m3v" role="img" aria-label="3D model: ${E(m.n)}. Parts are listed below."><img class="m3p" src="img/m3/${k}.webp" alt=""><span class="m3l" id="m3l" hidden></span><span class="m3h" id="m3h">Loading the model</span></div>
-  <div class="m3b"><button data-a="m3spin" id="m3s" aria-pressed="true">${ic('spin','s')}Spin</button><label class="m3x">Take apart<input id="m3x" type="range" min="0" max="100" value="0"></label><button data-a="m3zoom" data-v="0.8" aria-label="Zoom in">+</button><button data-a="m3zoom" data-v="1.25" aria-label="Zoom out">−</button><button data-a="m3quiz" id="m3q">Quiz me</button><button data-a="m3reset">Reset</button></div>
-  <div class="m3i" id="m3i" aria-live="polite"><p class="mut">Drag to turn, pinch to zoom, tap a part to learn it.</p></div><div class="m3c" id="m3c">${P.map((n,i)=>`<button data-a="m3pick" data-v="${E(n)}" aria-pressed="false"><i></i>${E(n)}</button>`).join('')}</div></div>`};
+  <div class="m3b"><button data-a="m3apart" id="m3a" aria-pressed="false">Take apart</button><button data-a="m3quiz" id="m3q">Quiz me</button><button data-a="m3spin" id="m3s" aria-pressed="false">${ic('spin','s')}Spin</button><span class="m3g"><button data-a="m3tilt" data-v="1" aria-label="Look from above">Top</button><button data-a="m3tilt" data-v="-1" aria-label="Look from below">Under</button></span><span class="m3g"><button data-a="m3zoom" data-v="0.75" aria-label="Zoom in">+</button><button data-a="m3zoom" data-v="1.34" aria-label="Zoom out">−</button></span><button data-a="m3reset">Reset</button></div>
+  <div class="m3i" id="m3i" aria-live="polite"><p class="mut">Slide left or right to turn it. Tap a part to learn it.</p></div><div class="m3c" id="m3c">${P.map(n=>`<button data-a="m3pick" data-v="${E(n)}" aria-pressed="false"><i></i>${E(n)}</button>`).join('')}</div></div>`};
   function info(){const m=MODELS[key],i=$('#m3i');if(!i)return;
     if(quiz){const q=quiz;if(q.i>=q.L.length){i.innerHTML=`<b>${q.ok} of ${q.L.length} found first time</b><p class="mut">${q.ok===q.L.length?'Every part, first time. Try naming them from memory tomorrow.':'Turn the model and look again at: '+q.bad.map(E).join(', ')+'.'}</p><div class="row"><button class="go" data-a="m3quiz">Again</button><button data-a="m3reset">Done</button></div>`;return}
-      i.innerHTML=`<small>${q.i+1} of ${q.L.length}</small><b>Find and tap: ${E(q.L[q.i])}</b><p class="${q.msg&&!q.good?'err':'mut'}">${E(q.msg||'Turn the model if you cannot see it.')}</p>`;return}
-    i.innerHTML=sel?`<b>${E(sel)}</b><p>${E(m.p[sel]||'')}</p>`:'<p class="mut">Drag to turn, pinch to zoom, tap a part to learn it.</p>'}
+      i.innerHTML=`<small>${q.i+1} of ${q.L.length}</small><b>Find and tap: ${E(q.L[q.i])}</b><p class="${q.msg&&!q.good?'err':'mut'}">${E(q.msg||'Turn it, or take it apart, if you cannot see it.')}</p>`;return}
+    i.innerHTML=sel?`<b>${E(sel)}</b><p>${E(m.p[sel]||'')}</p>`:'<p class="mut">Slide left or right to turn it. Tap a part to learn it.</p>'}
   function chips(){document.querySelectorAll('#m3c button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===sel));const c=$('#m3c');if(c)c.hidden=!!quiz}
-  function pick(n){if(!v)return;
+  function pick(n,tap){if(!v)return;
     if(quiz){const q=quiz,w=q.L[q.i];if(!n||q.lock||q.i>=q.L.length)return;const ok=n===w;if(!q.miss&&ok)q.ok++;if(!ok&&!q.miss){q.miss=1;q.bad.push(w)}M.log({k:'m',md:key,ok:ok&&!q.miss?1:0});q.good=ok;q.msg=ok?'Yes. '+(MODELS[key].p[w]||''):`That is the ${n.toLowerCase()}. Look again.`;
       if(ok){q.lock=1;sel=w;v.select(w);setTimeout(()=>{if(quiz!==q)return;q.i++;q.miss=0;q.lock=0;q.msg='';sel=null;v&&v.select(null);info()},2600)}info();return}
-    sel=n===sel?null:n;v.select(sel);info();chips()}
-  let at='';function mount(old){const b=$('[data-m3]');
+    sel=n===sel?null:n;v.select(sel,!tap);info();chips()}
+  function mount(old){const b=$('[data-m3]');
     /* the same page drawn again: keep the running model instead of loading it anew */
     if(b&&old&&key&&at===location.hash&&b.dataset.m3===old.dataset.m3){b.replaceWith(old);return}
     at=location.hash;if(v){v.dispose();v=null}sel=null;quiz=null;if(!b){key=null;return}key=b.dataset.m3;const el=$('#m3v'),k=key;
-    const go=()=>lib().then(()=>{if(!document.contains(el)||key!==k)return;const l=$('#m3l');try{v=M3V.mount(el,`models/${k}.glb`,{dir:MODELS[k].dir,push:MODELS[k].push,onPick:pick,onSpin:s=>{const x=$('#m3s');x&&x.setAttribute('aria-pressed',s)},onFrame:p=>{const a=sel&&!quiz&&p(sel);l.hidden=!a;if(a){l.textContent=sel;l.style.transform=`translate(${Math.max(4,Math.min(el.clientWidth-l.offsetWidth-4,a[0]-l.offsetWidth/2))}px,${Math.max(4,a[1]-38)}px)`}}})}catch(e){$('#m3h').textContent='This device cannot show 3D. The parts are listed below.';return}
-      v.ready.then(ps=>{el.classList.add('on');const h=$('#m3h');h&&h.remove();ps.forEach(p=>{const c=[...document.querySelectorAll('#m3c button')].find(x=>x.dataset.v===p.name);if(c)c.firstChild.style.background=p.col})}).catch(()=>{const h=$('#m3h');if(h)h.textContent='The model did not load. Check your connection and open this page again.'})}).catch(()=>{const h=$('#m3h');if(h)h.textContent='The 3D viewer did not load. Check your connection.'});
+    const go=()=>{if(!document.contains(el)||key!==k)return;const l=$('#m3l');v=view(el,k,{pick,spin:s=>{const x=$('#m3s');x&&x.setAttribute('aria-pressed',s)},row:r=>{const x=$('#m3a');if(x){x.setAttribute('aria-pressed',r===3);x.textContent=r===3?'Put together':'Take apart'}},frame:p=>{const a=sel&&!quiz&&p(sel);l.hidden=!a;if(a){l.textContent=sel;l.style.transform='translate(12px,12px)'}}});
+      v.ready.then(ps=>{el.classList.add('on');const h=$('#m3h');h&&h.remove();ps.forEach(p=>{const c=[...document.querySelectorAll('#m3c button')].find(x=>x.dataset.v===p[0]);if(c)c.firstChild.style.background=p[1]})}).catch(()=>{const h=$('#m3h');if(h)h.textContent='The model did not load. Check your connection and open this page again.'})};
     if('IntersectionObserver'in window){const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();go()}},{rootMargin:'200px'});io.observe(el)}else go()}
-  document.addEventListener('input',e=>{if(e.target.id==='m3x'&&v)v.explode(e.target.value/100*1.1)});
-  return{html,mount,pick,zoom(k){v&&v.zoom(+k)},ofTopic,get v(){return v},spin(){if(!v)return;const b=$('#m3s'),s=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',s);v.spin(s)},reset(){if(!v)return;quiz=null;sel=null;v.reset();const x=$('#m3x');if(x)x.value=0;info();chips()},
+  return{html,mount,pick,zoom(k){v&&v.zoom(+k)},tilt(d){v&&(v.apart?v.apart_(0).then(()=>v.tilt(+d)):v.tilt(+d))},apart(){v&&v.apart_(!v.apart)},ofTopic,get v(){return v},spin(){if(!v)return;const b=$('#m3s'),s=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',s);v.spin(s)},reset(){if(!v)return;quiz=null;sel=null;v.reset();info();chips()},
     quiz(){if(!v)return;sel=null;v.select(null);v.spin(false);const s=$('#m3s');s&&s.setAttribute('aria-pressed',false);const L=Object.keys(MODELS[key].p).sort(()=>Math.random()-.5).slice(0,6);quiz={L,i:0,ok:0,bad:[],miss:0};info();chips()},
     done(k){const L=M.logs().filter(l=>l.k==='m'&&l.md===k);return{n:L.length,ok:L.filter(l=>l.ok).length}}}})();

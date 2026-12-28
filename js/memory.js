@@ -55,9 +55,10 @@ var M=(()=>{
   }
   const overdue=()=>all().filter(x=>x.c.last_review&&x.c.due<midnight());
   function answer(q,ok,o){ // q:{key,tp,card}
-    log({k:'q',id:q.key,tp:q.tp,ok:ok?1:0,ms:Math.min(o.ms||0,3e5),src:o.src||'qb'});
-    if(ok||!TOPIC[q.tp])return;
-    if(q.card!=null){const id='c-'+q.tp+'-'+q.card;rate(id,1,0,'mcq')}
+    log({k:'q',id:q.key,tp:q.tp,ok:ok?1:0,ms:Math.min(o.ms||0,3e5),src:o.src||'qb',...(o.cf==null?{}:{cf:o.cf})});
+    /* cf: 2 sure, 1 think so, 0 guessing. A lucky guess is asked again tomorrow, like a wrong answer. */
+    if((ok&&o.cf!==0)||!TOPIC[q.tp])return;
+    if(!ok&&q.card!=null){const id='c-'+q.tp+'-'+q.card;rate(id,1,0,'mcq')}
     const id='r-'+q.tp,r=rec(id)||fresh();       // retest tomorrow with a different question
     const c=FSRS.createEmptyCard(new Date());c.due=new Date(midnight()+DAY);r.c=pack(c);r.avoid=q.key;setRec(id,r);
   }
