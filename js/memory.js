@@ -1,6 +1,7 @@
 /* Memory engine. FSRS schedules every fact; everything is computed from the
    student's own saved reviews. Item ids: c-<topic>-<n> fact, r-<topic> retest
-   (a different question on a topic answered wrongly), u-<id> own card. */
+   (a different question on a topic answered wrongly), u-<id> own card, k-<topic>-<n> sentence
+   from the notes with its key word hidden (Revision Mountain). */
 var DAY=864e5;
 var TOPIC=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
 var TECH={concept:'Concept',flow:'Flowchart',mnemonic:'Mnemonic',compare:'Comparison',story:'Story',palace:'Memory palace'};
@@ -109,7 +110,7 @@ var M=(()=>{
     const bad=Object.entries(forg).sort((a,b)=>b[1]-a[1])[0];
     if(bad&&bad[1]>=3&&!L.some(l=>l.k==='l'&&l.tp===bad[0]&&l.t>midnight()))return{h:TOPIC[bad[0]].name,p:`You have missed facts here ${bad[1]} times in three weeks. Relearn it with a different method before more questions.`,go:'topic-'+bad[0],b:'Relearn topic'};
     if(D.length)return{h:`Revise ${D.length} item${D.length>1?'s':''}`,p:`About ${Math.max(1,Math.round(D.length*.3))} min. The ones you are most likely to forget come first.`,go:'revise',b:'Start revision'};
-    const learned=new Set(all().map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x]));
+    const learned=new Set(all().filter(x=>x.id[0]!=='k').map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x]));
     const n=TOPICS.filter(t=>!learned.has(t.id)).sort((a,b)=>{const w=t=>{const s=ss[t.subj];return t.hy+(s.n>=2?2*(1-s.ok/s.n):0)};return w(b)-w(a)})[0];
     if(n){const s=ss[n.subj];return{h:n.name,p:s.n>=2&&s.ok/s.n<.6?`${n.subj} is a weak area: ${s.ok} of ${s.n} correct so far.`:`New ${n.subj} topic. Nothing is due, so this is a good time to learn.`,go:'topic-'+n.id,b:'Learn topic'}}
     return{h:'Mixed questions',p:'Every topic is in your revision schedule and nothing is due today.',go:'qbank',b:'Practise'};
