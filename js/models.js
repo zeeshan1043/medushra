@@ -2,7 +2,7 @@
    p: part -> one line to learn. t: topics that show the model. dir: starting view. push: how far a part moves when taken apart.
    Teaching models, simplified. Draft, awaiting doctor review. */
 var MODELS={
-heart:{n:'The heart',s:'Chambers, great vessels and coronary arteries',dir:[-.1,.12,-1],t:['coronary','cardiac-cycle','acs-med','mi-path','atheroma','hf-med','valve-med','ie-med','antianginal','chd'],p:{
+heart:{n:'The heart',s:'Chambers, great vessels and coronary arteries',dir:[-.1,.12,-1],t:['coronary','heartel-ph','output-ph','thorax-an','heart-ra','cardiac-cycle','acs-med','mi-path','atheroma','hf-med','valve-med','ie-med','antianginal','chd'],p:{
  'Left ventricle':'Forms the apex. Its wall is about three times thicker than the right, as it pumps to the whole body.',
  'Right ventricle':'Forms most of the front surface, so stab wounds hit it most often.',
  'Left atrium':'Forms the base, at the back. It lies in front of the oesophagus and presses on it when it enlarges.',
@@ -13,7 +13,7 @@ heart:{n:'The heart',s:'Chambers, great vessels and coronary arteries',dir:[-.1,
  'Pulmonary veins':'Usually four. They carry blood rich in oxygen to the left atrium. Many attacks of atrial fibrillation start here.',
  'Coronary arteries':'The left anterior descending supplies the front of the septum and the left ventricle. It is the artery blocked most often.',
  'Cardiac veins':'Most drain into the coronary sinus, which opens into the right atrium.'}},
-brain:{n:'The brain',s:'Lobes, cerebellum and brainstem',dir:[-1,.15,-.35],t:['stroke-med','head-ct','cns-path','seizure-med','headache-med','braintum-sx','head-tr','antiep','parkinson','mening-med','delirium'],push:{'Cerebellum':[0,-.35,-.6],'Midbrain':[0,-.25,0],'Pons':[0,-.5,0],'Medulla oblongata':[0,-.8,0]},p:{
+brain:{n:'The brain',s:'Lobes, cerebellum and brainstem',dir:[-1,.15,-.35],t:['stroke-med','cortex-an','basal-an','mse-ps','child-ps','mri-ra','head-ct','cns-path','seizure-med','headache-med','braintum-sx','head-tr','antiep','parkinson','mening-med','delirium'],push:{'Cerebellum':[0,-.35,-.6],'Midbrain':[0,-.25,0],'Pons':[0,-.5,0],'Medulla oblongata':[0,-.8,0]},p:{
  'Frontal lobe':'Movement, planning, behaviour. Broca area lies here on the dominant side.',
  'Parietal lobe':'Touch and body position. Damage on the right side causes neglect of the left.',
  'Temporal lobe':'Hearing, memory, Wernicke area. Herpes encephalitis and many focal seizures start here.',
@@ -22,7 +22,7 @@ brain:{n:'The brain',s:'Lobes, cerebellum and brainstem',dir:[-1,.15,-.35],t:['s
  'Midbrain':'Holds the nuclei of nerves 3 and 4 and the substantia nigra.',
  'Pons':'Holds the nuclei of nerves 5 to 8. A bleed here gives pinpoint pupils and deep coma.',
  'Medulla oblongata':'Holds nerves 9 to 12 and the centres for breathing and heart rate. The motor tracts cross here.'}},
-eye:{n:'The eye',s:'Three coats, lens and chambers, cut open',dir:[.9,.55,.6],t:['glaucoma','visual'],p:{
+eye:{n:'The eye',s:'Three coats, lens and chambers, cut open',dir:[.9,.55,.6],t:['glaucoma','lens-op','retina-op','uvea-op','senses-ph','refr-op','visual'],p:{
  'Sclera':'The white outer coat. It is thinnest behind the insertions of the rectus muscles.',
  'Cornea':'Gives about two-thirds of the focusing power. It has no blood vessels.',
  'Choroid':'The layer of vessels that feeds the outer retina.',
@@ -34,14 +34,14 @@ eye:{n:'The eye',s:'Three coats, lens and chambers, cut open',dir:[.9,.55,.6],t:
  'Macula':'Gives sharp central vision. The fovea has only cones.',
  'Optic disc':'Where the nerve leaves. It has no receptors, so it is the blind spot. It swells in papilloedema.',
  'Optic nerve':'Covered by meninges, as it is an outgrowth of the brain.'}},
-ear:{n:'The inner ear',s:'Hearing and balance',dir:[.3,.9,.75],t:['hearing'],p:{
+ear:{n:'The inner ear',s:'Hearing and balance',dir:[.3,.9,.75],t:['hearing','otitis-en','deaf-en','vertigo-en'],p:{
  'Cochlea':'About two and three-quarter turns. High notes are heard at the base, low notes at the apex.',
  'Vestibule':'Holds the utricle and saccule, which sense straight-line movement and gravity.',
  'Anterior semicircular canal':'Senses nodding. Its nerve is the superior vestibular nerve.',
  'Posterior semicircular canal':'The commonest canal in positional vertigo. Test with Dix-Hallpike, treat with Epley.',
  'Lateral semicircular canal':'Tested by the caloric test. Cold water: fast beat to the opposite side.',
  'Cochlear nerve':'Its cell bodies lie in the spiral ganglion.'}},
-spine:{n:'Lumbar spine',s:'Vertebrae, discs and nerve roots',dir:[-.9,.15,-.75],t:['neuraxial','pm-changes','ms-cord','bone','calcium-med','fracture-nerve'],push:{'Vertebral body':[0,0,.55],'Intervertebral disc':[0,0,1.05],'Spinous process':[0,0,-.75],'Articular processes':[0,0,-.4],'Pedicle and lamina':[0,0,0],'Transverse process':[0,0,-.2],'Cauda equina':[0,0,.15]},p:{
+spine:{n:'Lumbar spine',s:'Vertebrae, discs and nerve roots',dir:[-.9,.15,-.75],t:['neuraxial','cord-an','spine-or','infect-or','pm-changes','ms-cord','bone','calcium-med','fracture-nerve'],push:{'Vertebral body':[0,0,.55],'Intervertebral disc':[0,0,1.05],'Spinous process':[0,0,-.75],'Articular processes':[0,0,-.4],'Pedicle and lamina':[0,0,0],'Transverse process':[0,0,-.2],'Cauda equina':[0,0,.15]},p:{
  'Vertebral body':'Carries the weight. In the lumbar spine it is large and kidney-shaped.',
  'Intervertebral disc':'A soft centre inside a fibrous ring. L4-5 slips most often and presses on the L5 root.',
  'Spinous process':'The part you feel in the midline. A line joining the iliac crests crosses L4, a guide for lumbar puncture.',
@@ -49,7 +49,7 @@ spine:{n:'Lumbar spine',s:'Vertebrae, discs and nerve roots',dir:[-.9,.15,-.75],
  'Articular processes':'Form the facet joints, which guide movement.',
  'Pedicle and lamina':'Form the arch round the canal. A break in the pars between the facets lets the vertebra slip forward.',
  'Cauda equina':'Nerve roots below the end of the cord, which is at about L1 to L2 in adults. A needle at L3-4 is therefore safe.'}},
-neuron:{n:'A neuron',s:'From dendrite to nerve ending',dir:[.1,.1,1],t:['action-pot','cholinergic','gbs-mg'],p:{
+neuron:{n:'A neuron',s:'From dendrite to nerve ending',dir:[.1,.1,1],t:['action-pot','cellmem-ph','local-as','cholinergic','gbs-mg'],p:{
  'Cell body':'Holds the nucleus and Nissl bodies, which make protein.',
  'Nucleus':'Moves to the side when the axon is cut (chromatolysis).',
  'Dendrites':'Receive signals from other cells.',
@@ -57,7 +57,7 @@ neuron:{n:'A neuron',s:'From dendrite to nerve ending',dir:[.1,.1,1],t:['action-
  'Myelin sheath':'Made by Schwann cells in nerves and by oligodendrocytes in the brain and cord. It is lost in Guillain-Barré syndrome and multiple sclerosis.',
  'Nodes of Ranvier':'Gaps full of sodium channels. The impulse jumps from node to node.',
  'Axon terminals':'Release the transmitter when calcium enters. Botulinum toxin blocks this step.'}},
-skin:{n:'The skin',s:'Layers, glands, hair and vessels',dir:[.55,.35,1],t:['bullous','skin-path','wound-sx','burn-sx','skin-sx'],push:{'Epidermis':[0,.75,0],'Hair':[0,1.05,0],'Dermis':[0,.15,0],'Subcutaneous fat':[0,-.45,0],'Artery':[0,-.15,.35],'Vein':[0,-.15,.35],'Nerve':[0,-.15,.35],'Hair follicle':[0,.15,.45],'Sebaceous gland':[0,.15,.45],'Sweat gland':[0,.15,.45]},p:{
+skin:{n:'The skin',s:'Layers, glands, hair and vessels',dir:[.55,.35,1],t:['bullous','lesion-de','eczema-de','skin-path','wound-sx','burn-sx','skin-sx'],push:{'Epidermis':[0,.75,0],'Hair':[0,1.05,0],'Dermis':[0,.15,0],'Subcutaneous fat':[0,-.45,0],'Artery':[0,-.15,.35],'Vein':[0,-.15,.35],'Nerve':[0,-.15,.35],'Hair follicle':[0,.15,.45],'Sebaceous gland':[0,.15,.45],'Sweat gland':[0,.15,.45]},p:{
  'Epidermis':'Has no vessels. Melanocytes and the dividing cells lie in the basal layer.',
  'Dermis':'Collagen, elastic fibres, vessels and nerves. A burn that spares part of it can heal by itself.',
  'Subcutaneous fat':'Insulates and cushions. Insulin is injected here.',
@@ -66,7 +66,7 @@ skin:{n:'The skin',s:'Layers, glands, hair and vessels',dir:[.55,.35,1],t:['bull
  'Sebaceous gland':'Opens into the follicle. Blocked and inflamed, it causes acne.',
  'Sweat gland':'Eccrine glands are sympathetic, but use acetylcholine.',
  'Artery':'Its branches widen to lose heat.','Vein':'Drains the plexus under the dermis.','Nerve':'Free endings sense pain and heat. Leprosy damages these nerves early.'}},
-uterus:{n:'Uterus, tubes and ovaries',s:'Cut open to show the cavity',dir:[.1,.05,1],t:['female-path','ovary-path','sexhorm','contra-og','infert-og','aub-og','endomet-og','ectopic-og','amenor-og','cervix-og','endoca-og','ovaryca-og','pid-og','pcos-og','miscar-og'],p:{
+uterus:{n:'Uterus, tubes and ovaries',s:'Cut open to show the cavity',dir:[.1,.05,1],t:['female-path','repro-ph','ovary-path','sexhorm','contra-og','infert-og','aub-og','endomet-og','ectopic-og','amenor-og','cervix-og','endoca-og','ovaryca-og','pid-og','pcos-og','miscar-og'],p:{
  'Fundus':'The part above the openings of the tubes. Its height is used to follow a pregnancy.',
  'Body of the uterus':'Smooth muscle. Its crossed fibres squeeze the vessels shut after delivery, like living ligatures.',
  'Cervix':'Most cancers start at the transformation zone, where the two linings meet.',
@@ -75,7 +75,7 @@ uterus:{n:'Uterus, tubes and ovaries',s:'Cut open to show the cavity',dir:[.1,.0
  'Fimbriae':'Catch the egg. Many high-grade serous cancers begin here.',
  'Ovary':'Its artery comes straight from the aorta. The right vein joins the vena cava, the left joins the left renal vein.',
  'Ovarian ligament':'Joins the ovary to the uterus. It is a remnant of the gubernaculum.'}},
-nephron:{n:'The nephron',s:'From filter to collecting duct',dir:[0,.05,1],t:['diuretics','raas','nephritic','renal-path','aki-med','nephrotic-med','acid-base','sodium-med','ckd-med'],p:{
+nephron:{n:'The nephron',s:'From filter to collecting duct',dir:[0,.05,1],t:['diuretics','gfr-ph','tubule-ph','raas','nephritic','renal-path','aki-med','nephrotic-med','acid-base','sodium-med','ckd-med'],p:{
  'Glomerulus':'A knot of capillaries that filters about 125 mL a minute.',
  'Bowman capsule':'Catches the filtrate. Podocytes form its inner layer.',
  'Afferent arteriole':'Kept open by prostaglandins. NSAIDs narrow it.',
@@ -86,18 +86,18 @@ nephron:{n:'The nephron',s:'From filter to collecting duct',dir:[0,.05,1],t:['di
  'Distal convoluted tubule':'Thiazides block its Na-Cl pump. Parathyroid hormone saves calcium here.',
  'Collecting duct':'Aldosterone acts on principal cells. ADH puts in aquaporin 2.',
  'Vasa recta':'Slow blood flow that keeps the medulla salty.'}},
-dna:{n:'DNA',s:'Two strands and four bases',dir:[1,.1,.3],t:['genetic-path','oncogenes','gsd'],p:{
+dna:{n:'DNA',s:'Two strands and four bases',dir:[1,.1,.3],t:['genetic-path','dna-bc','rna-bc','nucleo-bc','genetic-pe','tools-bc','oncogenes','gsd'],p:{
  'Strand 5′ to 3′':'Sugar and phosphate. New DNA is always built in this direction.',
  'Strand 3′ to 5′':'Runs the opposite way (antiparallel).',
  'Adenine':'A purine. Pairs with thymine.','Thymine':'A pyrimidine. Found only in DNA. RNA uses uracil.',
  'Guanine':'A purine. Pairs with cytosine.','Cytosine':'A pyrimidine. Its methylation usually silences a gene.',
  'Hydrogen bonds':'Two between A and T, three between G and C. More GC means a higher melting temperature.'}},
-virus:{n:'An enveloped virus',s:'Cut open to show the genome',dir:[-1,.3,.35],t:['hiv','antiviral','hiv-med'],p:{
+virus:{n:'An enveloped virus',s:'Cut open to show the genome',dir:[-1,.3,.35],t:['hiv','hivhep-mi','hiv-cm','dnavir-mi','antiviral','hiv-med'],p:{
  'Envelope':'A lipid coat taken from the host cell. Soap, alcohol and drying destroy it.',
  'Surface spikes':'Proteins that bind the host cell. They are the main target of antibodies and vaccines.',
  'Matrix protein':'Links the envelope to the core.',
  'Genome with nucleocapsid protein':'RNA or DNA wrapped in protein.'}},
-fskull:{n:'The fetal skull',s:'Bones, sutures, fontanelles and diameters',dir:[-.85,.6,.7],t:['pelvis-og','labour-og','malpres-og','operat-og'],p:{
+fskull:{n:'The fetal skull',s:'Bones, sutures, fontanelles and diameters',dir:[-.85,.6,.7],t:['pelvis-og','lower-or','labour-og','malpres-og','operat-og'],p:{
  'Frontal bones':'Two bones at birth, joined later.',
  'Parietal bones':'Two bones. The distance between their bumps is the biparietal diameter.',
  'Occipital bone':'The guide point in a vertex presentation.',

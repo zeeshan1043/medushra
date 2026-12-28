@@ -694,4 +694,235 @@ D Simple and under 5 cm? | Yes | Leave alone | No
 B CA-125. Under 40: AFP, hCG, LDH
 D Risk index over 200? | Yes | Cancer centre | No
 E Repeat scan, or keyhole removal
+@bact-mi Naming a Gram-positive coccus
+S Gram-positive cocci
+D Catalase positive? | No | Streptococcus: look at haemolysis | Yes
+D Coagulase positive? | Yes | S. aureus | No
+D Novobiocin resistant? | Yes | S. saprophyticus | No
+E S. epidermidis
+@steril-mi How clean must it be?
+S An instrument to be used again
+D Touches skin only? | Yes | Low-level disinfectant | No
+D Touches mucosa only? | Yes | Glutaraldehyde 20 min | No
+D Stands heat and steam? | Yes | Autoclave 121 °C, 15 min | No
+E Ethylene oxide or peroxide plasma
+@neiss-mi Contact of a meningitis patient
+S Close contact, meningococcus
+D Pregnant? | Yes | Ceftriaxone, one injection | No
+D A child? | Yes | Rifampicin 2 days | No
+E Ciprofloxacin 500 mg once
+@entero-mi Acute diarrhoea
+S Loose stools, 3 or more a day
+D Very dry or in shock? | Yes | Fluid by vein now | No
+D Blood in the stool? | Yes | Dysentery: azithromycin | No
+D Rice water, outbreak? | Yes | Cholera: ORS, doxycycline once | No
+E ORS, zinc in children, food
+@myco-mi Suspected tuberculosis
+S Cough 2 weeks, fever, weight loss
+B NAAT on sputum
+D TB found? | No | X-ray, repeat, other causes | Yes
+D Rifampicin resistant? | Yes | Test more drugs, BPaLM | No
+E 2 HRZE, then 4 HRE
+@spiro-mi VDRL is positive
+S VDRL or RPR reactive
+D TPHA positive? | No | False positive: lupus, pregnancy | Yes
+D Brain or eye signs? | Yes | Penicillin G by vein, 14 days | No
+D Within one year? | Yes | Benzathine penicillin once | No
+E Benzathine penicillin weekly x 3
+@hivhep-mi Reading hepatitis B
+S HBsAg result
+D HBsAg positive? | Yes | Over 6 months: chronic | No
+D Anti-HBs positive? | No | Anti-HBc IgM: window period | Yes
+D Anti-HBc positive? | Yes | Past infection, immune | No
+E Immune by vaccine
+@arbo-mi Dengue: where to treat
+S Fever, day 2 to 7, NS1 or IgM
+D Shock, bleeding, organ failure? | Yes | Emergency: fluid 10 to 20 mL/kg | No
+D Warning signs? | Yes | Admit, fluid by vein | No
+D Baby, pregnant, old, diabetic? | Yes | Admit and watch | No
+E Home: ORS, paracetamol, daily count
+@tox-fm Unknown poison
+S Airway, breathing, circulation, sugar
+D Corrosive or kerosene? | Yes | No wash, no vomiting | No
+D Within 1 hour, airway safe? | Yes | Charcoal 1 g/kg | No
+D Known antidote? | Yes | Give it now | No
+E Support, dialysis if it helps
+@plant-fm Snake bite
+S Keep still, no cutting, hospital
+B 20-minute clotting test
+D Blood stays liquid? | Yes | 10 vials of antivenom | No
+D Drooping lids, weak neck? | Yes | Antivenom, neostigmine, airway | No
+D Swelling spreads fast? | Yes | Antivenom | No
+E Watch 24 hours, repeat the test
+@consent-fm May I treat without consent?
+S Patient needs treatment
+D Life in danger, cannot consent? | Yes | Treat now in good faith | No
+D Adult and of sound mind? | Yes | Only with own consent | No
+E Ask the guardian or representative
+@design-cm Which study?
+S A question about cause
+D Can you give the exposure? | Yes | Randomised trial | No
+D Is the disease rare? | Yes | Case control: odds ratio | No
+D Is the exposure rare? | Yes | Cohort: relative risk | No
+E Cross-sectional: prevalence
+@stat2-cm Which test?
+S Two sets of data
+D Counts, not numbers? | Yes | Chi-square or Fisher | No
+D Not normal? | Yes | Rank tests | No
+D More than 2 groups? | Yes | ANOVA | No
+D Same people twice? | Yes | Paired t test | No
+E Unpaired t test
+@resp-cm Child with a cough
+S Count breaths for one minute
+D Danger sign or stridor at rest? | Yes | First dose, refer now | No
+D Chest drawn in? | Yes | Amoxicillin, refer if HIV or worse | No
+D Fast breathing? | Yes | Amoxicillin 5 days | No
+E Home care, come back if worse
+@newborn-pe Baby does not cry
+S Dry, warm, stimulate
+D Breathing, pulse over 100? | Yes | Skin to skin with mother | No
+B Mask breaths in the first minute
+D Pulse under 60 after 30 s? | No | Go on with breaths | Yes
+B Tube, compressions 3 to 1, oxygen
+D Still under 60? | No | Go on with breaths | Yes
+E Adrenaline by umbilical vein
+@jaundice-pe Yellow baby
+S Bilirubin and age in hours
+D Started within 24 hours? | Yes | Haemolysis: group, Coombs | No
+D Conjugated, pale stool? | Yes | Ultrasound, biliary atresia | No
+D Over the treatment line? | Yes | Light therapy | No
+E Breast milk, look again tomorrow
+@growth-pe Short child
+S Height under the 3rd centile
+D Growing at normal speed? | Yes | Family or late growth: bone age | No
+D Weight worse than height? | Yes | Food, gut, kidney, heart | No
+D A girl? | Yes | Karyotype, then hormones | No
+E Thyroid, growth hormone tests
+@renal-pe Swollen child
+S Swelling, protein 3+ or 4+
+D Blood, high pressure, low C3? | Yes | Nephritis: furosemide, wait | No
+D Age 1 to 12? | No | Kidney biopsy | Yes
+B Prednisolone 6 + 6 weeks
+D Protein gone in 4 to 6 weeks? | Yes | Steroid sensitive | No
+E Resistant: biopsy, tacrolimus
+@neuro-pe Fit with fever
+S Child 6 months to 5 years
+D Fitting over 5 minutes? | Yes | Midazolam now | No
+D Stiff neck, dull, under 1 year? | Yes | Lumbar puncture | No
+D One side, or twice in a day? | Yes | Complex: look for a cause | No
+E Simple: treat fever, reassure
+@conj-op Red eye
+S Test the sight first
+D Chemical? | Yes | Wash 30 minutes now | No
+D Pain, dim sight, odd pupil? | Yes | Specialist today | No
+D Thick pus? | Yes | Antibiotic drops | No
+E Virus or allergy: no steroid
+@retina-op Sudden painless loss of sight
+S One eye, no pain
+D No red glow? | Yes | Vitreous bleed: ultrasound | No
+D Cherry-red spot? | Yes | Artery block: stroke unit | No
+D Grey, waving retina? | Yes | Detachment: surgeon today | No
+E Vein block or nerve: OCT, MRI
+@vertigo-en Dizzy patient
+S Everything turns
+D Seconds, on turning the head? | Yes | Dix-Hallpike, Epley | No
+D Hours, with a deaf ear? | Yes | Meniere: low salt, betahistine | No
+D Head impulse normal? | Yes | Brain: MRI today | No
+E Vestibular neuritis: steroid early
+@epist-en Nose bleed
+S Lean forward, pinch 15 minutes
+D Stopped? | Yes | Ointment, no picking | No
+D Spot seen in front? | Yes | Silver nitrate | No
+B Front pack
+D Still bleeding? | No | Take out in 24 to 48 h | Yes
+E Back pack, tie the artery
+@deaf-en Which kind of deafness?
+S 512 Hz fork
+D Rinne negative? | No | Nerve loss, or normal | Yes
+D Drum normal? | No | Perforation, fluid, wax | Yes
+D Curve flat (B)? | Yes | Fluid behind the drum | No
+E Otosclerosis or broken chain
+@fract-or Broken limb
+S Pulse, nerve, skin first
+D Pulse lost? | Yes | Straighten, surgeon now | No
+D Open wound? | Yes | Cefazolin in 1 h, wash, tetanus | No
+D Pain on stretch? | Yes | Fasciotomy | No
+E Reduce, hold, move early
+@infect-or Child with a hot joint
+S Will not move the joint
+D Fever, ESR over 40? | No | Transient synovitis: rest | Yes
+B Aspirate
+D Pus or over 50,000 cells? | No | Culture, look again | Yes
+E Open wash, cloxacillin by vein
+@spine-or Back pain
+S Ask for red flags
+D Numb saddle, no urine? | Yes | MRI and surgery tonight | No
+D Cancer, fever, steroid, injury? | Yes | MRI, blood tests | No
+D Weak foot or 6 weeks of pain? | Yes | MRI, spine clinic | No
+E Stay active, painkiller
+@skinf-de Itchy rash
+S Who else itches at home?
+D Family itches at night? | Yes | Scabies: permethrin for all | No
+D Ring with active edge? | Yes | KOH, then antifungal | No
+D Dry skin, bends of limbs? | Yes | Eczema: grease, steroid | No
+E Think of drugs, blood tests
+@drug-de Rash after a drug
+S Stop the drug
+D Skin peels, mouth sore? | Yes | SJS or TEN: burns unit | No
+D Fever, swollen face, liver? | Yes | DRESS: steroid | No
+D Wheals, low pressure? | Yes | Adrenaline in the thigh | No
+E Antihistamine, watch
+@pigm-de White patch
+S Test feeling in the patch
+D Feeling lost? | Yes | Leprosy: smear, MDT | No
+D Fine scale, KOH positive? | Yes | Versicolor: ketoconazole | No
+D Milk white, sharp edge? | Yes | Vitiligo: TSH, cream, UVB | No
+E Pityriasis alba: moisturise
+@schiz-ps Psychosis
+S Drug screen, brain cause out
+D Under 1 month? | Yes | Brief psychosis | No
+D Under 6 months? | Yes | Schizophreniform | No
+B Schizophrenia: drug 1, then drug 2
+D Both failed? | No | Go on 1 to 2 years | Yes
+E Clozapine with weekly count
+@mood-ps Low mood for 2 weeks
+S Ask about danger to life
+D Plan to die, will not eat? | Yes | Admit, ECT if needed | No
+D Mania in the past? | Yes | Bipolar: quetiapine, lithium | No
+D Mild? | Yes | Talking therapy, exercise | No
+E SSRI with talking therapy
+@subst-ps Alcohol withdrawal
+S Thiamine, then glucose
+D Fever, confused, sees things? | Yes | ICU, lorazepam by vein | No
+D Liver disease? | Yes | Lorazepam by score | No
+E Diazepam by score, taper
+@airway-as Cannot intubate
+S Call for help, oxygen
+D Laryngeal mask works? | Yes | Wake or scope through it | No
+D Face mask works? | Yes | Wake the patient | No
+E Cut the cricothyroid membrane
+@cpr-as Cardiac arrest
+S Compressions 30 to 2
+D VF or pulseless VT? | No | Adrenaline now, find cause | Yes
+B Shock, press 2 minutes, shock 2
+B Adrenaline, shock 3, amiodarone 300
+D Pulse back? | No | Go on, treat H and T | Yes
+E ECG, angiogram, no fever
+@icu-as Low pressure
+S Look, touch, echo
+D Neck veins full? | No | Cold: fluid or blood. Warm: sepsis | Yes
+D Heart pumps badly? | Yes | Dobutamine, open artery | No
+E Clot, tamponade or tension
+@contrast-ra Iodine contrast?
+S CT with contrast planned
+D Past severe reaction? | Yes | Other test, or steroid first | No
+D Life in danger? | Yes | Do it now | No
+D GFR under 30? | Yes | Saline, or other test | No
+E Go on. No fasting needed
+@abdo-ra Liver lump on CT
+S Three-phase CT
+D Fills from the edge? | Yes | Haemangioma: leave | No
+D Bright, then washes out? | Yes | Liver cancer | No
+D Central scar? | Yes | Nodular hyperplasia: leave | No
+E Secondary or abscess: look for source
 `.trim().split('\n').forEach(l=>{const k=l[0],x=l.slice(l[0]==='@'?1:2).trim();if(k==='@'){const i=x.indexOf(' ');(o[x.slice(0,i)]=o[x.slice(0,i)]||[]).push(c={t:x.slice(i+1),n:[]})}else c.n.push([k,...x.split(' | ')])});return o})();

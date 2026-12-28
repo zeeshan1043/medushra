@@ -13,10 +13,10 @@ Opening `index.html` directly from a folder also works, without the offline and 
 - Each student's progress stays in their own browser. Profile > Back up or move my progress copies it to another device.
 - Reviews and error reports are kept on the reviewer's device. They send them with "Copy my review".
 - Shared accounts need a backend. `js/store.js` is the only file that reads or saves data, so that is the file to replace.
-- After changing any file, change `V` in `sw.js` so phones pick up the new version.
+- After changing any file, change `V` in `sw.js` so phones pick up the new version. Pictures sit in their own cache (`medushra-pics`); list changed pictures in `D`.
 
 ## Files
-- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`, `js/content-surg.js`, `js/content-obg.js`: complete subjects; `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
+- `js/content-a.js`, `content-b.js`, `content-c.js`: topics, facts and questions; `js/content-deep.js`: in-depth notes and case questions; `js/content-pharm.js`, `js/content-path.js`, `js/content-med.js`, `js/content-surg.js`, `js/content-obg.js` and the other `js/content-<subject>.js` files: one file per subject; `js/content-extra.js`: extra clinical questions and longer wrong options (load it last); `js/algos.js`: decision flowcharts; `js/zoom.js`: picture viewer
 - `js/plates.js`, `img/`: atlas plates and hidden-label positions
 - `js/memory.js`: revision schedule (FSRS) and exam formats
 - `js/practice.js`: rule-based questions and answer marking

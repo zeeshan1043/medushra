@@ -225,3 +225,4 @@ button:not(:disabled):hover,a.btn:hover{border-color:color-mix(in oklab,var(--bt
 .gh{margin:22px 0 10px!important;line-height:1.2}
 .subs:not(.mods){grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
 @media(min-width:1000px){.subs:not(.mods){grid-template-columns:repeat(5,1fr)}}
+
