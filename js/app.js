@@ -442,7 +442,9 @@ const mark=n=>n>0?'+'+n:n===-1/3?'−1/3':'−'+Math.abs(n);
 /* A plate with its labels covered. hi marks one label; show lists the uncovered ones. */
 const credit=id=>PSRC[PLATE[id].s]?'<a class="cr" href="#credits">Picture credit</a>':'';
 const NQ={},nQ=id=>NQ[id]=NQ[id]||(L=>{const h={};return L.map((l,i)=>[l,i]).filter(([l])=>(l.length<6||l[7])&&!h[l[0].toLowerCase()]&&(h[l[0].toLowerCase()]=1)).map(x=>x[1])})(PLATE[id].l),canQ=id=>nQ(id).length>=4;
-const tbH=P=>`<div class="ptw"><table class="ptb c${P.tb.h.length}"><thead><tr>${P.tb.h.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${P.tb.r.map((r,n)=>`<tr>${r.map((x,i)=>i?`<td data-h="${esc(P.tb.h[i])}"${x?'':' class="no"'}>${esc(x)}</td>`:`<th scope="row"${P.tb.c?` style="--k:${P.tb.c[n]}" class="k"`:''}>${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+/* a table whose longest words cannot sit side by side on a 360 px phone turns into cards there */
+const tbW=t=>{const n=t.h.length,wd=x=>Math.max(0,...String(x||'').split(/[\s-]+/).map(w=>[...w].reduce((a,c)=>a+(/[A-Z]/.test(c)?10.6:/[ilj.,:;()'1]/.test(c)?4.6:8.4),0)));let w=0;for(let i=0;i<n;i++)w+=Math.max(wd(t.h[i]),...t.r.map(r=>wd(r[i])))+(n<3?28:18);return w>(n<3?300:318)};
+const tbH=P=>`<div class="ptw"><table class="ptb${P.tb.h.length<4&&tbW(P.tb)?' cd':''} c${P.tb.h.length}"><thead><tr>${P.tb.h.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${P.tb.r.map((r,n)=>`<tr>${r.map((x,i)=>i?`<td data-h="${esc(P.tb.h[i])}"${x?'':' class="no"'}>${esc(x)}</td>`:`<th scope="row"${P.tb.c?` style="--k:${P.tb.c[n]}" class="k"`:''}>${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 /* Labels are set in the app's own type. Where the picture is too small for them, numbers and a key take over. */
 function plate(id,o={}){const P=PLATE[id];if(P.tb)return tbH(P);
   const re=P.l.length&&P.l[0].length>5,sz=re?(P.f>=3.1?1:P.f>=2.2?2:P.f>=1.6?3:4):0,sh=o.show||[],box=l=>`left:${l[1]}%;top:${l[2]}%;width:${l[3]-l[1]}%;height:${l[4]-l[2]}%`,hid=i=>o.hide&&!sh.includes(i)&&(!re||P.l[i][7]);

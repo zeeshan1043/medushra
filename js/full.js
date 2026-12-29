@@ -23,5 +23,12 @@ var FCHK=[
 ["transfusion","Blood donor limits match national criteria.","https://eraktkosh.mohfw.gov.in"],
 ["lung-ca","Share of EGFR mutation in Indian adenocarcinoma: 23 to 33% in two studies.","https://pmc.ncbi.nlm.nih.gov/articles/PMC3790706"],
 ["nephritic","First steroid course in children matches the 2021 Indian guideline.","https://indianpediatrics.net/may2021/461.pdf"],
-["cirrhosis","Obeticholic acid: European licence revoked; note added.","https://www.ema.europa.eu/en/medicines/human/referrals/ocaliva"]];
+["cirrhosis","Obeticholic acid: European licence revoked; note added.","https://www.ema.europa.eu/en/medicines/human/referrals/ocaliva"],
+["antianginal","Beta blocker after infarct: no gain when EF is 50% or more (five pooled trials, 2025).","https://pubmed.ncbi.nlm.nih.gov/41211954/"],
+["asthma","COPD groups set to GOLD 2026: one flare is enough for group E.","https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report"],
+["ulcer","H. pylori: bismuth quadruple for 14 days first, as in ACG 2024.","https://pubmed.ncbi.nlm.nih.gov/39626064/"],
+["gout-ra","Rheumatoid steps follow the EULAR 2025 update.","https://scholarlypublications.universiteitleiden.nl/access/item%3A4308295/view"],
+["tb-dr","India: 2HRZE + 4HRE daily, and BPaLM for resistant TB.","https://tbcindia.mohfw.gov.in/wp-content/uploads/2025/01/National-Guidelines-for-Management-of-DR-TB_Final.pdf"],
+["worm","Malaria treatment follows the national drug policy.","https://ncvbdc.mohfw.gov.in/WriteReadData/l892s/National-Drug-Policy-2013.pdf"],
+["hiv","Lenacapavir twice a year for prevention: WHO 2025.","https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
