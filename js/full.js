@@ -12,5 +12,9 @@ var FCHK=[
 ["mech-ph","Bronchodilator response: 2022 ERS/ATS rule given beside the 12% and 200 mL rule.","https://publications.ersnet.org/content/erj/60/1/2101499.full"],
 ["repro-ph","Semen limits follow the WHO manual, sixth edition (2021).","https://pmc.ncbi.nlm.nih.gov/articles/PMC10929669"],
 ["repro-ph","Mean age at menopause in India about 46 to 47 years: review of house-to-house surveys.","https://www.pubmed.gov/33524647/"],
-["senses-ph","Colour vision loss: Indian range added beside the usual 8%.","https://pmc.ncbi.nlm.nih.gov/articles/PMC6150100"]];
+["senses-ph","Colour vision loss: Indian range added beside the usual 8%.","https://pmc.ncbi.nlm.nih.gov/articles/PMC6150100"],
+["vitfat-bc","Rickets treatment doses match the Global Consensus table.","https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/table/T3"],
+["gluco-bc","Potassium limit before insulin: 3.5 mmol/L in the 2024 consensus, 3.3 in the 2009 one.","https://www.ccjm.org/content/92/3/152/tab-figures-data"],
+["cholest-bc","Indian LDL goal under 50 mg/dL in very high risk: Lipid Association of India.","https://pesquisa.bvsalud.org/bvsvs/resource/pt/mdl-39163073"],
+["haem-bc","Lead: succimer from 45 µg/dL, two drugs from 70 µg/dL. Some centres now pair succimer with calcium EDTA.","https://www.nyc.gov/assets/doh/downloads/pdf/lead/lead-chelation.pdf"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
