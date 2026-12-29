@@ -16,5 +16,12 @@ var FCHK=[
 ["vitfat-bc","Rickets treatment doses match the Global Consensus table.","https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/table/T3"],
 ["gluco-bc","Potassium limit before insulin: 3.5 mmol/L in the 2024 consensus, 3.3 in the 2009 one.","https://www.ccjm.org/content/92/3/152/tab-figures-data"],
 ["cholest-bc","Indian LDL goal under 50 mg/dL in very high risk: Lipid Association of India.","https://pesquisa.bvsalud.org/bvsvs/resource/pt/mdl-39163073"],
-["haem-bc","Lead: succimer from 45 µg/dL, two drugs from 70 µg/dL. Some centres now pair succimer with calcium EDTA.","https://www.nyc.gov/assets/doh/downloads/pdf/lead/lead-chelation.pdf"]];
+["haem-bc","Lead: succimer from 45 µg/dL, two drugs from 70 µg/dL. Some centres now pair succimer with calcium EDTA.","https://www.nyc.gov/assets/doh/downloads/pdf/lead/lead-chelation.pdf"],
+["iron-def","Iron doses match the Anemia Mukt Bharat schedule; WHO 2024 limits added.","https://www.who.int/publications-detail-redirect/9789240088542"],
+["thal-sickle","Crizanlizumab lost its European licence in 2023; voxelotor was suspended in 2024.","https://www.ema.europa.eu/en/news/ema-recommends-suspension-sickle-cell-disease-medicine-oxbryta"],
+["rhd-ie","Penicillin duration after rheumatic fever set to the ICMR workflow.","https://icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf"],
+["transfusion","Blood donor limits match national criteria.","https://eraktkosh.mohfw.gov.in"],
+["lung-ca","Share of EGFR mutation in Indian adenocarcinoma: 23 to 33% in two studies.","https://pmc.ncbi.nlm.nih.gov/articles/PMC3790706"],
+["nephritic","First steroid course in children matches the 2021 Indian guideline.","https://indianpediatrics.net/may2021/461.pdf"],
+["cirrhosis","Obeticholic acid: European licence revoked; note added.","https://www.ema.europa.eu/en/medicines/human/referrals/ocaliva"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
