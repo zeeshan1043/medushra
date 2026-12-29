@@ -48,5 +48,15 @@ var FCHK=[
 ["pneum-med","Shorter courses, steroid in severe cases, lung ultrasound: ATS 2025.","https://academic.oup.com/ajrccm/article/212/1/24/8435770"],
 ["ckd-med","SGLT2 inhibitor and finerenone may start together: ADA 2026.","https://pmc.ncbi.nlm.nih.gov/articles/PMC12690167"],
 ["ckd-med","Anaemia of kidney disease rewritten to KDIGO 2026.","https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"],
-["ild-med","Sarcoidosis: methotrexate as good as prednisone first (PREDMETH, 2025).","https://pubmed.ncbi.nlm.nih.gov/40387020"]];
+["ild-med","Sarcoidosis: methotrexate as good as prednisone first (PREDMETH, 2025).","https://pubmed.ncbi.nlm.nih.gov/40387020"],
+["stroke-med","Stroke: tenecteplase, wider thrombectomy: AHA/ASA 2026.","https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"],
+["sepsis-med","Sepsis care follows Surviving Sepsis 2026.","https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"],
+["dka","New limits for DKA and HHS: consensus report 2024.","https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900"],
+["ms-cord","McDonald criteria revised: optic nerve is the fifth site.","https://pubmed.ncbi.nlm.nih.gov/40975101"],
+["sle-med","Lupus: hydroxychloroquine for all, steroid to 5 mg in 6 months: ACR 2025.","https://pubmed.ncbi.nlm.nih.gov/41182321/"],
+["pancreas-med","Pancreatitis: moderate Ringer lactate, early food: ACG 2024.","https://www.mdcalc.com/guidelines/10120/acg/management-acute-pancreatitis"],
+["cirr-med","Early carvedilol in portal hypertension: Baveno VII.","https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"],
+["adrenal-med","Screen all with hypertension for aldosterone excess: Endocrine Society 2025.","https://pubmed.ncbi.nlm.nih.gov/40658480/"],
+["mening-med","Dexamethasone with the first dose: WHO meningitis guideline 2025.","https://www.ncbi.nlm.nih.gov/books/NBK614846/"],
+["ibd","Early strong treatment in Crohn disease: ACG 2025.","https://gi.org/journals-publications/ebgi/zhai_dalal_sep2025"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
