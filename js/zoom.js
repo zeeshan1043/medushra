@@ -15,4 +15,4 @@ var ZV=(()=>{let d,box,k=1,x=0,y=0,w=0,h=0,last=0,mv=0;const P=new Map();
     box.addEventListener('wheel',e=>{e.preventDefault();zoom(k*Math.exp(-e.deltaY/400),...at(e))},{passive:false});
     d.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='=')zoom(k*1.5);else if(e.key==='-')zoom(k/1.5);else if(e.key==='0')fit()});
     addEventListener('resize',()=>d.open&&fit())}
-  return{open(el){if(!d)make();P.clear();const c=el.cloneNode(true),r=el.getBoundingClientRect();c.dataset.r=r.width/r.height;c.style.aspectRatio='auto';c.querySelectorAll('button').forEach(b=>{b.tabIndex=-1;b.removeAttribute('data-a')});box.replaceChildren(c);d.showModal();fit()}}})();
+  return{open(el){if(!d)make();P.clear();const c=el.cloneNode(true),r=el.getBoundingClientRect();c.dataset.r=r.width/r.height;c.style.aspectRatio='auto';c.querySelectorAll('.pn').forEach(b=>b.remove());c.querySelectorAll('button').forEach(b=>{b.tabIndex=-1;b.removeAttribute('data-a')});box.replaceChildren(c);d.showModal();fit()}}})();
