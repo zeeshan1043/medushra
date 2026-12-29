@@ -123,7 +123,7 @@ var M=(()=>{
     if(D.length)return{h:`Revise ${D.length} item${D.length>1?'s':''}`,p:`About ${Math.max(1,Math.round(D.length*.3))} min. The ones you are most likely to forget come first.`,go:'revise',b:'Start revision'};
     const learned=new Set(all().filter(x=>x.id[0]!=='k').map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x]));
     const n=TOPICS.filter(t=>!learned.has(t.id)).sort((a,b)=>{const w=t=>{const s=ss[t.subj];return t.hy+(s.n>=2?2*(1-s.ok/s.n):0)};return w(b)-w(a)})[0];
-    if(n){const s=ss[n.subj];return{h:n.name,p:s.n>=2&&s.ok/s.n<.6?`${n.subj} is a weak area: ${s.ok} of ${s.n} correct so far.`:`New ${n.subj} topic. Nothing is due, so this is a good time to learn.`,go:'topic-'+n.id,b:'Learn topic'}}
+    if(n){const s=ss[n.subj];return{h:n.name,p:s.n>=2&&s.ok/s.n<.6?`${n.subj} is a weak area: ${s.ok} of ${s.n} correct so far.`:`New ${n.subj} topic. Nothing is due, so this is a good time to learn.`,go:'topic-'+n.id,b:'Learn a topic'}}
     return{h:'Mixed questions',p:'Every topic is in your revision schedule and nothing is due today.',go:'qbank',b:'Practise'};
   }
   return{dkey,midnight,prof,daysLeft,rec,setRec,all,add,learnTopic,preview,rate,undo,R,due,overdue,answer,topicOf,topicStats,subjStats,streak,coach,suggestTech,curve,next,newTopic,pace,plan,week,log,logs};
