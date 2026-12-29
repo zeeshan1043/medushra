@@ -4,8 +4,13 @@
 var FCHK=[
 ["gluteal-an","Sciatic nerve leaves below piriformis as one trunk in about 90%: meta-analysis of 44 studies.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746330/"],
 ["cord-an","Artery of Adamkiewicz: left in 77%, T8 to L1 in 89%: meta-analysis of 60 studies. Corrected from T8 to L2.","https://link.springer.com/article/10.1007/s00234-019-02207-y"],
-["shoulder-an","Axillary nerve 5 to 7 cm below the acromion, closer with the arm lifted. Safe split revised.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840821/"],
+["shoulder-an","Axillary nerve 5 to 7 cm below the acromion, closer with the arm lifted. Safe split revised to about 4 cm.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840821/"],
 ["shoulder-an","Medial clavicular epiphysis: textbook ages and CT ages now both given.","https://link.springer.com/doi/10.1007/s003300050518"],
 ["thorax-an","Left internal thoracic graft open at 10 years: 85% against 61% for vein (Veterans Affairs study).","https://experts.arizona.edu/en/publications/long-term-patency-of-saphenous-vein-and-left-internal-mammary-art/"],
-["gutsupply-an","Right hepatic artery from the superior mesenteric: range widened after comparing studies.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825368/"]];
+["gutsupply-an","Right hepatic artery from the superior mesenteric: range widened after comparing studies.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7825368/"],
+["raas","Who to screen for primary aldosteronism: 2025 guideline added beside the older list.","https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"],
+["mech-ph","Bronchodilator response: 2022 ERS/ATS rule given beside the 12% and 200 mL rule.","https://publications.ersnet.org/content/erj/60/1/2101499.full"],
+["repro-ph","Semen limits follow the WHO manual, sixth edition (2021).","https://pmc.ncbi.nlm.nih.gov/articles/PMC10929669"],
+["repro-ph","Mean age at menopause in India about 46 to 47 years: review of house-to-house surveys.","https://www.pubmed.gov/33524647/"],
+["senses-ph","Colour vision loss: Indian range added beside the usual 8%.","https://pmc.ncbi.nlm.nih.gov/articles/PMC6150100"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
