@@ -4,7 +4,7 @@ FULL["shoulder-an"]={n:[
 ["Clavicle",[
 "Only long bone that lies {horizontally}, and it is subcutaneous along its whole length.",
 "First bone in the body to {start ossifying} (5th to 6th week in the womb), and the only long bone with {two primary centres}.",
-"Shaft ossifies in {membrane}; both ends form in cartilage. The secondary centre at the {sternal end} appears at about 18 to 20 years and fuses by about 25. It is the last epiphysis to fuse, so it helps in age estimation.",
+"Shaft ossifies in {membrane}; both ends form in cartilage. The secondary centre at the {sternal end} is the {last epiphysis to fuse}, so it helps in age estimation. Textbooks say it appears at 18 to 20 years and fuses by about 25. CT studies show it from the early teens, with fusion complete in everyone by about 27.",
 "Medial two thirds are convex forwards, the lateral third is concave forwards. The bone is weakest where the {two curves meet}, and most fractures are in the middle third.",
 "After a fracture the {medial fragment} is pulled up by sternocleidomastoid. The lateral fragment drops with the weight of the arm and is pulled medially by pectoralis major.",
 "The {coracoclavicular ligament} (conoid and trapezoid parts) carries the weight of the arm to the clavicle. The clavicle passes it on to the axial skeleton.",
