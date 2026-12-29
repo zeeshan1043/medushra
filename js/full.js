@@ -58,5 +58,13 @@ var FCHK=[
 ["cirr-med","Early carvedilol in portal hypertension: Baveno VII.","https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"],
 ["adrenal-med","Screen all with hypertension for aldosterone excess: Endocrine Society 2025.","https://pubmed.ncbi.nlm.nih.gov/40658480/"],
 ["mening-med","Dexamethasone with the first dose: WHO meningitis guideline 2025.","https://www.ncbi.nlm.nih.gov/books/NBK614846/"],
-["ibd","Early strong treatment in Crohn disease: ACG 2025.","https://gi.org/journals-publications/ebgi/zhai_dalal_sep2025"]];
+["ibd","Early strong treatment in Crohn disease: ACG 2025.","https://gi.org/journals-publications/ebgi/zhai_dalal_sep2025"],
+["trauma-sx","xABCDE: bleeding before airway: ATLS 11, 2025.","https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/"],
+["thyroid-ca","Smaller operations for small thyroid cancers: ATA 2025.","https://pubmed.ncbi.nlm.nih.gov/41173539/"],
+["breast-ca","Sentinel node may be skipped in chosen women: ASCO 2025.","https://ascopubs.org/doi/10.1200/JCO-25-00099"],
+["stomach-sx","FLOT with durvalumab: MATTERHORN, 2025.","https://ascopost.com/articles/2025/12-december/final-overall-survival-confirms-benefit-of-durvalumab-plus-flot-in-resectable-gastric-and-gastroesophageal-junction-adenocarcinomas/"],
+["periop-sx","GLP-1 drugs: most go on before surgery, 24 hours of liquids: joint guidance 2024.","https://www.eurekalert.org/news-releases/1063110"],
+["head-tr","ICP and CPP limits: Brain Trauma Foundation.","https://guidelinecentral.com/guideline/24234"],
+["burn-sx","Adults now start at 2 mL/kg/%: American Burn Association 2023; Parkland kept for exams.","https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns"],
+["oral-ca","Pembrolizumab around surgery, PD-L1 positive: FDA, June 2025.","https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
