@@ -38,5 +38,15 @@ var FCHK=[
 ["myco-mi","Leprosy: single-dose rifampicin for contacts under India's programme.","https://www.dghs.mohfw.gov.in/nlep.php"],
 ["proto-mi","Amoebic meningoencephalitis in Kerala, 2025: cases and survival.","https://wwwnc.cdc.gov/eid/article/32/9/26-0492"],
 ["myco-mi","Leprosy: three drugs for both groups in India from 1 April 2025.","https://nhm.goa.gov.in/wp-content/uploads/2025/04/D.O-Letter-Revised-Treatment.pdf"],
-["atyp-mi","Trachoma: WHO validated India in October 2024.","https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india"]];
+["atyp-mi","Trachoma: WHO validated India in October 2024.","https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india"],
+["pe-med","Lung clot classes A to E from the 2026 AHA/ACC guideline.","https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415"],
+["acs-med","Drugs, stent and shock advice follow the 2025 ACC/AHA guideline.","https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes"],
+["htn-med","Thresholds, PREVENT and potassium salt: 2025 AHA/ACC guideline.","https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk"],
+["valve-med","TAVI from age 70: ESC/EACTS 2025.","https://www.escardio.org/news/news-room/congress-news/2025-guidelines-valvular-heart-disease/"],
+["arrest","Temperature control for 36 hours, MAP 65: AHA 2025.","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care"],
+["af-med","First shock of 200 J for atrial fibrillation: AHA 2025.","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"],
+["pneum-med","Shorter courses, steroid in severe cases, lung ultrasound: ATS 2025.","https://academic.oup.com/ajrccm/article/212/1/24/8435770"],
+["ckd-med","SGLT2 inhibitor and finerenone may start together: ADA 2026.","https://pmc.ncbi.nlm.nih.gov/articles/PMC12690167"],
+["ckd-med","Anaemia of kidney disease rewritten to KDIGO 2026.","https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"],
+["ild-med","Sarcoidosis: methotrexate as good as prednisone first (PREDMETH, 2025).","https://pubmed.ncbi.nlm.nih.gov/40387020"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
