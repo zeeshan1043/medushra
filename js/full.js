@@ -30,5 +30,13 @@ var FCHK=[
 ["gout-ra","Rheumatoid steps follow the EULAR 2025 update.","https://scholarlypublications.universiteitleiden.nl/access/item%3A4308295/view"],
 ["tb-dr","India: 2HRZE + 4HRE daily, and BPaLM for resistant TB.","https://tbcindia.mohfw.gov.in/wp-content/uploads/2025/01/National-Guidelines-for-Management-of-DR-TB_Final.pdf"],
 ["worm","Malaria treatment follows the national drug policy.","https://ncvbdc.mohfw.gov.in/WriteReadData/l892s/National-Drug-Policy-2013.pdf"],
-["hiv","Lenacapavir twice a year for prevention: WHO 2025.","https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"]];
+["hiv","Lenacapavir twice a year for prevention: WHO 2025.","https://who.int/news/item/14-07-2025-who-recommends-injectable-lenacapavir-for-hiv-prevention"],
+["antibody-mi","India: one free HPV dose for girls of 14 since 28 February 2026.","https://efi.org.in/journal/index.php/JEFI/article/view/546"],
+["anaerobe-mi","C. difficile: fidaxomicin first (IDSA 2021); bezlotoxumab withdrawn in 2025.","https://academic.oup.com/cid/article/73/5/e1029/6310163"],
+["entero-mi","Typhoid resistance in India from a review of studies, 1977 to 2024.","https://doi.org/10.1371/journal.pntd.0014206"],
+["arbo-mi","Dengue NS1 timing follows WHO interim guidance, April 2025; care follows the national guideline 2023.","https://szu.gov.cz/wp-content/uploads/2025/04/Laboratory-testing-for-dengue-virus-Interim-guidance-April-2025.pdf"],
+["myco-mi","Leprosy: single-dose rifampicin for contacts under India's programme.","https://www.dghs.mohfw.gov.in/nlep.php"],
+["proto-mi","Amoebic meningoencephalitis in Kerala, 2025: cases and survival.","https://wwwnc.cdc.gov/eid/article/32/9/26-0492"],
+["myco-mi","Leprosy: three drugs for both groups in India from 1 April 2025.","https://nhm.goa.gov.in/wp-content/uploads/2025/04/D.O-Letter-Revised-Treatment.pdf"],
+["atyp-mi","Trachoma: WHO validated India in October 2024.","https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
