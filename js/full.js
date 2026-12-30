@@ -132,5 +132,8 @@ var FCHK=[
 ["delirium","APA delirium guideline 2025: no antipsychotic to prevent delirium","https://psychopharmacologyinstitute.com/?p=1642878"],
 ["cpr-as","AHA 2025 resuscitation: one chain, infant technique, AF shock 200 J","https://www.ems1.com/ems-training-and-education/mechanical-cpr-stay-and-play-epi-and-more-top-takeaways-from-the-2025-aha-cpr-ecc-guidelines"],
 ["preop-as","Weight-loss injections before surgery: most go on","https://www.eurekalert.org/news-releases/1063110"],
-["icu-as","Surviving Sepsis 2026: pressure, antibiotics, fluid","https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5041"]];
+["icu-as","Surviving Sepsis 2026: pressure, antibiotics, fluid","https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5041"],
+["breast-ra","BI-RADS v2025: what changed, what did not","https://healthmanagement.org/c/imaging/news/bi-rads-v2025-standardises-breast-imaging-reports"],
+["contrast-ra","Contrast and the kidney: low risk with a stable eGFR over 30","https://www.acc.org/latest-in-cardiology/articles/2025/07/28/17/07/contrast-media-in-advanced-cardiovascular-imaging"],
+["contrast-ra","Shellfish allergy does not matter; past reactions: change the agent","https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions?media=full"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
