@@ -81,5 +81,13 @@ var FCHK=[
 ["anc-og","Anemia Mukt Bharat Abhiyaan guidelines, June 2026: cut-offs by trimester, iron doses","https://www.nhm.gov.in/New-Update-2025-26/Nutrition/AMB-guidelines/AMB-Abhiyaan-Guidelines.pdf"],
 ["labour-og","WHO Labour Care Guide: active phase from 5 cm, no fixed alert and action lines","https://pmc.ncbi.nlm.nih.gov/articles/PMC9291293/table/bjo16694-tbl-0001"],
 ["gdm-og","India: single 75 g test, any meal state","https://pmc.ncbi.nlm.nih.gov/articles/PMC6293929"],
-["preeclampsia","Aspirin from early pregnancy, treat from 140/90, birth at 37 weeks without severe features","https://www.aafp.org/pubs/afp/issues/2024/0300/hypertensive-disorders-of-pregnancy.html"]];
+["preeclampsia","Aspirin from early pregnancy, treat from 140/90, birth at 37 weeks without severe features","https://www.aafp.org/pubs/afp/issues/2024/0300/hypertensive-disorders-of-pregnancy.html"],
+["pcos-og","New name (PMOS), May 2026 consensus","https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00717-8/fulltext"],
+["meno-og","FDA label change on hormone treatment, from November 2025","https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products"],
+["cervix-og","India HPV vaccine drive, 28 February 2026: one dose at 14","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2234009"],
+["cervix-og","KEYNOTE-A18: pembrolizumab with chemoradiation","https://pubmed.ncbi.nlm.nih.gov/39288779"],
+["cervix-og","INTERLACE: short chemotherapy before chemoradiation","https://pubmed.ncbi.nlm.nih.gov/39419054/"],
+["endoca-og","FIGO 2023 stages and gene groups","https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588"],
+["infect-og","CMV: valaciclovir 8 g a day after early first infection (European group 2024)","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10999471/"],
+["preterm-og","WHO 2022: steroids before 34 weeks when birth is likely","https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
