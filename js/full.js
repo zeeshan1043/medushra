@@ -127,5 +127,7 @@ var FCHK=[
 ["sti-de","India STI kits (NACO 2024): cefixime now 800 mg, new brown kit; corrected in 3 other topics","https://pmc.ncbi.nlm.nih.gov/articles/PMC12716636/"],
 ["pigm-de","Upadacitinib for vitiligo, approved November 2026","https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"],
 ["psor-de","Icotrokinra for psoriasis, brepocitinib for dermatomyositis (2026)","https://www.dermatologytimes.com/view/evidence-as-our-compass-in-dermatology"],
-["leprosy","Three drugs for all in India; prevalence 0.57","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025105657201.pdf"]];
+["leprosy","Three drugs for all in India; prevalence 0.57","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025105657201.pdf"],
+["schiz-ps","Clozapine limits and 2026 psychiatry approvals","https://psychopharmacologyinstitute.com/publication/2026-in-review-fda-approvals-practice-guidelines-and-label-changes-in-psychiatry/"],
+["delirium","APA delirium guideline 2025: no antipsychotic to prevent delirium","https://psychopharmacologyinstitute.com/?p=1642878"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
