@@ -107,5 +107,10 @@ var FCHK=[
 ["resp-pe","GINA 2026: no salbutamol-only treatment at 6 to 11 years","https://thelimbic.com/?p=20607988"],
 ["resp-pe","Nirsevimab, Indian product information","https://www.sanofi.com/assets/countries/india/docs/science-and-innovation/for-healthcare-professionals/product-information/vaccines/Beyfortus-PI-12-26.pdf"],
 ["endo-pe","Ketoacidosis in children: fluid first, insulin an hour later","https://pmc.ncbi.nlm.nih.gov/articles/PMC10127934/table/T3"],
-["neuro-pe","Gene therapy for spinal muscular atrophy from 2 years, USA, November 2025","https://www.fda.gov/news-events/press-announcements/fda-approves-gene-therapy-treatment-spinal-muscular-atrophy"]];
+["neuro-pe","Gene therapy for spinal muscular atrophy from 2 years, USA, November 2025","https://www.fda.gov/news-events/press-announcements/fda-approves-gene-therapy-treatment-spinal-muscular-atrophy"],
+["law-fm","New criminal codes: hurt, grievous hurt 15 days, negligence, dowry death","https://lotusarise.com/offences-against-the-human-body-law-optional/"],
+["law-fm","Sentences a magistrate may pass (BNSS 23)","https://future.indiankanoon.org/doc/179731116/"],
+["consent-fm","Harish Rana v Union of India, 11 March 2026","https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind"],
+["consent-fm","2023 conduct rules kept on hold","https://nmc.org.in/page/rules-regulations-rules-regulations-nmc"],
+["sexual-fm","Examination of survivors: 24 hours, 7 days, finger test banned","https://www.legalserviceindia.com/Legal-Articles/medical-examination-of-rape-victims-legal-mandates-and-judicial-safeguards/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
