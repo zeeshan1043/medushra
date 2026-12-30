@@ -516,3 +516,4 @@ body{--pg:light-dark(#f4ecdd,#15100e)}body.hued{--pg:light-dark(color-mix(in srg
 .ffg figcaption{flex-wrap:wrap}
 
 .ptb :is(th,td){overflow-wrap:break-word}
+.lad+.sl{margin-top:9px}

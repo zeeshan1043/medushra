@@ -110,16 +110,17 @@ const mnH=(m,how,sc)=>{const sp=s=>s.replace(/\.$/,'').split(/,\s+(?![^(]*\))/).
   return`<div class="mnc"><div class="mnh"><small>Mnemonic</small>${E.some(x=>/^[^=:.]{2,34}\s*[=:]\s*.+$/.test(x))?mnT:''}${(P.length>1&&P.length<5&&P.every(x=>x.length>6)?P:[m]).map(x=>`<strong class="ph">${pick(x)}</strong>`).join('<hr>')}</div><ul class="mnx">${E.map(x=>{const q=x.match(/^([^=:.]{2,34})\s*[=:]\s*(.+)$/);return`<li>${q?`<b>${esc(q[1])}</b><span>${esc(q[2])}</span>`:`<span class="nt">${esc(x)}</span>`}</li>`}).join('')}</ul>${mnS(sc)}</div>`};
 const kw=(x,h)=>x.split(/\{([^}]*)\}/).map((s,i)=>i%2?(h?`<button class="kw" data-a="kw" aria-label="Hidden key word, tap to show">${esc(s)}</button>`:`<b class="ky">${esc(s)}</b>`):esc(s)).join('');
 /* One note line: the words before the first colon become a label, and a long line is broken into its sentences. */
-/* Split at sep only where no key-word brace is open. */
-const spl=(b,re)=>{const o=[];let c='';for(const x of b.split(re)){c=c?c+(re.source[0]===';'?'; ':', ')+x:x;if((c.match(/\{/g)||[]).length===(c.match(/\}/g)||[]).length){o.push(c);c=''}}if(c)o.push(c);return o};
+/* Split at sep only where no key-word brace or bracket is open. */
+const evn=c=>['{}','()'].every(q=>c.split(q[0]).length===c.split(q[1]).length);
+const spl=(b,re)=>{const o=[];let c='';for(const x of b.split(re)){c=c?c+(re.source[0]===';'?'; ':', ')+x:x;if(evn(c)){o.push(c);c=''}}if(c)o.push(c);return o};
 const cap1=s=>s.replace(/^(\{?)([a-z])(?=[a-z]*[ ,.}]|[a-z]*$)/,(m,g,c)=>g+c.toUpperCase());
 const dl=(x,h)=>{const q=x.match(/^([^:{}.]{2,38}):\s+(\S.*)$/s),b=q?cap1(q[2]):x,L=q?`<b class="lb">${esc(q[1])}</b>`:'',e=b.replace(/\.$/,'');
   /* a plain list of short things: chips */
   if(!/[.;:]\s/.test(e)&&(q||/^\{[^}]*\}$/.test(e))){const one=/^\{([^}]*)\}$/.exec(e),I=one?one[1].split(/,\s+(?![^(]*\))/).map(z=>'{'+z+'}'):spl(e,/,\s+(?![^(]*\))/);if(I.length>=3&&I.every(z=>z.length<38))return L+`<span class="chl">${I.map(z=>`<span>${kw(cap1(z.replace(/^(\{?)(and|or) /,'$1')),h)}</span>`).join('')}</span>`}
   /* alternatives set apart by semicolons: a ladder */
-  const S=spl(e,/;\s+/);if(S.length>=3)return L+`<span class="lad">${S.map(z=>`<span>${kw(cap1(z),h)}</span>`).join('')}</span>`;
-  let p=b.length>120?b.split(/(?<=[a-z0-9)}%]\.)\s+(?=[A-Z{0-9])/):[b];if(p.some(s=>(s.match(/\{/g)||[]).length!==(s.match(/\}/g)||[]).length))p=[b];
-  return L+(p.length>1?p.map(s=>`<span class="sl">${kw(s,h)}</span>`).join(''):kw(b,h))};
+  const lad=t=>{const S=spl(t.replace(/\.$/,''),/;\s+/);return S.length>=3?`<span class="lad">${S.map(z=>`<span>${kw(cap1(z),h)}</span>`).join('')}</span>`:''};
+  let p=b.length>120?b.split(/(?<=[a-z0-9)}%]\.)\s+(?=[A-Z{0-9])/):[b];if(p.some(s=>!evn(s)))p=[b];
+  return L+(p.length>1?p.map(s=>lad(s)||`<span class="sl">${kw(s,h)}</span>`).join(''):lad(b)||kw(b,h))};
 /* What a section is about decides its colour and icon. */
 const DKS=[['bad','warning',/complic|danger|emergenc|red flag|harm|side effect|reaction|toxic|poison|overdos|adverse|goes wrong|death|bleed|shock|trap|mistake|error/i],['rx','pill',/treat|drug|manag|therap|dos(e|ing)|surg|operat|vaccin|prevent|antidote|resus|repair|tablet|insulin|steroid|antibiotic|inhibitor|blocker|care\b|what to do|first aid|feeding|diet|control/i],['tx','flask',/test|diagnos|investig|stain|scan|film|imaging|x-ray|\bct\b|\bmri\b|ultrasound|measur|score|criteria|lab\b|labor|screen|histolog|microscop|culture|look|see|find|marker|number|value|formula|count/i],['sg','stethoscope',/clinic|sign|symptom|picture|present|feature|pattern|examin|stage|type|grade|class|compare|apart|others|look-alike|syndrome/i],['wy','dna',/why|cause|mechan|pathogen|how |physiolog|step|risk|source|spread|genetic|gene\b|genes|cycle|pathway|enzyme|hormone|idea|basis|life|transport|action|works/i],['an','tree',/structure|anatom|nerve|muscle|arter|vein|vessel|branch|relation|suppl|pelvis|bone|joint|ureter|gland|layer|wall|lobe|cell|canal|embry|develop|root|plexus|valve|duct|border|part/i]];
 const dkOf=n=>{const m=DKS.find(k=>k[2].test(n[0]));if(m)return m;return null};

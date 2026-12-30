@@ -75,5 +75,11 @@ var FCHK=[
 ["aorta-sx","ESVS 2024: repair at 5.5 cm in men, 5.0 cm in women","https://evtoday.com/articles/2024-mar/highlights-from-the-esvs-2024-clinical-practice-guidelines-on-the-management-of-abdominal-aortoiliac-artery-aneurysms"],
 ["kidca-sx","KEYNOTE-905: enfortumab vedotin with pembrolizumab around cystectomy when cisplatin cannot be used","https://pubmed.ncbi.nlm.nih.gov/41707170/"],
 ["transpl-sx","India: age limit and home-state rule removed for deceased donor organs","https://dghs.mohfw.gov.in/notto.php"],
-["transpl-sx","India: brain-stem death by four doctors, two tests 6 h apart","https://pmc.ncbi.nlm.nih.gov/articles/PMC4874065"]];
+["transpl-sx","India: brain-stem death by four doctors, two tests 6 h apart","https://pmc.ncbi.nlm.nih.gov/articles/PMC4874065"],
+["pph-og","WHO, FIGO, ICM October 2025: act at 300 mL with an abnormal vital sign, or 500 mL; MOTIVE bundle","https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage"],
+["miscar-og","MTP Amendment Act 2021: one doctor to 20 weeks, two to 24, board after","https://mohfw.gov.in/sites/default/files/MTP%20Amendment%20Act%202021.pdf"],
+["anc-og","Anemia Mukt Bharat Abhiyaan guidelines, June 2026: cut-offs by trimester, iron doses","https://www.nhm.gov.in/New-Update-2025-26/Nutrition/AMB-guidelines/AMB-Abhiyaan-Guidelines.pdf"],
+["labour-og","WHO Labour Care Guide: active phase from 5 cm, no fixed alert and action lines","https://pmc.ncbi.nlm.nih.gov/articles/PMC9291293/table/bjo16694-tbl-0001"],
+["gdm-og","India: single 75 g test, any meal state","https://pmc.ncbi.nlm.nih.gov/articles/PMC6293929"],
+["preeclampsia","Aspirin from early pregnancy, treat from 140/90, birth at 37 weeks without severe features","https://www.aafp.org/pubs/afp/issues/2024/0300/hypertensive-disorders-of-pregnancy.html"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
