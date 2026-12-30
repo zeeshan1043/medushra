@@ -66,5 +66,14 @@ var FCHK=[
 ["periop-sx","GLP-1 drugs: most go on before surgery, 24 hours of liquids: joint guidance 2024.","https://www.eurekalert.org/news-releases/1063110"],
 ["head-tr","ICP and CPP limits: Brain Trauma Foundation.","https://guidelinecentral.com/guideline/24234"],
 ["burn-sx","Adults now start at 2 mL/kg/%: American Burn Association 2023; Parkland kept for exams.","https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns"],
-["oral-ca","Pembrolizumab around surgery, PD-L1 positive: FDA, June 2025.","https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck"]];
+["oral-ca","Pembrolizumab around surgery, PD-L1 positive: FDA, June 2025.","https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck"],
+["append","WSES 2025: keyhole surgery within 24 h, antibiotics alone for chosen adults, not first choice in pregnancy","https://read.qxmd.com/read/41604201"],
+["colon-ca","ATOMIC 2025: FOLFOX with atezolizumab in stage 3 dMMR colon cancer","https://ascopost.com/articles/2025/06-june/adding-atezolizumab-to-adjuvant-chemotherapy-improves-disease-free-survival-in-dmmr-colon-cancer/"],
+["colon-ca","PD-1 blocker first in dMMR rectal cancer","https://pubmed.ncbi.nlm.nih.gov/40293177/"],
+["limb-sx","ACC/AHA 2024: rivaroxaban 2.5 mg twice daily with aspirin in symptomatic arterial disease","https://www.ccjm.org/content/93/10/603"],
+["limb-sx","CREST-2: asymptomatic carotid narrowing","https://pubmed.ncbi.nlm.nih.gov/41269206/"],
+["aorta-sx","ESVS 2024: repair at 5.5 cm in men, 5.0 cm in women","https://evtoday.com/articles/2024-mar/highlights-from-the-esvs-2024-clinical-practice-guidelines-on-the-management-of-abdominal-aortoiliac-artery-aneurysms"],
+["kidca-sx","KEYNOTE-905: enfortumab vedotin with pembrolizumab around cystectomy when cisplatin cannot be used","https://pubmed.ncbi.nlm.nih.gov/41707170/"],
+["transpl-sx","India: age limit and home-state rule removed for deceased donor organs","https://dghs.mohfw.gov.in/notto.php"],
+["transpl-sx","India: brain-stem death by four doctors, two tests 6 h apart","https://pmc.ncbi.nlm.nih.gov/articles/PMC4874065"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
