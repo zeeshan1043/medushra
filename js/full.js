@@ -112,5 +112,9 @@ var FCHK=[
 ["law-fm","Sentences a magistrate may pass (BNSS 23)","https://future.indiankanoon.org/doc/179731116/"],
 ["consent-fm","Harish Rana v Union of India, 11 March 2026","https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind"],
 ["consent-fm","2023 conduct rules kept on hold","https://nmc.org.in/page/rules-regulations-rules-regulations-nmc"],
-["sexual-fm","Examination of survivors: 24 hours, 7 days, finger test banned","https://www.legalserviceindia.com/Legal-Articles/medical-examination-of-rape-victims-legal-mandates-and-judicial-safeguards/"]];
+["sexual-fm","Examination of survivors: 24 hours, 7 days, finger test banned","https://www.legalserviceindia.com/Legal-Articles/medical-examination-of-rape-victims-legal-mandates-and-judicial-safeguards/"],
+["commu-op","India blindness survey 2015 to 2019: all figures","https://npcbvi.mohfw.gov.in/writeReadData/mainlinkFile/File341.pdf"],
+["conj-op","WHO validation of trachoma elimination, October 2024","https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india"],
+["retina-op","Whom to screen for ROP in India, and when","https://pmc.ncbi.nlm.nih.gov/articles/PMC10363497/"],
+["retina-op","Tenecteplase in central retinal artery occlusion (NEJM 2026): no gain","https://pubmed.ncbi.nlm.nih.gov/41604638/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
