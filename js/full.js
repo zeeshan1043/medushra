@@ -1,5 +1,5 @@
 /* Questions that come with the full notes. They are added last, so earlier question numbers never change. */
-(()=>{for(const id in FULL){const t=TOPICS.find(x=>x.id===id);if(t)for(const a of FULL[id].q||[])t.qs.push({s:/[\w%)'"]$/.test(a[0])?a[0]+':':a[0],o:a.slice(1,5),why:[a[5],'','',''],d:2})}})();
+(()=>{for(const id in FULL){const t=TOPICS.find(x=>x.id===id);if(t)for(const[qi,a]of(FULL[id].q||[]).entries())t.qs.push({s:STEM[id]&&STEM[id][qi]||(/[\w%)'"]$/.test(a[0])?a[0]+':':a[0]),o:a.slice(1,5),why:[a[5],'','',''],d:2})}})();
 /* Numbers in the full notes that were compared with published studies. */
 var FCHK=[
 ["gluteal-an","Sciatic nerve leaves below piriformis as one trunk in about 90%: meta-analysis of 44 studies.","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746330/"],
