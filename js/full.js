@@ -123,5 +123,9 @@ var FCHK=[
 ["deepneck-en","Button battery: honey, 2-hour removal, late bleeding","https://www.poison.org:443/battery/guideline"],
 ["hearing","Sudden hearing loss guideline","https://www.pubmed.gov/31369359/"],
 ["infect-or","Spinal TB: 12 months of treatment (ICMR workflow)","https://icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf"],
-["emerg-or","Fracture infection: tablets as good as IV (POvIV trial, 2025)","https://orthobuzz.jbjs.org/2025/07/24/whats-new-in-orthopaedic-trauma-2025/"]];
+["emerg-or","Fracture infection: tablets as good as IV (POvIV trial, 2025)","https://orthobuzz.jbjs.org/2025/07/24/whats-new-in-orthopaedic-trauma-2025/"],
+["sti-de","India STI kits (NACO 2024): cefixime now 800 mg, new brown kit; corrected in 3 other topics","https://pmc.ncbi.nlm.nih.gov/articles/PMC12716636/"],
+["pigm-de","Upadacitinib for vitiligo, approved November 2026","https://www.ajmc.com/view/fda-approves-upadacitinib-as-first-systemic-therapy-for-vitiligo"],
+["psor-de","Icotrokinra for psoriasis, brepocitinib for dermatomyositis (2026)","https://www.dermatologytimes.com/view/evidence-as-our-compass-in-dermatology"],
+["leprosy","Three drugs for all in India; prevalence 0.57","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025105657201.pdf"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

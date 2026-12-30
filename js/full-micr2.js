@@ -11,7 +11,7 @@ FULL["neiss-mi"]={n:[
 ["Gonorrhoea",[
 "Men: thick discharge in 2 to 5 days. Women: {half feel nothing}; cervix, then {PID}, infertility, {Fitz-Hugh-Curtis} (violin strings at the liver). Spread: tenosynovitis, skin pustules, moving joint pain, then one septic {knee}. Newborn: pus in the eyes on day {2 to 5}.",
 "Test: {NAAT} (urine, vaginal swab); culture for resistance; Gram stain good in men only.",
-"{Ceftriaxone 500 mg IM once} (CDC; WHO 1 g); add {doxycycline 100 mg twice, 7 days} unless Chlamydia is ruled out. India's kit 1 (grey): azithromycin 1 g + cefixime 400 mg. Treat partners of 60 days. New drugs in 2025: gepotidacin, zoliflodacin."]],
+"{Ceftriaxone 500 mg IM once} (CDC; WHO 1 g); add {doxycycline 100 mg twice, 7 days} unless Chlamydia is ruled out. India's kit 1 (grey): azithromycin 1 g + cefixime 800 mg (400 before the 2024 guideline). Treat partners of 60 days. New drugs in 2025: gepotidacin, zoliflodacin."]],
 ["Haemophilus and its cousins",[
 {t:[["Germ","Needs","Disease"],[["H. INFLUENZAE type b","X (haemin) and V (NAD)","EPIGLOTTITIS, meningitis, cellulitis under 5"],["No-type H. influenzae","X, V","OTITIS, sinus, COPD flares"],["H. DUCREYI","X","CHANCROID: painful, soft; school of FISH; azithromycin 1 g"],["H. influenzae aegyptius","","Pink eye; Brazilian purpuric fever"],["MORAXELLA","","Otitis, COPD"],["HACEK","Slow","Endocarditis; ceftriaxone"]]]},
 "Hib capsule: {PRP} (polyribitol phosphate). Contacts: rifampicin 20 mg/kg for 4 days if a child under 4 at home is not fully vaccinated."]],

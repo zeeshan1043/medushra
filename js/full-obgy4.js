@@ -99,7 +99,7 @@ q:[
 FULL["pid-og"]={n:[
 ["Three discharges",[
 {t:[["","BACTERIAL VAGINOSIS","CANDIDA","TRICHOMONAS"],[["Look","Thin GREY, FISHY","White CURD, no smell","Green-yellow, FROTH"],["Itch","No","YES","Some; STRAWBERRY cervix"],["pH","OVER 4.5","Under 4.5","Over 4.5"],["Under the lens","CLUE cells","Threads (KOH)","MOVES (wet); NAAT best"],["Drug","METRONIDAZOLE 500 x 2, 7 days","FLUCONAZOLE 150 once; pregnant: clotrimazole 7 days","METRONIDAZOLE 500 x 2, 7 days"],["Partner","Now advised in USA if it returns","No","YES"]]]},
-"{Amsel}: 3 of 4: discharge, pH, whiff, clue (20%+). {Nugent}: Gram. Often candida (4 a year): sugar, HIV; weekly 6 months. India syndromic kits: {vaginal: KIT 2 green; cervix: KIT 1 grey (azithromycin 1 g + cefixime 400); ulcer: 3 white; 4 blue; 5 red; belly pain: 6 YELLOW}."]],
+"{Amsel}: 3 of 4: discharge, pH, whiff, clue (20%+). {Nugent}: Gram. Often candida (4 a year): sugar, HIV; weekly 6 months. India syndromic kits: {vaginal: KIT 2 green; cervix: KIT 1 grey (azithromycin 1 g + cefixime 800 mg); ulcer: 3 white; 4 blue; 5 red; belly pain: 6 YELLOW}."]],
 ["Cervix",[
 "{CHLAMYDIA} (commonest bacterial; silent 70%), {GONORRHOEA}: pus, bleeds on touch; {NAAT}. {CEFTRIAXONE 500 mg IM + DOXYCYCLINE 100 x 2, 7 days} (pregnant: AZITHROMYCIN 1 g). Treat partners of 60 days, 7 days no sex, test again at 3 months. {Mycoplasma genitalium}: doxycycline, then moxifloxacin."]],
 ["Pelvic infection (PID)",[
