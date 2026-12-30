@@ -129,5 +129,8 @@ var FCHK=[
 ["psor-de","Icotrokinra for psoriasis, brepocitinib for dermatomyositis (2026)","https://www.dermatologytimes.com/view/evidence-as-our-compass-in-dermatology"],
 ["leprosy","Three drugs for all in India; prevalence 0.57","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025105657201.pdf"],
 ["schiz-ps","Clozapine limits and 2026 psychiatry approvals","https://psychopharmacologyinstitute.com/publication/2026-in-review-fda-approvals-practice-guidelines-and-label-changes-in-psychiatry/"],
-["delirium","APA delirium guideline 2025: no antipsychotic to prevent delirium","https://psychopharmacologyinstitute.com/?p=1642878"]];
+["delirium","APA delirium guideline 2025: no antipsychotic to prevent delirium","https://psychopharmacologyinstitute.com/?p=1642878"],
+["cpr-as","AHA 2025 resuscitation: one chain, infant technique, AF shock 200 J","https://www.ems1.com/ems-training-and-education/mechanical-cpr-stay-and-play-epi-and-more-top-takeaways-from-the-2025-aha-cpr-ecc-guidelines"],
+["preop-as","Weight-loss injections before surgery: most go on","https://www.eurekalert.org/news-releases/1063110"],
+["icu-as","Surviving Sepsis 2026: pressure, antibiotics, fluid","https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5041"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
