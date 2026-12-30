@@ -238,7 +238,7 @@ FULL["endomet-og"]={n:[
 "Nurse, 26, off work 3 days each month since 17; now pain on stool at periods and with sex; trying for a child 14 months. Scan: 'normal'. Told: marry, it will go.",
 {r:[["Pain that stops life is not normal","Ask in each girl: school days lost?"],["Cyclic stool pain + deep pain with sex","Behind the uterus: DEEP endometriosis"],["Finger: nodule on the left ligament, uterus fixed","Expert scan: 14 mm bowel nodule, no sliding"],["She wants a child: no pill","AMH 1.4, husband's sperm good, tubes open"],["Choice A: expert excision, then 6 to 12 months of trying","Pain better too"],["Choice B: IVF first","If 35+, low reserve"],["She takes A: bowel shaved","Pregnant at month 7"],["After birth: DIENOGEST or coil till the next","Or it creeps back"]]}]]],
 q:[
-["Commonest site","Ovary","Tube","Bowel","Bladder","Chocolate cyst."],
+["Commonest site of endometriosis","Ovary","Tube","Bowel","Bladder","Chocolate cyst."],
 ["Ground-glass cyst 3 cm, 33 years, IVF planned, no pain","Go to IVF","Strip it","Drain","Leuprolide 1 year","Saves eggs."],
 ["First treatment of pain, no child wanted now","Pill or progestin with NSAID","GnRH agonist alone","Hysterectomy","Danazol","No scope needed first."],
 ["Lung collapse each month explained by","Spread by blood or through the diaphragm","Back-flow only","Asthma","TB","Thoracic endometriosis."],

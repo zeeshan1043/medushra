@@ -192,7 +192,7 @@ FULL["ectopic-og"]={n:[
 "College girl, 20, pain and loose stool since morning, fainted in the washroom. Pulse 118, BP 84/50. Says no chance of pregnancy; friend present. Drip and dicyclomine given.",
 {r:[["Faint + belly pain in a girl","Urine TEST now, and ask again ALONE, kindly"],["Positive; last period 7 weeks ago","Loose stool = blood on the rectum"],["Scan at the bed, 60 seconds: fluid to the liver","BURST ectopic"],["Theatre in 20 minutes; two units; tranexamic acid","No CT, no hCG number, no waiting"],["1.8 L in the belly, right isthmus burst","Take the tube; left looks fine"],["Anti-D if negative","Same evening"],["Her privacy","She is 20: tell nobody without her word"],["Before home: chlamydia test, contraception, early scan next time","And that it was not her fault"]]}]]],
 q:[
-["Commonest site","Ampulla","Isthmus","Interstitial","Fimbria","70%."],
+["Commonest site of a tubal ectopic pregnancy","Ampulla","Isthmus","Interstitial","Fimbria","70%."],
 ["Steady, 22 mm mass, hCG 1,100, no heartbeat, can return","Methotrexate","Open surgery","Wait only","D and C","Single dose."],
 ["BP 80/40, test positive, belly fluid","Theatre now","Repeat hCG","CT","Methotrexate","Burst."],
 ["hCG 900, then 1,050 at 48 h, empty uterus, mild pain","Suspect ectopic","Normal","Mole","Complete loss","Slow rise."],
