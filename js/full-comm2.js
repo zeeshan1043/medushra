@@ -113,7 +113,7 @@ q:[
 FULL["mch-cm"]={n:[
 ["Counting deaths of mothers",[
 "{Maternal death}: a woman dies while pregnant or within {42 days} of its end, whatever its length or place, from a cause {related to or made worse} by the pregnancy, {not accident}. {Late}: 42 days to 1 year.",
-{t:[["Measure","Bottom","India"],[["MATERNAL MORTALITY RATIO","1 lakh LIVE BIRTHS","88 (2021 to 23)"],["MATERNAL MORTALITY RATE","1 lakh WOMEN 15 to 49","About 6"],["LIFETIME RISK","","About 0.2%"]]]},
+{t:[["Measure","Bottom","India"],[["MATERNAL MORTALITY RATIO","1 lakh LIVE BIRTHS","87 (SRS 2022 to 24; it was 88 for 2021 to 23)"],["MATERNAL MORTALITY RATE","1 lakh WOMEN 15 to 49","About 6"],["LIFETIME RISK","","About 0.2%"]]]},
 "Goal: {under 70 by 2030}; Kerala, Tamil Nadu, Maharashtra and others are there. Direct causes: {BLEEDING first}, hypertension, sepsis, unsafe abortion, obstructed labour. Indirect: {anaemia}, heart, hepatitis. Most die in the {first 24 to 48 hours after birth}.",
 {t:[["The three delays","Fix"],[["1 To DECIDE to seek care","Know danger signs, ASHA, money ready"],["2 To REACH care","102, 108; waiting homes"],["3 To GET care there","LaQshya, blood, staff at 3 a.m."]]]}]],
 ["Counting deaths of babies",[
