@@ -25,7 +25,7 @@ q:[
 ["Most important cell in wound healing","Macrophage","Neutrophil","Lymphocyte","Platelet","It runs the change to repair."],
 ["Highest strength a scar reaches","80%","100%","50%","95%","At about 3 months."],
 ["Scar on the ear lobe larger than the piercing, 8 months","Keloid","Hypertrophic scar","Dermatofibroma","Granuloma","It passes the wound edge."],
-["Antibiotic to prevent wound infection in elective hernia mesh is given","Within 60 minutes before the cut","For five days after the operation","The night before","For 5 days after","One dose."],
+["Antibiotic to prevent wound infection in elective hernia mesh is given","Within 60 minutes before the cut","For five days after the operation","The night before","When the wound turns red","One dose."],
 ["Planned gall bladder removal, no spill, is","Clean-contaminated","Clean","Contaminated","Dirty","Tract opened under control."],
 ["Pink fluid from a midline wound on day 6 means","Burst abdomen is near","Seroma only","Normal healing","Infection only","Re-explore early."],
 ["Vitamin that undoes the effect of steroid on healing","A","C","E","K","25,000 IU a day."],

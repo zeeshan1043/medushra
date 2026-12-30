@@ -29,7 +29,7 @@ q:[
 ["Can write a sentence but cannot read it","Left occipital + splenium","Broca area","Angular gyrus only","Right parietal","Alexia without agraphia."],
 ["Central loss in one eye, upper outer corner lost in the other","Junction of nerve and chiasm","Optic tract near the brain stem","Occipital pole","Both maculae","Wilbrand knee."],
 ["Right parietal tumour: field loss","Left lower quarter","Left upper quarter","Right lower quarter","None","Upper radiation."],
-["Light reflex fibres leave the visual road","Before the lateral geniculate body","In the primary visual cortex","In the cortex","At the chiasm","To the pretectum."]
+["Light reflex fibres leave the visual road","Before the lateral geniculate body","In the primary visual cortex","In the retina","At the chiasm","To the pretectum."]
 ]};
 FULL["neuro-op"]={n:[
 ["The swollen disc",[

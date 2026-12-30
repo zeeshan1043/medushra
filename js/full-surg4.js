@@ -134,7 +134,7 @@ q:[
 ["First drug for colic with normal kidneys","Diclofenac","Morphine","Hyoscine","Paracetamol","NSAID."],
 ["Shock wave is barred in","Pregnancy","Diabetes","Gout","Age 70","And bleeding disorder."],
 ["Hexagon crystals, stones since 14","Cystinuria","Hyperoxaluria","Gout","Tubular acidosis","COLA."],
-["Best diet advice for calcium oxalate stones","Normal calcium, less salt","No milk, more spinach","High protein","Spinach","Low calcium raises oxalate."],
+["Best diet advice for calcium oxalate stones","Normal calcium, less salt","No milk, more spinach","High protein","Little water","Low calcium raises oxalate."],
 ["Scan that proves a true block at the pelvi-ureteric junction","MAG3 with furosemide","DMSA scan at 4 hours","Plain CT","Ultrasound","Washout curve."],
 ["Narrowest part of the ureter","Vesico-ureteric junction","Pelvi-ureteric junction","Pelvic brim","Mid ureter","Most stones stick there."],
 ["Column of stone bits in the ureter after shock wave","Steinstrasse","Staghorn","Randall","Nephrocalcinosis","Drain if fever."]

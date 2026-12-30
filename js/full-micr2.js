@@ -106,7 +106,7 @@ q:[
 ["Weak legs 2 weeks after bloody diarrhoea from chicken","Campylobacter","Shigella","Salmonella","ETEC","Guillain-Barre syndrome."],
 ["To prove that H. pylori has gone","Urea breath test at 4 weeks","Blood IgG test at 4 weeks","Barium meal","Repeat symptoms","Off PPI for 2 weeks."],
 ["Diabetic farmer after the rains, abscesses in spleen and lung","Melioidosis","Tuberculosis","Amoebiasis","Leptospirosis","Burkholderia pseudomallei."],
-["Black necrotic skin spot in a neutropenic man","Pseudomonas aeruginosa","Staphylococcus aureus","S. aureus","Candida","Ecthyma gangrenosum."],
+["Black necrotic skin spot in a neutropenic man","Pseudomonas aeruginosa","Staphylococcus aureus","Aspergillus","Candida","Ecthyma gangrenosum."],
 ["Selective medium on which V. cholerae is yellow","TCBS","XLD","MacConkey","Skirrow","It ferments sucrose."],
 ["Osteomyelitis of the heel after a nail went through a running shoe","Pseudomonas","S. aureus","Salmonella","Clostridium","It lives in the damp foam."],
 ["New Gram-negative rod after two weeks of meropenem. Best drug","Co-trimoxazole","Imipenem","Amikacin","Ceftriaxone","Stenotrophomonas maltophilia."]
@@ -364,7 +364,7 @@ q:[
 ["In Japanese encephalitis the amplifying host is the","Pig","Human","Cow","Dog","Herons keep it going."],
 ["Dead monkeys in a Karnataka forest, man with fever and bleeding","Kyasanur forest disease","Nipah","Dengue haemorrhagic fever","Yellow fever","Haemaphysalis tick."],
 ["Cluster of encephalitis in Kerala, nurse is also ill","Nipah","JE","Chandipura","Rabies","Person to person spread."],
-["Negri bodies are found most in the","Hippocampus and Purkinje cells","Thalamus and anterior horn cells","Anterior horn","Occipital cortex","In the cytoplasm."],
+["Negri bodies are found most in the","Hippocampus and Purkinje cells","Thalamus and anterior horn cells","White matter","Occipital cortex","In the cytoplasm."],
 ["Man back from a Zika area should use condoms for","3 months","1 week","1 year","2 weeks","Virus stays in semen."],
 ["Haematocrit falls from 46 to 33 with fast pulse in dengue shock. Give","Fresh blood","More Ringer","Platelets","Dextran","Hidden bleeding."]
 ]};

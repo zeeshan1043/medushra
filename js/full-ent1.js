@@ -66,7 +66,7 @@ q:[
 ["Dip at 4,000 Hz","Noise","Age","Meniere","Otosclerosis","Boiler-maker's notch."],
 ["Flat type B tympanogram in a child","Fluid in the middle ear","Ossicles pulled apart","Otosclerosis","Normal","Glue."],
 ["Newborn who spent 9 days in intensive care: screen with","BERA","Otoacoustic emission alone","Tuning fork","Whisper","Auditory neuropathy."],
-["Carhart notch is a dip in","Bone conduction at 2,000 Hz","Air at 4,000","Air conduction at 4,000 Hz","Air at 250","Goes after surgery."],
+["Carhart notch is a dip in","Bone conduction at 2,000 Hz","Bone conduction at 500 Hz","Air conduction at 4,000 Hz","Air at 250","Goes after surgery."],
 ["Hearing better in noise, As curve, normal drum","Otosclerosis","Glue ear","Noise loss","Neuroma","Paracusis Willisii."],
 ["Sudden inner-ear deafness 4 days ago. Give","Prednisolone","Wax drops","Antibiotic","Wait 3 weeks","Within 2 weeks."],
 ["Poor speech discrimination out of proportion to the audiogram","Acoustic neuroma","Otosclerosis","Wax","Noise","Behind the cochlea."],

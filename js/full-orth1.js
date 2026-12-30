@@ -135,7 +135,7 @@ q:[
 ["Part of the scaphoid that loses its blood","Near (proximal) pole","Tubercle","Far (distal) pole","All equally","Supply enters distally."],
 ["Cannot straighten the thumb tip 6 weeks after Colles","EPL rupture","Radial nerve","Median nerve","Trigger thumb","Tendon transfer."],
 ["Dinner-fork wrist","Colles","Smith","Barton","Chauffeur","Backward displacement."],
-["Mallet finger care","Splint the end joint straight 6 to 8 weeks","Buddy tape for a week, then free movement","Buddy tape 1 week","Nothing","Day and night."]
+["Mallet finger care","Splint the end joint straight 6 to 8 weeks","Buddy tape for a week, then free movement","Wire the end joint in every case","Nothing","Day and night."]
 ]};
 FULL["hip"]={n:[
 ["The leg tells you",[

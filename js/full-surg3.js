@@ -256,7 +256,7 @@ q:[
 ["Drain on day 3 after Whipple: amylase 4,200","Pancreatic fistula","Bile leak","Chyle","Normal","Over 3 times the blood level."],
 ["Day 12 after Whipple: small bleed in the drain, stops","CT angiogram now","Watch","Remove the drain","Scope next week","Herald of a big bleed."],
 ["Woman of 47, cyst in the tail, CEA 800, amylase low","Mucinous cystic neoplasm","Serous cystadenoma","Pseudocyst","Solid pseudopapillary","Resect."],
-["Migrating thrombophlebitis","Trousseau: pancreatic cancer","Varicose veins with infection","Behcet","Varicose veins","CT belly."],
+["Migrating thrombophlebitis","Trousseau: pancreatic cancer","Varicose veins with infection","Behcet","Cellulitis","CT belly."],
 ["Rash round the groin, sugar high, weight loss, clots","Glucagonoma","Zinc lack","Insulinoma","VIPoma","Necrolytic migratory erythema."],
 ["Stent before Whipple is right if","Cholangitis","Bilirubin 6","Age 60","Always","Else more infection."],
 ["Tumour wraps 270° round the SMA","Locally advanced: chemotherapy","Resectable: Whipple this week","Borderline","Whipple now","Not cut at first."],
