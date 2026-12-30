@@ -23,15 +23,15 @@ FULL["renal-pe"]={n:[
 "Boy, 4, 18 kg (dry 15), third relapse in 7 months. On alternate-day prednisolone. Today swollen, 39.2, tense tender belly, cold hands, pulse 160, albumin 1.4. The plan: 'furosemide for swelling'.",
 {r:[["Cold, pulse 160, swollen","DRY inside: furosemide would finish him"],["Fever + tender belly","PERITONITIS: tap: 1,200 cells, 90% neutrophils; Gram: pairs"],["CEFTRIAXONE 100 mg/kg x 15 = 1.5 g","Now"],["Saline 10 to 20 mL/kg (dry weight): 150 to 300 mL; then albumin 20% 0.5 to 1 g/kg slowly","Furosemide only after"],["On steroid for months + shock","STRESS HYDROCORTISONE 50 mg/m2, then 50 to 100/m2/day"],["Watch: leg, loin, headache","CLOTS: thick blood"],["Day 4 well; relapse steroid begun","60 mg/m2 = 0.65 m2 x 60 = 39: give 40 mg"],["Relapses while on alternate-day drug, twice","Steroid DEPENDENT: levamisole or mycophenolate; check eyes, height, bones"],["Pneumococcal vaccine","The one injection that could have prevented this night"]]}]]],
 q:[
-["First episode: daily prednisolone for","6 weeks, then alternate days 6 weeks","2 weeks","4 weeks and stop","6 months","ISPN 2021."],
-["Relapse means urine protein of","3+ or more for 3 days","1+ for a day","Any protein","2+ once","After remission."],
+["First episode: daily prednisolone for","6 weeks, then alternate days 6 weeks","2 weeks, then stop at once","4 weeks and stop","6 months","ISPN 2021."],
+["Relapse means urine protein of","3+ or more for 3 days","1+ on any single day","Any protein","2+ once","After remission."],
 ["Dark urine 10 days after sore throat, C3 low. At 10 weeks C3 still low","Biopsy","Wait a year","Penicillin","Steroid","C3 glomerulopathy."],
 ["Cola urine on day 1 of a cold, third time, C3 normal","IgA nephropathy","Post-strep","Alport","HUS","Synpharyngitic."],
 ["Commonest germ in peritonitis of nephrotic syndrome","Pneumococcus","E. coli","Staph","Klebsiella","Then gram negatives."],
 ["8-month boy, first febrile urine infection. Scan first","Ultrasound","CT","MAG3","None","Then DMSA."],
 ["Best scan for kidney scars","DMSA","DTPA","Ultrasound","MCUG","After 4 to 6 months."],
 ["eGFR: 120 cm, creatinine 1.0","50","100","25","75","0.413 x 120."],
-["Steroid resistant is said after","6 weeks of daily steroid","2 weeks","12 weeks","6 months","Then biopsy."],
+["Steroid resistant is said after","6 weeks of daily steroid","2 weeks of daily steroid","12 weeks","6 months","Then biopsy."],
 ["Hypokalaemia, alkalosis, normal BP, infant, polyhydramnios","Bartter","Gitelman","Liddle","Conn","Loop defect."]
 ]};
 FULL["endo-pe"]={n:[
@@ -60,15 +60,15 @@ FULL["endo-pe"]={n:[
 {r:[["Pyloric stenosis: K LOW, alkaline","This is the mirror image: SALT-LOSING CRISIS"],["A boy looks normal: that is why he was missed","Dark scrotum: ACTH"],["Blood for 17-OHP, cortisol in 1 minute","Then treat"],["SALINE 60 mL (20/kg), repeat; 10% GLUCOSE 6 mL (2/kg)","With the same line"],["HYDROCORTISONE 25 mg IV","Then 25 mg a day in 4"],["K 7.8, tall T: CALCIUM gluconate 10% 1.5 mL (0.5/kg) slowly","Potassium falls with steroid and salt; insulin seldom needed: danger of low sugar"],["Sodium up by no more than 8 to 10 a day","116 to 125"],["Day 3: feeds; hydrocortisone 1 mg x 3, fludrocortisone 0.1 mg, salt","17-OHP 24,000 returns"],["Parents: SICK DAY card, injection at home, bracelet","Next baby: 1 in 4; gene test. Newborn screen would have caught him at day 5"]]}]]],
 q:[
 ["Dose to start in congenital hypothyroidism","10 to 15 mcg/kg","2 mcg/kg","50 mcg/kg","1 mcg/kg","Before 2 weeks."],
-["Day 14 boy, vomiting, Na 118, K 7","Congenital adrenal hyperplasia","Pyloric stenosis","Renal failure","Reflux","Hydrocortisone, saline."],
+["Day 14 boy, vomiting, Na 118, K 7","Congenital adrenal hyperplasia","Hypertrophic pyloric stenosis","Renal failure","Reflux","Hydrocortisone, saline."],
 ["CAH with high BP and virilised girl","11-beta-hydroxylase","21-hydroxylase","17-alpha","3-beta","DOC keeps salt."],
 ["When is insulin begun in a child's DKA","1 hour after fluids","At once, bolus","After 6 h","When K is 6","0.05 to 0.1 unit/kg/h."],
 ["DKA hour 6: headache, pulse 56, drowsy. First","Mannitol or 3% saline","CT head","Stop fluids only","More insulin","Then image."],
 ["Boy of 7 with testes of 6 mL. Need","MRI brain","Reassure","Bone age only","Testosterone gel","Central, boy: seek a cause."],
 ["First sign of puberty in a boy","Testis 4 mL","Hair","Voice","Height spurt","Prader beads."],
 ["Hypoglycaemia, low ketones, insulin undetectable, after vomiting","Fatty acid oxidation defect","Ketotic hypoglycaemia","Hyperinsulinism","Diabetes","MCAD."],
-["Commonest preventable cause of intellectual disability","Congenital hypothyroidism","PKU","Down","Kernicterus","Screen TSH."],
-["Child on hydrocortisone for CAH has fever and vomits twice","Inject hydrocortisone, come in","Skip the dose","Halve","Paracetamol only","Stress dose."]
+["Commonest preventable cause of intellectual disability","Congenital hypothyroidism","Phenylketonuria","Down","Kernicterus","Screen TSH."],
+["Child on hydrocortisone for CAH has fever and vomits twice","Inject hydrocortisone, come in","Skip the dose","Halve the dose and give paracetamol","Paracetamol only","Stress dose."]
 ]};
 FULL["rash-pe"]={n:[
 ["Name it by the story",[
@@ -94,12 +94,12 @@ q:[
 ["Fever 3 days, falls, then pink rash on the trunk, 9 months","Roseola","Measles","Rubella","Scarlet fever","HHV-6."],
 ["Nodes behind the ears, 3-day rash","Rubella","Measles","Roseola","Fifth","Mild."],
 ["Never for a child with chickenpox","Aspirin","Paracetamol","Calamine","Aciclovir","Reye syndrome."],
-["Sandpaper rash, strawberry tongue, 7 years","Penicillin or amoxicillin 10 days","Aciclovir","Nothing","Steroid","Prevents rheumatic fever."],
+["Sandpaper rash, strawberry tongue, 7 years","Penicillin or amoxicillin 10 days","Aciclovir tablets for 5 days","Nothing","Steroid","Prevents rheumatic fever."],
 ["Purple spots, fever, cold hands. First","Ceftriaxone now","Lumbar puncture","CT","Platelets","Meningococcaemia."],
 ["Lace-like rash; danger for a child with sickle cell disease","Aplastic crisis","Stroke","Splenic abscess","Haemolysis","Parvovirus."],
 ["17-day baby, 38.4, looks well","Full tests, admit, antibiotics","Paracetamol, review","Urine only","Amoxicillin","Under 28 days."],
 ["Commonest complication of measles","Ear infection","Pneumonia","SSPE","Croup","Pneumonia kills most."],
-["Vitamin A for measles, 3 years","2 lakh units on 2 days","1 lakh once","50,000 x 2","None","Over 1 year."],
+["Vitamin A for measles, 3 years","2 lakh units on 2 days","1 lakh units, one dose","50,000 x 2","None","Over 1 year."],
 ["Baby whose mother got chickenpox 1 day after birth","VZIG","Vaccine","Nothing","Aspirin","No antibody has crossed."]
 ]};
 FULL["blood-pe"]={n:[
@@ -129,15 +129,15 @@ FULL["blood-pe"]={n:[
 "Boy, 4. Knee and back pain 5 weeks, wakes at night, limps. ESR 96, Hb 8.1, WBC 5,200 (90% lymphocytes), platelets 1.4 lakh, urate 8. Labelled juvenile arthritis; prednisolone written up.",
 {r:[["Night pain, more pain than swelling","BONE, not joint"],["Hb 8 with platelets only 1.4 lakh in high ESR","In true arthritis platelets are HIGH: 'normal' here is LOW"],["WBC normal does not clear leukaemia","Half have a normal or low count"],["STOP: no steroid","Hides it, harms cure, may set off lysis"],["Film by an expert; LDH 1,400; MARROW: 92% blasts, CD10, CD19","B-ALL"],["Chest film before any sedation","No wide mediastinum"],["Fluids, allopurinol, no potassium","Then induction"],["ETV6-RUNX1; MRD nil at day 29","Good risk: 90%+"],["To the parents","'He has a cancer we can usually cure. Nothing you did or missed caused it.' School goes on; hair comes back"]]}]]],
 q:[
-["Mentzer index 10, HbA2 5.1%","Beta thalassaemia trait","Iron lack","Lead","Sideroblastic","Under 13."],
-["Well child of 4, bruises, platelets 9,000, no wet bleeding","Watch, no contact sport","Platelets","Splenectomy","Marrow at once","ITP."],
+["Mentzer index 10, HbA2 5.1%","Beta thalassaemia trait","Iron deficiency anaemia","Lead","Sideroblastic","Under 13."],
+["Well child of 4, bruises, platelets 9,000, no wet bleeding","Watch, no contact sport","Platelet transfusion today","Splenectomy","Marrow at once","ITP."],
 ["Factor 8 dose, 30 kg, raise to 50% from nil","750 units","1,500","300","3,000","30 x 50 x 0.5."],
-["Commonest cancer of childhood","Acute lymphoblastic leukaemia","Brain tumour","Wilms","AML","Peak 2 to 5."],
+["Commonest cancer of childhood","Acute lymphoblastic leukaemia","Brain tumour","Wilms tumour of the kidney","AML","Peak 2 to 5."],
 ["Good sign in ALL","Hyperdiploidy","Philadelphia chromosome","Age 11 months","KMT2A","ETV6-RUNX1 too."],
 ["Penicillin daily to 5 years in sickle disease guards against","Pneumococcus","Staph","Salmonella","Malaria","Spleen lost."],
-["White pupil at 1 year","Retinoblastoma until proved not","Cataract only","Normal","Toxocara","Urgent."],
+["White pupil at 1 year","Retinoblastoma until proved not","Cataract: review in 6 months","Normal","Toxocara","Urgent."],
 ["Haemophilia B: units of factor 9 for 10 kg, raise 60%","600","300","1,200","60","Factor 1."],
-["Fever, neutrophils 100 on chemo","Broad antibiotic within the hour","Wait for culture","Oral amoxicillin","Paracetamol","Pseudomonas cover."],
+["Fever, neutrophils 100 on chemo","Broad antibiotic within the hour","Wait for the blood culture report","Oral amoxicillin","Paracetamol","Pseudomonas cover."],
 ["Term baby, 10 weeks, Hb 9.8, thriving","Normal","Iron","Transfuse","Marrow","Physiological nadir."]
 ]};
 FULL["neuro-pe"]={n:[
@@ -164,11 +164,11 @@ FULL["neuro-pe"]={n:[
 "Girl, 6 months. For 3 weeks she bends forward, arms out, 20 times in a row on waking, cries between. Colic drops given. She no longer smiles or reaches. Two pale leaf-shaped patches on the back.",
 {r:[["Clusters + waking + LOST the smile","INFANTILE SPASMS: an emergency of the mind, not of the minute"],["Film it on the phone","The best test a parent can bring"],["EEG today: chaos: hypsarrhythmia","Include sleep"],["Wood's lamp: ash-leaf spots; heart scan had 'a lump' before birth","TUBEROUS SCLEROSIS"],["VIGABATRIN 50 rising to 150 mg/kg/day","First choice in tuberous sclerosis; eyes tested"],["Not TSC? ACTH or prednisolone 40 to 60 mg a day 2 weeks","Within 7 days of knowing"],["MRI: tubers; kidney scan, eyes, genes","B6 tried once"],["Day 6: spasms stop; EEG clears; week 3 she smiles","Each week of delay costs points for life"],["'Colic' comes in evenings, legs up, and the child still grows in skill","Never a baby who unlearns"]]}]]],
 q:[
-["Simple febrile fit, 18 months, now playing. Do","Find the fever's cause, explain","EEG","CT","Valproate","No tests needed."],
-["Fit for 7 minutes, no vein. Give","Midazolam in the nose or IM","Phenytoin IM","Wait","Paracetamol","0.2 to 0.3 mg/kg."],
+["Simple febrile fit, 18 months, now playing. Do","Find the fever's cause, explain","EEG","CT of the head and valproate","Valproate","No tests needed."],
+["Fit for 7 minutes, no vein. Give","Midazolam in the nose or IM","Phenytoin into the thigh muscle","Wait","Paracetamol","0.2 to 0.3 mg/kg."],
 ["Stares 15 times a day, 3 Hz spike-wave","Ethosuximide","Carbamazepine","Vigabatrin","Phenytoin","Absence."],
 ["Spasms in a baby with tuberous sclerosis","Vigabatrin","ACTH","Valproate","Ethosuximide","Watch sight."],
-["Floppy, bright, no jerks, tongue flickers","Spinal muscular atrophy","Down","Asphyxia","Hypothyroid","SMN1."],
+["Floppy, bright, no jerks, tongue flickers","Spinal muscular atrophy","Down","Birth asphyxia of the brain","Hypothyroid","SMN1."],
 ["CSF 2,400 cells, 92% neutrophils, sugar 12. Add before the antibiotic","Dexamethasone","Mannitol","Aciclovir","Nothing","Hearing."],
 ["Climbs up his own legs, big calves, 4 years. First test","CK","EMG","Biopsy","MRI","Then gene."],
 ["Seven brown patches and armpit freckles","Neurofibromatosis 1","McCune-Albright","Tuberous sclerosis","Normal","Check vision."],
@@ -199,13 +199,13 @@ FULL["genetic-pe"]={n:[
 "Baby girl, 6 hours old, floppy, slanting eyes, single creases. The father asks the nurse 'What is wrong? Everyone is whispering.' Mother is 26.",
 {r:[["Examine first: heart, belly, cataract","Loud S2; passed meconium"],["Tell BOTH, together, today, seated, baby in arms, her NAME used","Not in a corridor; no phone; no 'Mongol'"],["'Congratulations. We see signs that make us think of Down syndrome. A blood test will tell for sure.'","Then silence"],["QF-PCR 48 h; KARYOTYPE for the kind","Mother is 26: translocation is possible: matters for the next child"],["ECHO: complete AV canal","Repair at 3 to 6 months, before lungs harden"],["Feeds: slow, small; TSH; blood count: blasts 8%","Passing leukaemia: watch weekly; 20% get AML by 4"],["Karyotype 46,XX,der(14;21)","Test both parents: mother a carrier: 10 to 15% next time; her sister too"],["Give a photo of a girl of 20 at work; a phone number of a family","What parents say helped most"],["Therapy from month 1; vaccines as all","See again in a week: they heard a tenth today"]]}]]],
 q:[
-["Commonest heart defect in Down syndrome","Atrioventricular canal defect","VSD alone","Fallot","ASD secundum","Echo in all."],
-["Down child has a 14;21 translocation. Next","Karyotype of parents","Nothing","NIPT","Array","Recurrence differs."],
+["Commonest heart defect in Down syndrome","Atrioventricular canal defect","Isolated ventricular septal defect","Fallot","ASD secundum","Echo in all."],
+["Down child has a 14;21 translocation. Next","Karyotype of parents","Nothing more is needed","NIPT","Array","Recurrence differs."],
 ["Clenched hands, rocker-bottom feet","Edwards","Patau","Down","Turner","18."],
 ["Laughs, no speech, fits, wobbles. Lost from","Mother's 15q","Father's 15q","22q","7q","Angelman: UBE3A."],
-["Friendly child, elfin face, murmur","Supravalvular aortic stenosis","Pulmonary stenosis","Coarctation","VSD","Williams."],
+["Friendly child, elfin face, murmur","Supravalvular aortic stenosis","Peripheral coarctation of the aorta","Coarctation","VSD","Williams."],
 ["Disease never passed from father to son","Haemophilia A","Marfan","Achondroplasia","NF1","X-linked."],
-["First genetic test for delay with several faults","Chromosomal microarray","Karyotype","FISH","Single gene","Finds 15 to 20%."],
+["First genetic test for delay with several faults","Chromosomal microarray","Standard karyotype with banding","FISH","Single gene","Finds 15 to 20%."],
 ["Brother has cystic fibrosis; she is well. Chance she is a carrier","2/3","1/2","1/4","1/3","Not ill removes one of four."],
 ["All children of an ill mother have it, none of an ill father","Mitochondrial","X-linked","Dominant","Recessive","From the egg."],
 ["Low calcium, truncus, no thymus shadow","22q11 deletion","Down","CHARGE","Williams","DiGeorge."]
@@ -237,10 +237,10 @@ q:[
 ["Maintenance for 14 kg a day","1,200 mL","1,400","1,000","700","1,000 + 200."],
 ["Cuffed tube for a child of 6","5.0","5.5","4.0","6.0","6/4 + 3.5."],
 ["First shock in VF, 20 kg","40 J","20 J","200 J","80 J","2 J/kg."],
-["Infant of 7 months cannot cough, blue, awake","5 back blows, 5 chest thrusts","Belly thrusts","Finger sweep","Upside down shake","Repeat."],
+["Infant of 7 months cannot cough, blue, awake","5 back blows, 5 chest thrusts","5 belly thrusts, then a finger sweep","Finger sweep","Upside down shake","Repeat."],
 ["Anaphylaxis, 4 years. Adrenaline 1:1,000 IM","0.15 mL","0.5 mL","1.5 mL","0.03 mL","Thigh."],
 ["Lowest normal systolic BP at 5 years","80","70","90","60","70 + 10."],
-["Drank kerosene, coughs. Do not","Pass a tube or make him vomit","Give oxygen","Watch 6 h","Film the chest","Aspiration."],
+["Drank kerosene, coughs. Do not","Pass a tube or make him vomit","Give oxygen if he needs it","Watch 6 h","Film the chest","Aspiration."],
 ["Button battery stuck in the gullet: remove within","2 hours","24 hours","48 hours","6 days","Burns a hole."],
 ["Snake antivenom for a child of 10 kg against an adult","Same dose","Half","One tenth","By weight","Same venom."]
 ]};
@@ -265,7 +265,7 @@ FULL["metab-pe"]={n:[
 {r:[["Breathes fast, lungs clear, ALKALINE","The brain is driving it: AMMONIA"],["Ammonia 840 (on ice, repeated)","Lactate normal, ketones nil"],["Boy + dead brother","OTC lack: X-linked: the mother carries"],["Stop milk; glucose 10% at 8 mg/kg/min + lipid","Calories stop his own protein breaking"],["Call dialysis NOW: haemofiltration","Over 500: hours decide his mind; exchange transfusion does not work"],["Meanwhile BENZOATE 750 mg (250/kg) in 90 min, ARGININE 200 to 600 mg/kg by diagnosis","Then the same over 24 h"],["OROTIC ACID high, citrulline low","Confirmed; gene"],["Ammonia 90 at 14 h; wakes day 2","Low protein diet, phenylbutyrate, citrulline; LIVER TRANSPLANT at 6 to 12 months"],["Mother, aunts tested; next pregnancy villus","The brother's death is explained at last"],["Lesson","A test of ammonia costs less than the second antibiotic"]]}]]],
 q:[
 ["Drowsy newborn, ammonia 700, respiratory alkalosis","Urea cycle defect","Organic acidaemia","Sepsis","Maple syrup","OTC."],
-["Orotic acid raised with high ammonia","Ornithine transcarbamylase lack","CPS1 lack","Arginase lack","Propionic","CPS1: not raised."],
+["Orotic acid raised with high ammonia","Ornithine transcarbamylase lack","CPS1 (carbamoyl phosphate) lack","Arginase lack","Propionic","CPS1: not raised."],
 ["Cataract, jaundice, E. coli sepsis after milk feeds","Galactosaemia","Fructose intolerance","Tyrosinaemia","Wilson","GALT."],
 ["Smell of sweaty feet","Isovaleric acidaemia","PKU","MSUD","Trimethylaminuria","Organic acid."],
 ["Low sugar without ketones after a night of vomiting","MCAD deficiency","Ketotic hypoglycaemia","von Gierke","Galactosaemia","Avoid fasting."],
@@ -273,7 +273,7 @@ q:[
 ["Infant: floppy, huge heart, big tongue","Pompe","von Gierke","McArdle","Cori","Acid maltase."],
 ["Lens dislocated down and in, clots","Homocystinuria","Marfan","Ehlers","Weill","Marfan: up."],
 ["Big spleen, bone pain, crumpled-paper cells","Gaucher","Niemann-Pick","Hunter","Leukaemia","Enzyme therapy."],
-["First step in a suspected inborn error in crisis","Stop protein, give glucose","More milk","Bicarbonate only","Fast","Turn catabolism off."]
+["First step in a suspected inborn error in crisis","Stop protein, give glucose","More milk","Give bicarbonate and go on feeding","Fast","Turn catabolism off."]
 ]};
 FULL["rheum-pe"]={n:[
 ["Kawasaki disease",[
@@ -303,12 +303,12 @@ q:[
 ["Greatest danger in Kawasaki","Coronary aneurysm","Kidney failure","Stroke","Deafness","Echo."],
 ["Purple bumps on buttocks, platelets 3 lakh, belly pain","IgA vasculitis","ITP","Meningococcus","HUS","Watch urine."],
 ["How long to test urine after IgA vasculitis","6 months","1 week","2 weeks","5 years for all","Weekly, then monthly."],
-["Girl of 3, swollen knee 8 weeks, ANA +. Must see","Eye doctor, slit lamp 3-monthly","Dermatologist","Surgeon","None","Silent uveitis."],
-["Still disease worsens, platelets and ESR fall, ferritin 22,000","Macrophage activation","Remission","Sepsis only","Leukaemia","Treat at once."],
-["Hot hip, 39, cannot stand, ESR 70, WBC 17,000","Drain the joint today","Ibuprofen","Rest, review","MRI next week","Septic."],
-["Heavy boy of 12, knee pain, limp, foot turns out","Slipped upper femoral epiphysis","Perthes","JIA","Osgood","Film both hips, frog view."],
+["Girl of 3, swollen knee 8 weeks, ANA +. Must see","Eye doctor, slit lamp 3-monthly","Dermatologist","Surgeon, for a knee wash-out","None","Silent uveitis."],
+["Still disease worsens, platelets and ESR fall, ferritin 22,000","Macrophage activation","Remission of the disease","Sepsis only","Leukaemia","Treat at once."],
+["Hot hip, 39, cannot stand, ESR 70, WBC 17,000","Drain the joint today","Ibuprofen and bed rest","Rest, review","MRI next week","Septic."],
+["Heavy boy of 12, knee pain, limp, foot turns out","Slipped upper femoral epiphysis","Perthes","Transient synovitis of the hip","Osgood","Film both hips, frog view."],
 ["Live vaccine after IVIG for Kawasaki: wait","11 months","1 month","3 weeks","None","Antibody blocks it."],
-["High risk at diagnosis in the 2024 American statement","6 months or younger, or coronary Z 2.5+","Girl","Rash","Age over 8","Add steroid or infliximab."]
+["High risk at diagnosis in the 2024 American statement","6 months or younger, or coronary Z 2.5+","Girl","Rash","Age over 8, or fever for 5 days only","Add steroid or infliximab."]
 ]};
 FULL["cf-pe"]={n:[
 ["Cystic fibrosis",[
@@ -333,14 +333,14 @@ FULL["cf-pe"]={n:[
 "Girl, 6, 13 kg. Cough with green phlegm since 8 months. Two full TB treatments without any positive test; third planned. Eats like two, stools float. Fingers clubbed. In May each year she 'faints'. A sister died at 1 year of 'pneumonia'.",
 {r:[["TB never proved, never better","Stop and think again"],["Greedy but starving + floating stool","FAT is lost: pancreas"],["Clubbing, green phlegm, upper lobes on film","Bronchiectasis"],["Faints in May; Na 126, Cl 82, bicarbonate 34","Salt lost in sweat"],["'Does she taste salty when you kiss her?'","The mother cries: 'I always thought it was me'"],["SWEAT chloride 104 and 98; elastase under 15","CYSTIC FIBROSIS; genes sent"],["Sputum: mucoid PSEUDOMONAS","IV ceftazidime + tobramycin 14 days; then inhaled; azithromycin"],["Lipase 1,000 units/kg each meal; ghee, nuts, A, D, E, K; salt 2 to 4 g more a day in heat","2.1 kg in 2 months"],["Physio taught to both parents, saline 3%","The true daily drug"],["Genes: F508del / other: a modulator would work","Rare disease centre, trial, support group; test the baby on the way"]]}]]],
 q:[
-["Sweat chloride that proves cystic fibrosis","60 mmol/L or more, twice","30","40","20","Pilocarpine."],
+["Sweat chloride that proves cystic fibrosis","60 mmol/L or more, twice","Under 30 mmol/L, twice","40","20","Pilocarpine."],
 ["Newborn: no meconium, soap-bubble film. Think of","Cystic fibrosis","Down","Hypothyroid","Rubella","Meconium ileus."],
-["Late lung germ that marks decline","Pseudomonas aeruginosa","Pneumococcus","Mycoplasma","Staph","Mucoid."],
+["Late lung germ that marks decline","Pseudomonas aeruginosa","Pneumococcus","Mycoplasma pneumoniae","Staph","Mucoid."],
 ["Baby in summer: Na 124, Cl 80, pH 7.55, poor growth","Cystic fibrosis","Pyloric stenosis only","Bartter always","CAH","Pseudo-Bartter."],
-["Well child, wet cough daily for 6 weeks, film near normal","Co-amoxiclav 2 to 4 weeks","Inhaled steroid","TB drugs","Codeine","Protracted bacterial bronchitis."],
-["Heart on the right, glue ear, sinusitis, wet cough from birth","Primary ciliary dyskinesia","CF","Asthma","Bruton","Kartagener."],
-["Boy, 9 months, third pneumonia, no tonsils","Bruton agammaglobulinaemia","SCID","CGD","IgA lack","BTK."],
+["Well child, wet cough daily for 6 weeks, film near normal","Co-amoxiclav 2 to 4 weeks","Inhaled steroid for 3 months","TB drugs","Codeine","Protracted bacterial bronchitis."],
+["Heart on the right, glue ear, sinusitis, wet cough from birth","Primary ciliary dyskinesia","CF","Severe allergic asthma","Bruton","Kartagener."],
+["Boy, 9 months, third pneumonia, no tonsils","Bruton agammaglobulinaemia","Severe combined immunodeficiency","CGD","IgA lack","BTK."],
 ["Eczema, bruises, small platelets, boy","Wiskott-Aldrich","ITP","Job","DiGeorge","WASP."],
-["Diet advice in cystic fibrosis","High fat, high energy, enzymes","Low fat","Low salt","Low protein","Never cut fat."],
+["Diet advice in cystic fibrosis","High fat, high energy, enzymes","Low fat, low salt, no enzymes","Low salt","Low protein","Never cut fat."],
 ["Cough loud like a goose, gone in sleep, 10 years","Habit cough","Croup","Asthma","Pertussis","Suggestion therapy."]
 ]};

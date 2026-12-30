@@ -74,9 +74,9 @@ q:[
 ["Migraine attack in a woman with a past infarct. Give","Rimegepant","Sumatriptan","Ergotamine","Rizatriptan","Gepants do not narrow vessels."],
 ["Triptans act on","5-HT1B and 1D","5-HT3","5-HT2A","5-HT4","Agonists."],
 ["Attack of cluster headache: first step","High-flow oxygen","Oral ergot","Indometacin","Morphine","With sumatriptan injection."],
-["Migraine with aura forbids","Combined oral contraceptive","Copper IUD","Progestogen pill","Paracetamol","Stroke risk."],
+["Migraine with aura forbids","Combined oral contraceptive","Copper IUD","Progestogen-only pill","Paracetamol","Stroke risk."],
 ["Prevention in a thin woman who sleeps badly","Amitriptyline","Topiramate","Valproate","Flunarizine first","Watch weight."],
-["Headache that always yields to indometacin","Paroxysmal hemicrania","Cluster","Migraine","Tension","And hemicrania continua."],
+["Headache that always yields to indometacin","Paroxysmal hemicrania","Cluster headache in men","Migraine","Tension","And hemicrania continua."],
 ["Which drug blocks CGRP receptor by mouth for prevention?","Atogepant","Erenumab","Lasmiditan","Telotristat","Erenumab is an injection."]
 ]};
 FULL["gout-ra"]={n:[
@@ -102,7 +102,7 @@ q:[
 ["In rheumatoid arthritis methotrexate is taken","Once a week","Daily","Twice a week","Monthly","Daily use has killed patients."],
 ["Rescue in methotrexate poisoning","Folinic acid","Folic acid","Vitamin B12","Mesna","It does not need DHFR."],
 ["Gout attack in a man with CKD 4 on warfarin. Best choice","Prednisolone for 5 days","Indometacin","Colchicine full dose","Allopurinol","Watch INR."],
-["When starting allopurinol, also give","Low-dose colchicine","Aspirin","Probenecid","Furosemide","Prevents flares for 3 to 6 months."],
+["When starting allopurinol, also give","Low-dose colchicine","Aspirin","High-dose probenecid","Furosemide","Prevents flares for 3 to 6 months."],
 ["Biologic for a woman planning pregnancy","Certolizumab","Rituximab","Tocilizumab","Tofacitinib","No Fc part, so little crosses."],
 ["Shingles and leg vein clot after a new arthritis tablet. Drug","Tofacitinib","Hydroxychloroquine","Sulfasalazine","Leflunomide","JAK inhibitor."],
 ["Before adalimumab, which is essential?","Test for latent TB","Eye check","Bone scan","Sperm count","TNF holds granulomas."],
@@ -132,14 +132,14 @@ FULL["asthma"]={n:[
 {r:[["Now","Call ICU; do not leave her"],["Magnesium IV, repeat nebulisers with oxygen",""],["Ketamine 1 to 2 mg/kg + rocuronium, largest tube","If she tires"],["Ventilate","6 to 8 mL/kg, rate 8 to 12, I:E 1:4; accept high CO2"],["Pressure falls after the tube","Disconnect and let air out; then think pneumothorax"]]},
 {x:"All preventers fail if the inhaler is used badly. Watch the technique at every visit. MDI: slow and deep, with spacer. Dry powder: fast and hard."}]]],
 q:[
-["Preferred reliever for a man of 24 with mild asthma","Budesonide-formoterol as needed","Salbutamol alone","Montelukast","Salmeterol","GINA track 1."],
+["Preferred reliever for a man of 24 with mild asthma","Budesonide-formoterol as needed","Salbutamol four times a day","Montelukast","Salmeterol","GINA track 1."],
 ["COPD patient with 2 flares and eosinophils of 420. Start","LABA + LAMA + ICS","ICS alone","Theophylline","SABA only","Group E with high eosinophils."],
 ["Severe asthma with low eosinophils, normal IgE. Biologic that may still help","Tezepelumab","Omalizumab","Mepolizumab","Benralizumab","Anti-TSLP acts upstream."],
 ["Antibody against the IL-5 receptor","Benralizumab","Mepolizumab","Dupilumab","Omalizumab","It also kills eosinophils through NK cells."],
-["Asthma attack, silent chest, CO2 44. Next","Call intensive care, magnesium, ready to ventilate","Reassure, as gas is normal","Give diazepam","Aminophylline only","Normal CO2 is a sign of tiring."],
+["Asthma attack, silent chest, CO2 44. Next","Call intensive care, magnesium, ready to ventilate","Reassure, as the gas result is now normal","Give diazepam","Aminophylline only","Normal CO2 is a sign of tiring."],
 ["New bad dreams and low mood in a child on treatment. Drug","Montelukast","Budesonide","Formoterol","Tiotropium","Boxed warning."],
 ["Which raises theophylline level?","Ciprofloxacin","Rifampicin","Smoking","Phenytoin","CYP1A2 inhibitor."],
-["COPD flare: pH 7.28, PaCO2 68, awake. Best step","Non-invasive ventilation","Intubate","60% oxygen","Doxapram","It halves deaths and tubes."],
+["COPD flare: pH 7.28, PaCO2 68, awake. Best step","Non-invasive ventilation","Oxygen at 60% by face mask","60% oxygen","Doxapram","It halves deaths and tubes."],
 ["LABA must not be used alone in","Asthma","COPD","Exercise test","Bronchiectasis","More asthma deaths (SMART)."]
 ]};
 FULL["ulcer"]={n:[
@@ -162,13 +162,13 @@ FULL["ulcer"]={n:[
 "Man of 63 on diclofenac, black stool and blood, 94/60, pulse 118, Hb 7.4.",
 {r:[["Two big lines, blood","Aim Hb 7 to 8 (8 with heart disease)"],["Blatchford score","0 to 1: may go home; his is high"],["PPI","May start; does not replace the scope"],["Scope within 24 h","After he is stable"],["Spurting or visible vessel","Adrenaline + clip or heat; then PPI 80 mg, 8 mg/h x 72 h"],["Bleeds again","Scope again, then embolise"],["After","Stop NSAID; H. pylori test (repeat if negative); PPI 8 weeks"],["Liver disease?","TERLIPRESSIN + CEFTRIAXONE, band within 12 h; no tranexamic acid"]]}]]],
 q:[
-["Best time to take omeprazole","30 to 60 minutes before breakfast","At bedtime","After food","With milk","The pumps must be working when it arrives."],
+["Best time to take omeprazole","30 to 60 minutes before breakfast","At bedtime","Half an hour after a heavy meal","With milk","The pumps must be working when it arrives."],
 ["First-line for H. pylori when resistance is not known","Bismuth quadruple for 14 days","Clarithromycin triple for 7 days","Amoxicillin alone","PPI for 8 weeks","ACG 2024."],
-["Late vomiting on day 3 after cisplatin is best prevented by","Aprepitant with dexamethasone and olanzapine","Ondansetron alone","Metoclopramide alone","Hyoscine","Substance P drives the late phase."],
+["Late vomiting on day 3 after cisplatin is best prevented by","Aprepitant with dexamethasone and olanzapine","Ondansetron alone, in a higher dose","Metoclopramide alone","Hyoscine","Substance P drives the late phase."],
 ["Acid blocker that causes abortion","Misoprostol","Famotidine","Sucralfate","Pantoprazole","PGE1."],
 ["Second bout of C. difficile. Preferred drug","Fidaxomicin","IV vancomycin","Metronidazole oral","Loperamide","IV vancomycin does not reach the gut."],
 ["Drug that acts only on the gut in colitis","Vedolizumab","Infliximab","Azathioprine","Tofacitinib","It blocks alpha 4 beta 7."],
-["Vomiting at 8 weeks of pregnancy. First choice","Doxylamine and pyridoxine","Ondansetron","Metoclopramide","Domperidone","Best safety record."],
+["Vomiting at 8 weeks of pregnancy. First choice","Doxylamine and pyridoxine","Ondansetron","Metoclopramide for 3 weeks","Domperidone","Best safety record."],
 ["Low magnesium with long QT in a man on many tablets. Suspect","Pantoprazole","Famotidine","Sucralfate","Lactulose","Uptake falls after months to years."],
 ["Bleeding varices: besides banding give","Terlipressin and ceftriaxone","Pantoprazole and iron","Tranexamic acid","Propranolol at once","Beta blocker after the bleed stops."]
 ]};
@@ -198,14 +198,14 @@ FULL["insulin"]={n:[
 {x:"Glucose falls to normal hours before the acid clears. Stopping insulin then brings DKA back. Watch the anion gap or ketones, not glucose."}]]],
 q:[
 ["Insulin with no peak and longest daily action","Degludec","NPH","Lispro","Regular","42 hours."],
-["DKA with potassium of 3.0. First","Potassium, and hold insulin","Insulin bolus","Bicarbonate","Dextrose","Insulin would drop it further and stop the heart."],
+["DKA with potassium of 3.0. First","Potassium, and hold insulin","Insulin bolus, then potassium","Bicarbonate","Dextrose","Insulin would drop it further and stop the heart."],
 ["Which must not be mixed in one syringe with rapid insulin?","Glargine","NPH","Regular","Isophane","Its acid pH is needed."],
 ["Total daily dose 36 U. One unit of rapid insulin lowers glucose by about","50 mg/dL","20","100","36","1800/36."],
 ["Sugar 38, unconscious at home, no vein. Give","Glucagon by muscle or nose","Honey in the mouth","Wait","Insulin","1 mg IM, 3 mg nose."],
 ["Low sugar that returns after glucose in a man on glimepiride. Add","Octreotide","Glucagon hourly","Hydrocortisone","Diazoxide first","It stops insulin release."],
 ["Morning glucose 240, at 3 am 190. The change needed","Raise basal insulin","Lower basal insulin","Stop dinner insulin","Bedtime snack","Dawn effect."],
 ["In DKA the glucose reaches 220 but ketones are 3.8. Next","Add dextrose and go on with insulin","Stop insulin","Give bicarbonate","Give long insulin and send home","Insulin is needed to stop ketones."],
-["Hard lumps on the belly with erratic sugars. Advice","Change the site and lower the dose at first","Raise the dose","Change to IV","Stop insulin","Absorption is better from healthy skin."]
+["Hard lumps on the belly with erratic sugars. Advice","Change the site and lower the dose at first","Raise the dose and keep to the same site","Change to IV","Stop insulin","Absorption is better from healthy skin."]
 ]};
 FULL["oad"]={n:[
 ["One table",[
@@ -264,11 +264,11 @@ q:[
 ["Steroid with no salt-keeping effect","Dexamethasone","Hydrocortisone","Prednisolone","Fludrocortisone","Used for brain swelling."],
 ["Prednisolone 5 mg equals dexamethasone","0.75 mg","5 mg","2 mg","0.1 mg","And hydrocortisone 20 mg."],
 ["To mature a baby's lungs give the mother","Betamethasone","Prednisolone","Hydrocortisone","Fludrocortisone","It crosses the placenta."],
-["Steroids lower prostaglandins by raising","Lipocortin (annexin A1)","COX-1","NF-kB","TXA2","It blocks phospholipase A2."],
+["Steroids lower prostaglandins by raising","Lipocortin (annexin A1)","COX-1","Nuclear factor kappa B","TXA2","It blocks phospholipase A2."],
 ["Hip pain after a year of prednisolone, X-ray normal. Next test","MRI","Bone scan","ESR","Repeat X-ray in 6 months","Avascular necrosis."],
 ["Low pressure after sudden stop of long prednisolone. Potassium is usually","Normal","High","Very low","Unmeasurable","Aldosterone still works."],
 ["Steroid cream for a baby's face","Hydrocortisone 1%","Clobetasol","Betamethasone","Mometasone","Thin skin absorbs more."],
-["Bacterial meningitis: dexamethasone is best given","With or just before the first antibiotic","After 24 hours","After culture result","Not at all","It lowers deafness and death in pneumococcal disease."],
+["Bacterial meningitis: dexamethasone is best given","With or just before the first antibiotic","After 24 hours","Only after the culture result is known","Not at all","It lowers deafness and death in pneumococcal disease."],
 ["A course that can be stopped without taper","40 mg for 7 days","10 mg for 3 months","5 mg for a year","20 mg for 6 weeks","Under 3 weeks."]
 ]};
 FULL["thyroid-dr"]={n:[

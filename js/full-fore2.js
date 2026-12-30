@@ -24,15 +24,15 @@ FULL["sexual-fm"]={n:[
 "Woman of 24 with a friend: 'something was done to me' 5 hours ago. The desk says: 'First bring the police letter; lady doctor comes at nine.' She turns to the door.",
 {r:[["Stop her gently; private room; water; her name","Law and decency: treat NOW, no letter, any doctor + woman nurse"],["Listen: she had a drink, then blanks","Drug? URINE now, note the time; blood"],["Consent: examine yes; swabs yes; police 'not yet'","Doctor must inform police of the case; if she refuses to go on with it, write 'informed refusal'; care is the same"],["Swabs before washing; dry; clothes in paper","Do not say 'why did you...'"],["Bruise on wrist 3 x 2 cm, red; vulva no injury","Write 'absence of injury does not rule out assault'"],["No finger test; no word on hymen or past","Misconduct"],["Levonorgestrel, HIV drugs, ceftriaxone, azithromycin, metronidazole (after the vomiting), hepatitis B, Td","72 h clock for HIV: hour 5"],["Phone 181; a bed for the night; review in 2 days","Ask about sleep, fear, thoughts of harming herself"],["Next week she files the case","Your notes at 1.10 a.m. are her strongest witness"]]}]]],
 q:[
-["Woman comes after assault without police papers","Treat, examine with consent, inform police","Send to police first","Wait for a woman doctor","Refer elsewhere","BNSS 397."],
+["Woman comes after assault without police papers","Treat, examine with consent, inform police","Send her to the police station for papers first","Wait for a woman doctor","Refer elsewhere","BNSS 397."],
 ["Two-finger test in survivors","Banned; it is misconduct","Needed","Only by women doctors","Only in children","Supreme Court 2022."],
 ["Report of the examination must reach the officer within","7 days","24 hours","1 month","3 months","BNSS 184."],
-["No genital injury means","Nothing for or against","Consent","False charge","Old event","Two thirds have none."],
+["No genital injury means","Nothing for or against","She must have consented","False charge","Old event","Two thirds have none."],
 ["Girl of 16 says she agreed. In law","Offence: under 18 cannot consent","No offence","Depends on the boy's age","Only civil","POCSO, BNS 63."],
 ["HIV drugs after assault begin within","72 hours","7 days","2 weeks","24 hours only","28 days."],
-["Lungs float in water in a baby born dead when","Decay gas is present","Never","It breathed","Full term","So the test misleads."],
+["Lungs float in water in a baby born dead when","Decay gas is present","Never","It took one deep breath","Full term","So the test misleads."],
 ["Red ring at the root of the cord means the baby","Lived 36 to 48 hours","Was dead born","Lived 1 hour","Was preterm","Vital reaction."],
-["Fractures of different ages in a baby of 4 months","Child abuse until ruled out","Rickets always","Birth injury","Normal","Skeletal survey."],
+["Fractures of different ages in a baby of 4 months","Child abuse until ruled out","Brittle bones in all such cases","Birth injury","Normal","Skeletal survey."],
 ["A child born 260 days after the husband's death is","Presumed his","Not his","Needs court always","Of no father","Within 280 days."]
 ]};
 FULL["tox-fm"]={n:[
@@ -60,13 +60,13 @@ q:[
 ["Do not give charcoal after","Kerosene","Paracetamol","Phenobarbital","Digoxin","Lungs."],
 ["Hot, dry, wide pupils, picking at the air","Anticholinergic (datura)","Opioid","Organophosphate","Amphetamine","Amphetamine sweats."],
 ["Yellow-stained lips and skin after a corrosive","Nitric acid","Sulphuric","Phenol","Alkali","Xanthoproteic."],
-["Best preservative for stomach contents in most poisonings","Saturated salt solution","Formalin","Spirit","Water","Not in corrosives."],
-["Blood for alcohol is kept in","Sodium fluoride and potassium oxalate","EDTA","Heparin","Plain","Stops making and loss."],
+["Best preservative for stomach contents in most poisonings","Saturated salt solution","10% formalin solution","Spirit","Water","Not in corrosives."],
+["Blood for alcohol is kept in","Sodium fluoride and potassium oxalate","EDTA with a drop of formalin","Heparin","Plain","Stops making and loss."],
 ["Drank toilet cleaner an hour ago, drooling, hoarse. First","Secure the airway","Stomach wash","Vomit","Vinegar","Then endoscopy at 12 to 24 h."],
 ["Brown blood, SpO2 85% whatever the oxygen","Methylene blue","Hydroxocobalamin","Atropine","Chelation","Check G6PD."],
 ["Wide QRS after an overdose of amitriptyline","Sodium bicarbonate","Lignocaine","Flumazenil","Magnesium","Target pH 7.5."],
 ["Urine turns green on standing","Phenol","Oxalic acid","Copper","Lead","Carboluria."],
-["After any self-poisoning, before discharge","Mental health assessment and a safety plan","Only a police letter","Fine","Nothing if well","Lock away medicines, pesticides."]
+["After any self-poisoning, before discharge","Mental health assessment and a safety plan","A police statement and a discharge summary","Fine","Nothing if well","Lock away medicines, pesticides."]
 ]};
 FULL["metal-fm"]={n:[
 ["Arsenic",[
@@ -124,14 +124,14 @@ FULL["plant-fm"]={n:[
 "Man, 38, collapsed after spraying in the heat, shirt soaked. Pupils pin, froth, pulse 48, chest bubbling, muscles flicker, SpO2 78. A helper is wiping him with bare hands. 0.6 mg of atropine was given; 'pupils still small'.",
 {r:[["Gloves, gown; clothes OFF, bagged; soap and water","The helper too; move outdoors"],["Oxygen, suck, tube (no succinylcholine)","Lungs drown him, not the sea"],["ATROPINE 3 mg; 5 min: 6; 5 min: 12","Goal: DRY chest, pulse 80. Pupils lie: they are last"],["Dry at 21 mg","Drip 2 to 4 mg an hour (10 to 20%)"],["Pralidoxime 2 g over 30 min","Then drip; do not delay atropine for it"],["Hour 20: well, talks","Do NOT send home"],["Hour 40: cannot lift his head, breath shallow","INTERMEDIATE syndrome: ventilate 6 days"],["Was it only spraying? Ask alone, gently","He says yes; wife agrees; debt trouble: still screen mood"],["Home: mask, wind behind, wash, covered box with a lock","Employer, agriculture officer told"],["Week 3: feet tingle","Delayed nerve damage: therapy"]]}]]],
 q:[
-["Target of atropine in organophosphate poisoning","Dry chest and pulse over 80","Wide pupils","Dry mouth only","Fixed 2 mg","Pupils mislead."],
+["Target of atropine in organophosphate poisoning","Dry chest and pulse over 80","Wide pupils and a dry mouth","Dry mouth only","Fixed 2 mg","Pupils mislead."],
 ["Neck weakness 2 days after organophosphate, chest dry","Intermediate syndrome","Relapse","Delayed neuropathy","Atropine excess","Ventilate."],
 ["Oxygen is held back in poisoning by","Paraquat","Phosphide","Cyanide","Carbon monoxide","Feeds free radicals."],
 ["Mind clear, spasms on touch, limp between","Strychnine","Tetanus","Epilepsy","Datura","Glycine blocked."],
 ["Slow pulse, blocks, potassium 6.8 after eating seeds","Oleander","Datura","Castor","Aconite","Digoxin-like."],
 ["Tingling of lips then body, odd rhythms, pupils swing","Aconite","Krait","Botulism","Lead","Hippus."],
 ["Sleeps on the floor, wakes with belly pain, drooping lids, no bite seen","Krait","Cobra","Viper","Scorpion","Antivenom."],
-["Blood not clotted at 20 minutes in a plain glass tube","Viper bite: antivenom","Krait","Normal","Cobra","Coagulopathy."],
+["Blood not clotted at 20 minutes in a plain glass tube","Viper bite: antivenom","Krait bite: neostigmine","Normal","Cobra","Coagulopathy."],
 ["Antivenom for a child against an adult","The same","Half","By weight","A quarter","Venom is the same."],
 ["Black, itchy, blistered 'bruise' with a clear edge","Marking nut juice","Blow","Meningococcus","Scurvy","False bruise."]
 ]};
@@ -166,8 +166,8 @@ q:[
 ["Pin pupils, breath 6, needle marks","Naloxone","Flumazenil","Atropine","Glucose only","Small doses, repeat."],
 ["Shakes day 1, fits day 2, sees snakes, fever day 3","Delirium tremens","Schizophrenia","Encephalitis","Korsakoff","Diazepam, thiamine."],
 ["Insects felt under the skin","Cocaine","LSD","Heroin","Cannabis","Magnan sign."],
-["Man collapses in a sewer; his mate starts to climb down. First","Stop him; air supply and rope","Go too","Pour water","Shout only","Hydrogen sulphide."],
-["Best drug for lasting care in heroin addiction","Buprenorphine or methadone","Naloxone alone","Diazepam","Disulfiram","Fewer deaths."]
+["Man collapses in a sewer; his mate starts to climb down. First","Stop him; air supply and rope","Follow him down to help lift","Pour water","Shout only","Hydrogen sulphide."],
+["Best drug for lasting care in heroin addiction","Buprenorphine or methadone","Naloxone tablets every day","Diazepam","Disulfiram","Fewer deaths."]
 ]};
 FULL["autopsy-fm"]={n:[
 ["Kinds and orders",[
@@ -193,12 +193,12 @@ FULL["autopsy-fm"]={n:[
 "Man, 46, factory worker, brought dead from a neighbour's clinic. The family want the body for a noon rite. The clinic doctor has filled Form 4A: '1 (a) Cardiorespiratory arrest'. You see a dry grey 6 mm crater on the right index finger.",
 {r:[["Found dead on arrival, cause unknown","No certificate: tell the POLICE"],["'Arrest' says he is dead, not why","Worthless in Part 1"],["The crater: pale raised rim","JOULE BURN: electric current"],["Family: 'He was well at breakfast'","Sit them down; say what must happen and how long; ask about rites: face kept, no delay"],["Police inquest BNSS 194; machine shut and sealed","Others work there"],["Autopsy at 11.00: soles: small exit; lungs wet; heart normal; skin under microscope: stretched nuclei","Nothing else"],["Cause: 'Ventricular fibrillation due to electrocution'","Clue + scene; histology supports"],["Body given at 12.40, washed, wrapped","Report next day"],["Now his widow has a claim, and the machine is earthed","A lazy certificate would have cost both, and perhaps the next man"]]}]]],
 q:[
-["Medico-legal autopsy needs","Written order of police or magistrate","Family's consent","Court fee","Hospital head only","No consent."],
+["Medico-legal autopsy needs","Written order of police or magistrate","Written consent of the next of kin","Court fee","Hospital head only","No consent."],
 ["Digging up a buried body is ordered by","Magistrate","Police officer","Doctor","Mayor","No time limit in India."],
 ["In Part 1 the underlying cause is written","On the last line","First","In Part 2","On the back","It started the chain."],
-["Order of opening when neck compression is suspected","Head, chest, belly, neck last","Neck first","Belly first","Any","Bloodless field."],
+["Order of opening when neck compression is suspected","Head, chest, belly, neck last","Neck first, then the head and chest","Belly first","Any","Bloodless field."],
 ["Taking organs out in one mass","Letulle","Virchow","Rokitansky","Ghon","En masse."],
-["Young footballer dies; heart normal, no drugs. Keep for the family","Blood in EDTA for channel genes","Hair","Bile","Formalin liver","Long QT, Brugada."],
+["Young footballer dies; heart normal, no drugs. Keep for the family","Blood in EDTA for channel genes","Hair","Bile","Liver and kidney in formalin","Long QT, Brugada."],
 ["Doctor should not certify","Death within 24 h of a fall","Known cancer at home","Stroke in ward","Old TB on treatment","Tell police."],
 ["Mode, not cause, of death","Cardiorespiratory arrest","Myocardial infarction","Pneumonia","Cirrhosis","Never write it alone."],
 ["Tissue for virus culture is sent in","50% glycerine","Formalin","Spirit","Salt","Cold."],
@@ -228,9 +228,9 @@ FULL["region-fm"]={n:[
 q:[
 ["Clear mind for 3 hours, then coma, temporal fracture","Extradural haematoma","Subdural","Axonal injury","Concussion","Middle meningeal."],
 ["Back of the head hits the ground; brain bruised at the front. This is","Contrecoup: a fall","Coup: a blow","Bullet","Birth injury","Moving head."],
-["Hammer leaves a fracture of its own shape","Depressed (signature)","Linear","Ring","Hinge","Tool mark."],
+["Hammer leaves a fracture of its own shape","Depressed (signature)","Linear (fissured)","Ring","Hinge","Tool mark."],
 ["Later crack stops at the earlier one","Puppe's rule","Locard","Casper","Nysten","Order of blows."],
-["Wedge of bone broken from the tibia points","The way the vehicle was moving","Against it","Up","Nothing","Bumper fracture."],
+["Wedge of bone broken from the tibia points","The way the vehicle was moving","The side opposite to the vehicle","Up","Nothing","Bumper fracture."],
 ["Ring fracture round the foramen magnum","Fall from height on feet","Blow on the crown only","Hanging","Bullet","Spine is driven up."],
 ["Steering wheel ring on the chest marks the","Driver","Front passenger","Pedestrian","Cyclist","Look for aorta."],
 ["Man trapped under a beam 5 h. Before lifting it","Start saline","Cut the limb","Give potassium","Tourniquet always","Crush syndrome."],

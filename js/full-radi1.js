@@ -30,7 +30,7 @@ q:[
 ["CT number of fresh blood","60 to 80","0","-100","1,000","Water 0."],
 ["Probe for the thyroid","10 MHz","3.5 MHz","1 MHz","2 MHz","Shallow, sharp."],
 ["Harm without a threshold","Cancer","Cataract","Skin burn","Sterility","Stochastic."],
-["Welder needs an MRI. First","X-ray of the orbits","Nothing","CT chest","ECG","Metal in the eye."],
+["Welder needs an MRI. First","X-ray of the orbits","Nothing","CT scan of the chest","ECG","Metal in the eye."],
 ["Best early scan sequence for stroke","Diffusion (DWI)","T1","T2","STIR","Minutes."],
 ["Unit that adds the harm of the ray","Sievert","Gray","Becquerel","Tesla","Gy x factor."],
 ["Test with the least radiation","MRI","Chest X-ray","CT head","PET-CT","None."]
@@ -54,13 +54,13 @@ FULL["contrast-ra"]={n:[
 "Man, 57, tearing chest pain to the back, left arm pressure 40 lower. Creatinine 2.1, on metformin. The form for CT angiogram is returned: 'prawn allergy, high creatinine, metformin: do MRI on Monday'.",
 {r:[["Tear in the AORTA: 1 to 2% die each HOUR","Nothing on that slip outweighs it"],["Prawns: protein, not iodine","No link"],["Creatinine 2.1, eGFR 34","Low risk; saline; go"],["Metformin","Hold from today: hours of low flow, not the dye"],["Call: 'I think he is dissecting. I am bringing him now.'","CT in 15 min"],["Labetalol first, pain relief","Pulse 58"],["Type A from the root","Theatre 21.40"],["Creatinine day 3: 2.6, day 10: 1.8","From the clamp more than the dye"],["Poster over the desk","'Prawns: YES. Povidone iodine rash: YES. Past CONTRAST reaction: call us'"]]}]]],
 q:[
-["Suspected hole in the gullet: swallow","Water-soluble contrast","Barium","Gadolinium","Nothing ever","Then CT."],
+["Suspected hole in the gullet: swallow","Water-soluble contrast","Barium sulphate paste","Gadolinium","Nothing ever","Then CT."],
 ["Allergy to shellfish and a CT with contrast","Go ahead","Refuse","Steroid for 3 days","MRI instead","No link."],
 ["eGFR 52, on metformin, needs contrast CT","Give; metformin goes on","Stop 5 days before","Dialysis after","No contrast","Under 30 matters."],
 ["Wheeze, swollen lips, BP 70 after contrast","Adrenaline 0.5 mg IM","Antihistamine only","Steroid only","Atropine","Anaphylaxis."],
-["Old gadolinium agents in kidney failure cause","Nephrogenic systemic fibrosis","Stones","Leukaemia","Cataract","Group II safe."],
+["Old gadolinium agents in kidney failure cause","Nephrogenic systemic fibrosis","Stones in the kidney and bladder","Leukaemia","Cataract","Group II safe."],
 ["First test for right upper belly pain after food","Ultrasound","CT","MRCP","HIDA","Stones."],
-["First test in a 20-year-old with loin pain and blood, not pregnant","Plain CT KUB (low dose)","IVU","MRI","X-ray KUB only","Pregnant: ultrasound."],
+["First test in a 20-year-old with loin pain and blood, not pregnant","Plain CT KUB (low dose)","Intravenous urogram","MRI","X-ray KUB only","Pregnant: ultrasound."],
 ["Best test for early bone infection","MRI","X-ray","CT","Ultrasound","1 to 2 days."],
 ["Mother breast-feeding had iodine contrast","Go on feeding","Stop 24 h","Stop a week","Stop for ever","Trace only."],
 ["Contrast that suits an angiogram of the leg with eGFR 14","CO2","Barium","High-osmolar iodine","Gastrografin","Below the diaphragm."]
@@ -85,13 +85,13 @@ FULL["child-ra"]={n:[
 q:[
 ["Green vomit on day 9. Best test","Upper gut contrast study","Barium enema","CT","Repeat film tomorrow","Corkscrew."],
 ["Double bubble with no gas beyond","Duodenal atresia","Pyloric stenosis","Hirschsprung","NEC","Down syndrome."],
-["Preterm, 3 h old, ground-glass lungs","Surfactant deficiency","Wet lung","Meconium","Hernia","Give surfactant."],
+["Preterm, 3 h old, ground-glass lungs","Surfactant deficiency","Wet lung of the newborn","Meconium","Hernia","Give surfactant."],
 ["Sail shape in the upper chest of an infant","Normal thymus","Lymphoma","Collapse","Pneumonia","Wavy."],
-["Gas inside the bowel wall in a preterm","Necrotising enterocolitis","Volvulus","Normal","Atresia","Stop feeds."],
-["Baby of 5 months with a femur fracture: images","Skeletal survey, repeat at 2 weeks","Femur only","Bone scan only","MRI knee","Abuse."],
-["Bone age film","Left hand and wrist","Both knees","Pelvis","Skull","Greulich-Pyle."],
+["Gas inside the bowel wall in a preterm","Necrotising enterocolitis","Midgut volvulus, early","Normal","Atresia","Stop feeds."],
+["Baby of 5 months with a femur fracture: images","Skeletal survey, repeat at 2 weeks","One view of the painful thigh only","Bone scan only","MRI knee","Abuse."],
+["Bone age film","Left hand and wrist","Both knees, front view","Pelvis","Skull","Greulich-Pyle."],
 ["Ultrasound target in a child with colicky pain","Intussusception","Appendix","Worms","Stone","Air enema."],
-["Boy with a poor stream and thick bladder: test","Micturating cysto-urethrogram","DMSA","IVU","CT","Valves."],
+["Boy with a poor stream and thick bladder: test","Micturating cysto-urethrogram","DMSA scan of both kidneys","IVU","CT","Valves."],
 ["Belly lump with calcium that wraps the aorta, age 2","Neuroblastoma","Wilms","Hepatoblastoma","Lymphoma","MIBG."]
 ]};
 FULL["cxr"]={n:[
@@ -116,11 +116,11 @@ q:[
 ["Right heart edge lost","Right middle lobe","Right lower","Right upper","Lingula","Silhouette."],
 ["Right heart edge kept, right diaphragm lost","Right lower lobe","Middle lobe","Upper","Pleura only","Touches the diaphragm."],
 ["White side, trachea pulled toward it","Collapse","Effusion","Pneumonia","Tension","Loss of volume."],
-["Triangle behind the heart, left diaphragm hidden","Left lower lobe collapse","Lingula","Hernia","Aneurysm","Sail."],
-["Feeding tube lies over the right lower lung","Remove; do not feed","Feed slowly","Push in","Flush","In the bronchus."],
-["Short lines at the edge of the bases","Kerley B: raised venous pressure","Fibrosis","Collapse","TB","18 to 25 mmHg."],
+["Triangle behind the heart, left diaphragm hidden","Left lower lobe collapse","Lingular pneumonia","Hernia","Aneurysm","Sail."],
+["Feeding tube lies over the right lower lung","Remove; do not feed","Feed slowly with the head up","Push in","Flush","In the bronchus."],
+["Short lines at the edge of the bases","Kerley B: raised venous pressure","Early fibrosis of the lung","Collapse","TB","18 to 25 mmHg."],
 ["Trauma, lying film, deep black angle","Pneumothorax","Normal","Effusion","Emphysema","Deep sulcus."],
-["Golden S sign","Upper lobe collapse round a tumour","Effusion","Aneurysm","Thymus","Hilar mass."],
+["Golden S sign","Upper lobe collapse round a tumour","Effusion","Aneurysm of the aortic arch","Thymus","Hilar mass."],
 ["Best place for the tracheal tube tip","3 to 5 cm above the carina","At the carina","In the right bronchus","At the cords","Moves with the neck."],
 ["First thing to compare a lump with","An old film","CT","PET","Sputum","Unchanged for 2 years."]
 ]};
@@ -149,7 +149,7 @@ q:[
 ["Breathless, normal chest film, normal sounds. Think first of","Pulmonary embolism","Pneumonia","Collapse","Failure","CT angiogram."],
 ["Double right heart border, wide carina","Left atrial enlargement","Right ventricle","Effusion","Thymoma","Mitral stenosis."],
 ["Boot-shaped heart, dark lungs","Tetralogy of Fallot","Transposition","ASD","Ebstein","RV tip up."],
-["Notches under ribs 3 to 8","Coarctation of the aorta","NF only","Normal","Marfan","Collaterals."],
+["Notches under ribs 3 to 8","Coarctation of the aorta","Neurofibroma of one nerve","Normal","Marfan","Collaterals."],
 ["Best test for a torn aorta in a stable patient","CT angiogram","Chest film","Echo through the chest","MRI in a week","Flap."],
 ["Front middle-chest lump with drooping lids","Thymoma","Teratoma","Lymphoma","Goitre","Myasthenia."],
 ["Both hila big, painful shins, young woman","Sarcoidosis","TB","Lung cancer","Silicosis","Lofgren."],
@@ -179,11 +179,11 @@ q:[
 ["Coffee-bean loop pointing to the right upper belly","Sigmoid volvulus","Caecal volvulus","Small bowel block","Megacolon","Flatus tube."],
 ["Bird beak at the lower gullet","Achalasia","Cancer","Web","Spasm","Smooth taper."],
 ["Apple-core narrowing of the colon","Cancer","Crohn","Diverticular","TB","Biopsy."],
-["Lump in a cirrhotic liver: bright early, washes out","Hepatocellular carcinoma","Haemangioma","FNH","Metastasis","No biopsy needed."],
+["Lump in a cirrhotic liver: bright early, washes out","Hepatocellular carcinoma","Haemangioma of the liver","FNH","Metastasis","No biopsy needed."],
 ["Liver lump that fills from the edge","Haemangioma","HCC","Abscess","Cyst","Benign."],
 ["Small bowel block, gas in the bile ducts","Gallstone ileus","Adhesions","Hernia","Volvulus","Rigler triad."],
 ["First place blood collects in a lying patient (FAST)","Hepatorenal pouch","Pelvis only","Left gutter","Lesser sac","Morrison."],
-["Caecum pulled up, narrow ileum in India","Ileocaecal tuberculosis","Appendicitis","Lymphoma","Volvulus","Biopsy, PCR."],
+["Caecum pulled up, narrow ileum in India","Ileocaecal tuberculosis","Appendicitis","Lymphoma of the small bowel","Volvulus","Biopsy, PCR."],
 ["Largest normal caecum","9 cm","3 cm","6 cm","12 cm","3-6-9."]
 ]};
 FULL["uro-ra"]={n:[
@@ -210,12 +210,12 @@ FULL["uro-ra"]={n:[
 q:[
 ["Stone invisible on X-ray but white on CT","Uric acid","Calcium oxalate","Struvite","Indinavir","Indinavir: neither."],
 ["Kidney lump with fat inside","Angiomyolipoma","Cancer","Cyst","Abscess","Tuberous sclerosis."],
-["hCG 4,000, empty uterus on vaginal scan","Ectopic until shown otherwise","Early normal","Miscarriage surely","Mole","Look at the tubes."],
-["Drooping lily on IVU","Duplex kidney with blocked upper part","Horseshoe","Polycystic","TB","Ureterocele."],
-["Kidneys joined at the lower poles","Horseshoe: held by the inferior mesenteric artery","Pelvic kidney","Duplex","Crossed","Turner."],
+["hCG 4,000, empty uterus on vaginal scan","Ectopic until shown otherwise","Normal pregnancy, too early to see","Miscarriage surely","Mole","Look at the tubes."],
+["Drooping lily on IVU","Duplex kidney with blocked upper part","Horseshoe","Polycystic kidney with stones","TB","Ureterocele."],
+["Kidneys joined at the lower poles","Horseshoe: held by the inferior mesenteric artery","Pelvic kidney: held by the iliac artery","Duplex","Crossed","Turner."],
 ["Best dating measure at 10 weeks","Crown-rump length","Head width","Femur","Sac","± 5 to 7 days."],
 ["Best scan for a kidney scar in a child","DMSA","DTPA","IVU","MCU","Cortex."],
 ["Ovary cyst with a tooth and fat","Mature teratoma","Endometrioma","Cancer","Corpus luteum","Dermoid."],
 ["Lemon skull and banana cerebellum","Open spina bifida","Down","Anencephaly","Twin","18 to 20 weeks."],
-["Young woman, high pressure, beads on the renal artery","Fibromuscular dysplasia: balloon","Stent always","Takayasu","Atheroma","Medial."]
+["Young woman, high pressure, beads on the renal artery","Fibromuscular dysplasia: balloon","Stent always","Takayasu disease: steroid only","Atheroma","Medial."]
 ]};

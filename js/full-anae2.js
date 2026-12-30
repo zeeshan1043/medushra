@@ -59,7 +59,7 @@ q:[
 ["30 mg of oral morphine equals IV","10 mg","30 mg","3 mg","60 mg","3 : 1."],
 ["Who may press the PCA button?","Only the patient","Nurse","Mother","Doctor","Safety lock."],
 ["Pain of cancer of the pancreas tail, back","Coeliac plexus block","Stellate block","TAP","Ankle","Neurolytic."],
-["Best drug for shivering in recovery","Pethidine in small dose","Morphine","Naloxone","Diazepam","And warmth."],
+["Best drug for shivering in recovery","Pethidine in small dose","Morphine in full dose","Naloxone","Diazepam","And warmth."],
 ["Behaviour score for a baby of 8 months","FLACC","0 to 10","Faces","McGill","Face, legs, activity, cry, consolability."],
 ["Rubbing eases pain through","Gate control","Placebo only","Wind-up","NMDA","A-beta."]
 ]};
@@ -83,15 +83,15 @@ FULL["monitor-as"]={n:[
 {r:[["CO2 falls FAST, SpO2 still fine","Blood is not reaching the lung: the CO2 knows a minute before the finger"],["Sitting + open skull veins","AIR EMBOLISM"],["'Flood the field and press the neck veins!'","Say it to the surgeon, loudly"],["100% oxygen; table flat or left side down","-"],["Suck on the right heart line: 18 mL of froth","Line had been placed for this"],["Noradrenaline, fluid; CPR ready","84 up to 104"],["CO2 24, 31, 35","Wax on the bone edge; go on after talk"],["A hole between the atria? echo before had said no","Air could have gone to the brain"],["Asked later 'How did you know?'","'The shape of one line. I looked at it all morning so that I would see the change.'"]]}]]],
 q:[
 ["Best early warning of a disconnected circuit","Capnograph","Pulse oximeter","ECG","Pressure cuff","Instant."],
-["SpO2 99% after a house fire, drowsy, headache","May be carbon monoxide: CO-oximeter","Fine: home","Asthma","Cyanide excluded","Reads falsely high."],
+["SpO2 99% after a house fire, drowsy, headache","May be carbon monoxide: CO-oximeter","Fine: home","Asthma","Reading is normal: reassure and send home","Reads falsely high."],
 ["Sudden drop in end-tidal CO2 in sitting neurosurgery","Air embolism","Asthma","MH","Light anaesthesia","Flood the field."],
 ["Rising CO2, sharp upslope lost, shark fin","Bronchospasm","Embolism","Leak","Rebreathing","Obstruction."],
-["Commonest cause of anaphylaxis in theatre worldwide","Muscle relaxants and antibiotics","Latex now","Propofol","Oxygen","Tryptase."],
+["Commonest cause of anaphylaxis in theatre worldwide","Muscle relaxants and antibiotics","Latex gloves and catheters","Propofol","Oxygen","Tryptase."],
 ["CVP line site with most pneumothorax","Subclavian","Internal jugular","Femoral","Basilic","Ultrasound."],
 ["During CPR, end-tidal CO2 jumps from 12 to 40","Circulation has returned","Tube slipped","Bad sign","Give bicarbonate","Check pulse."],
 ["Core temperature falls most in","The first hour","The fourth hour","Recovery","Not at all","Redistribution."],
 ["Bubble in an arterial line makes the trace","Damped","Spiky","Higher","Flat zero","Low systolic, high diastolic."],
-["Pulse 32 as the belly is filled with gas","Release the gas, atropine","Adrenaline 1 mg","Go on","More pressure","Vagal."]
+["Pulse 32 as the belly is filled with gas","Release the gas, atropine","Adrenaline 1 mg, then go on with surgery","Go on","More pressure","Vagal."]
 ]};
 FULL["cpr-as"]={n:[
 ["The chain",[
@@ -119,10 +119,10 @@ FULL["cpr-as"]={n:[
 q:[
 ["Depth of adult chest compressions","5 to 6 cm","2 to 3","8 to 10","4","100 to 120 a minute."],
 ["VF on the screen: first","Shock","Adrenaline","Amiodarone","Atropine","Then CPR 2 minutes."],
-["Asystole: drug and when","Adrenaline as soon as possible","Atropine","After third shock","Amiodarone","Each 3 to 5 min."],
+["Asystole: drug and when","Adrenaline as soon as possible","Atropine","Adrenaline only after the third shock","Amiodarone","Each 3 to 5 min."],
 ["After a shock is delivered","Resume compressions at once","Feel the pulse","Look at the rhythm","Give a breath","2 minutes."],
-["Infant compressions: way now advised","Heel of one hand or two thumbs","Two fingers","Two palms","One finger","2025 change."],
-["Pregnant at 32 weeks in arrest","Shift the womb left, caesarean by 5 minutes","Turn on her side only","No shock","Wait 20 min","Saves both."],
+["Infant compressions: way now advised","Heel of one hand or two thumbs","Tips of two fingers of one hand","Two palms","One finger","2025 change."],
+["Pregnant at 32 weeks in arrest","Shift the womb left, caesarean by 5 minutes","Turn her on her left side and wait for the ambulance","No shock","Wait 20 min","Saves both."],
 ["Arrest in a dialysis patient, wide QRS","Calcium","Magnesium","Lipid","Adenosine","Potassium."],
 ["Torsades, pulse still present","Magnesium 2 g","Amiodarone","Adenosine","Digoxin","Unsynchronised shock if pulseless."],
 ["Earliest fair time to judge the brain after arrest","72 hours","6 hours","24 hours","2 weeks","And normal temperature."],
@@ -153,15 +153,15 @@ FULL["icu-as"]={n:[
 {r:[["Alarm limit turned up","The messenger was silenced"],["Peak AND plateau up","LUNG side, not pipe"],["Left quiet, neck veins full, pressure falling","TENSION PNEUMOTHORAX: needle NOW, 4th to 5th space, front of the armpit line; film later"],["Hiss; 118/70; SpO2 93; chest drain","-"],["Why? 700 mL in a man of 170 cm","IDEAL weight 66 kg: 6 mL/kg = 396: he was being over-blown"],["396 mL, rate 24, PEEP 12; plateau 27; ratio 98","Severe ARDS: PRONE tonight 16 h"],["Next day ratio 176","5 sessions"],["CO2 58, pH 7.28","Allowed"],["Day 13: T-piece; day 14: 'Water.'","Height, not weight, is now written on each ventilator"]]}]]],
 q:[
 ["Tidal volume in ARDS","6 mL/kg of ideal weight","10 mL/kg real weight","12","8 of real","Plateau under 30."],
-["Peak pressure up, plateau normal","Airway block or spasm","Pneumothorax","ARDS","Lung water","Suck, bronchodilator."],
+["Peak pressure up, plateau normal","Airway block or spasm","Pneumothorax or stiff lung","ARDS","Lung water","Suck, bronchodilator."],
 ["Ratio 110 on PEEP 12. Next best","Prone 16 hours","Raise volume","Nitric oxide","Less PEEP","PROSEVA."],
 ["COPD, pH 7.28, CO2 72, awake","BiPAP","Tube at once","High oxygen","Sedate","Halves deaths."],
 ["Index that predicts weaning","f/VT under 105","CVP","APACHE","PEEP over 10","Yang-Tobin."],
 ["Mean pressure target in septic shock at 72 years","60 to 65","75 to 80","85","50","2026 guideline."],
 ["Shock with low output and high neck veins, clear lungs, sudden, leg swollen","Pulmonary embolism","Sepsis","Bleeding","Neurogenic","Obstructive."],
-["Sudden desaturation on a ventilator. First","Disconnect, 100% oxygen by hand","X-ray","Raise PEEP","Call radiology","DOPE."],
-["CO2 needed in the apnoea test","60 mmHg or 20 above base","40","50","100","And no breath."],
-["Best way to prevent ventilator pneumonia","Head up, light sedation, early weaning","Antibiotic daily","Change the tube daily","Deep sedation","Bundle."]
+["Sudden desaturation on a ventilator. First","Disconnect, 100% oxygen by hand","Ask for an urgent chest X-ray","Raise PEEP","Call radiology","DOPE."],
+["CO2 needed in the apnoea test","60 mmHg or 20 above base","40","50","100 mmHg or 60 above base","And no breath."],
+["Best way to prevent ventilator pneumonia","Head up, light sedation, early weaning","Antibiotic every day from the first day","Change the tube daily","Deep sedation","Bundle."]
 ]};
 FULL["fluid-as"]={n:[
 ["What is in the bag",[
@@ -185,12 +185,12 @@ FULL["fluid-as"]={n:[
 "Caesarean, woman 52 kg, Hb 9.4. Suction 1,100 mL; 'fine, about a litre'. Pulse 128, pressure 96/60, cold hands. She has had 3 L of saline. She yawns.",
 {r:[["Count ALL: swabs weighed 640, drapes, floor, vagina 500","2,250 mL: blood volume 52 x 75 (term) = 3.9 L: over half"],["Yawning, restless","Brain is short of blood"],["Pressure 96: young women hold on, then crash","Shock index 1.3"],["3 L cold saline has thinned the rest","Hb 5.1, fibrinogen 1.1, Ca 0.8, 34.9 °C, Cl 118, pH 7.21"],["CALL MASSIVE PACK; tranexamic 1 g; calcium 1 g; warm all","Stop saline"],["CRYO 10 or fibrinogen 4 g FIRST with red cells","In childbirth fibrinogen falls first"],["Surgeon: compress, oxytocics, balloon, B-Lynch","-"],["40 min: pressure 112, dry","6 red, 4 plasma, 1 platelet"],["New on the wall","'Say the number aloud at 500, 1,000, 1,500. Weigh, do not guess.'"]]}]]],
 q:[
-["Fluid that causes acidosis with high chloride","0.9% saline in large volumes","Ringer lactate","Plasma-Lyte","Albumin","Chloride 154."],
+["Fluid that causes acidosis with high chloride","0.9% saline in large volumes","Ringer lactate in large volumes","Plasma-Lyte","Albumin","Chloride 154."],
 ["Upkeep for a child of 24 kg","64 mL/h","24","48","96","40 + 20 + 4."],
-["First sign of wrong blood in a sleeping patient","Low pressure and ooze","Back pain","Itch","Cough","Also red urine."],
+["First sign of wrong blood in a sleeping patient","Low pressure and ooze","Pain in the back and loins","Itch","Cough","Also red urine."],
 ["Four hours after plasma: lungs white, fever, pressure low","TRALI","TACO","ABO","Sepsis only","No diuretic."],
 ["Old woman breathless, BP 190, after two bags","TACO: frusemide","TRALI","Anaphylaxis","Febrile","Too fast."],
-["Foot drop after a long lithotomy","Common peroneal nerve","Femoral","Obturator","Sciatic root","Strap at the fibula."],
+["Foot drop after a long lithotomy","Common peroneal nerve","Femoral","Obturator","Femoral nerve in the groin","Strap at the fibula."],
 ["Commonest nerve hurt under anaesthesia","Ulnar","Radial","Median","Peroneal","Elbow pad."],
 ["Given after each 4 bags of blood in a fast transfusion","Calcium","Potassium","Bicarbonate","Magnesium","Citrate."],
 ["Longest usual tourniquet time","2 hours","30 minutes","4 hours","6 hours","Then release."],
@@ -221,10 +221,10 @@ q:[
 ["Term baby of the mother: first aid when she goes pale lying flat","Tilt left","Head down only","Oxygen only","Adrenaline","Vein squeezed."],
 ["Child under anaesthesia: pulse 52, SpO2 74","Ventilate with oxygen","Atropine first","Adrenaline 1 mg","Stop surgery only","Hypoxia."],
 ["Weight of a child of 6","20 kg","12","30","26","(6 + 4) x 2."],
-["Ex-preterm of 46 weeks from conception, hernia repair","Admit for apnoea watch","Day case","Refuse","Adult ward","To 60 weeks."],
+["Ex-preterm of 46 weeks from conception, hernia repair","Admit for apnoea watch","Day case, home the same evening","Refuse","Adult ward","To 60 weeks."],
 ["Phaeochromocytoma: order of drugs","Alpha block then beta","Beta then alpha","Diuretic first","Beta only","Else crisis."],
 ["Best induction drug in tetralogy","Ketamine","Propofol","Thiopentone","Sevoflurane high","Keeps resistance."],
-["Newborn with a diaphragm hernia, blue","Tube at once, no mask bagging","Bag and mask","CPAP","Surgery now","Gut fills with air."],
+["Newborn with a diaphragm hernia, blue","Tube at once, no mask bagging","Bag and mask with 100% oxygen","CPAP","Surgery now","Gut fills with air."],
 ["Relaxant dose in the very obese is by","Ideal weight","Real weight","Height only","Age","Succinylcholine: real."],
 ["Brain swelling in theatre: CO2 aim","35 to 38","20","55","45 to 50","Short 30 if coning."]
 ]};

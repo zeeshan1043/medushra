@@ -32,7 +32,7 @@ q:[
 ["Gonococcus infects the same person many times because","Its pili vary","It has a capsule","It hides in neurons","It has no LOS","Antigenic variation."],
 ["When does an antibiotic change the course of pertussis?","In the catarrhal stage","In the paroxysmal stage","In convalescence","Never even for spread","Later it only cuts spread."],
 ["Growth of Haemophilus near S. aureus is called","Satellitism","Swarming","Synergy","Quellung","S. aureus gives factor V."],
-["Knee swelling, skin pustules and tendon pain in a woman of 22","Disseminated gonococcal infection","Rheumatic fever","Gout","Lupus","Ceftriaxone 1 g daily."]
+["Knee swelling, skin pustules and tendon pain in a woman of 22","Disseminated gonococcal infection","Acute rheumatic fever in an adult","Gout","Lupus","Ceftriaxone 1 g daily."]
 ]};
 FULL["entero-mi"]={n:[
 ["The family",[
@@ -65,10 +65,10 @@ q:[
 ["Salmonella is most famous for bone infection in","Sickle cell disease","Haemophilia","Thalassaemia minor","Gout","Though S. aureus is common there too."],
 ["Which Shigella species is commonest in India?","S. flexneri","S. dysenteriae","S. boydii","S. typhimurium","S. sonnei leads in rich countries."],
 ["Urease-positive swarming rod in urine of pH 8.5. Expect","Struvite stone","Uric acid stone","Oxalate stone","No stone","Magnesium ammonium phosphate."],
-["Beefy red painless genital ulcer with bipolar rods in macrophages","Klebsiella granulomatis","H. ducreyi","T. pallidum","HSV","Donovanosis; azithromycin."],
+["Beefy red painless genital ulcer with bipolar rods in macrophages","Klebsiella granulomatis","Haemophilus ducreyi","T. pallidum","HSV","Donovanosis; azithromycin."],
 ["Vaccine for typhoid that works from 6 months of age","Vi conjugate","Vi polysaccharide","Ty21a","TAB","T cells help."],
 ["Heat-labile toxin of ETEC acts like","Cholera toxin","Shiga toxin","Tetanus toxin","Botulinum toxin","Raises cAMP by Gs."],
-["Pain in the right iliac fossa after pork, mesenteric nodes, normal appendix","Yersinia enterocolitica","Shigella","Vibrio","Giardia","Grows at 4 °C."],
+["Pain in the right iliac fossa after pork, mesenteric nodes, normal appendix","Yersinia enterocolitica","Vibrio parahaemolyticus","Vibrio","Giardia","Grows at 4 °C."],
 ["TSI slope red over yellow with a fleck of H2S and no gas","S. Typhi","S. Typhimurium","E. coli","Proteus","Typical."]
 ]};
 FULL["vibrio-mi"]={n:[
@@ -104,9 +104,9 @@ q:[
 ["Sodium in WHO low-osmolarity ORS","75 mmol/L","90","60","45","Total 245 mOsm/L."],
 ["Liver patient, raw oysters, shock with bloody blisters","Vibrio vulnificus","V. cholerae","V. parahaemolyticus","Aeromonas","Iron feeds it."],
 ["Weak legs 2 weeks after bloody diarrhoea from chicken","Campylobacter","Shigella","Salmonella","ETEC","Guillain-Barre syndrome."],
-["To prove that H. pylori has gone","Urea breath test at 4 weeks","Blood IgG","Barium meal","Repeat symptoms","Off PPI for 2 weeks."],
+["To prove that H. pylori has gone","Urea breath test at 4 weeks","Blood IgG test at 4 weeks","Barium meal","Repeat symptoms","Off PPI for 2 weeks."],
 ["Diabetic farmer after the rains, abscesses in spleen and lung","Melioidosis","Tuberculosis","Amoebiasis","Leptospirosis","Burkholderia pseudomallei."],
-["Black necrotic skin spot in a neutropenic man","Pseudomonas aeruginosa","Anthrax only","S. aureus","Candida","Ecthyma gangrenosum."],
+["Black necrotic skin spot in a neutropenic man","Pseudomonas aeruginosa","Staphylococcus aureus","S. aureus","Candida","Ecthyma gangrenosum."],
 ["Selective medium on which V. cholerae is yellow","TCBS","XLD","MacConkey","Skirrow","It ferments sucrose."],
 ["Osteomyelitis of the heel after a nail went through a running shoe","Pseudomonas","S. aureus","Salmonella","Clostridium","It lives in the damp foam."],
 ["New Gram-negative rod after two weeks of meropenem. Best drug","Co-trimoxazole","Imipenem","Amikacin","Ceftriaxone","Stenotrophomonas maltophilia."]
@@ -140,14 +140,14 @@ FULL["myco-mi"]={n:[
 q:[
 ["First test for lung TB in India's programme","CBNAAT or Truenat","Mantoux","ESR","IGRA","It also shows rifampicin resistance."],
 ["IGRA is not upset by BCG because","ESAT-6 and CFP-10 are missing in BCG","It uses blood","It is done in one visit","It measures IL-2","RD1 region was lost."],
-["Port site sinuses weeks after laparoscopy. The usual germ","Rapidly growing mycobacteria","M. tuberculosis","Actinomyces","S. aureus","M. chelonae, fortuitum, abscessus."],
+["Port site sinuses weeks after laparoscopy. The usual germ","Rapidly growing mycobacteria","Mycobacterium tuberculosis","Actinomyces","S. aureus","M. chelonae, fortuitum, abscessus."],
 ["Tender red lumps, fever and iritis in a man on MDT for lepromatous leprosy","Type 2 reaction","Type 1 reaction","Drug allergy","Relapse","Erythema nodosum leprosum."],
 ["Lepromin test is positive in","Tuberculoid leprosy","Lepromatous leprosy","All cases","New infection only","It is for prognosis, not diagnosis."],
 ["Smear shows 6 bacilli in each oil field. Grade","2+","1+","3+","Scanty","1 to 10 a field."],
 ["Mycobacterium that is niacin negative and resists pyrazinamide","M. bovis","M. tuberculosis","M. kansasii","M. leprae","Natural pncA mutation."],
 ["Nodule on the hand of a man who keeps fish","M. marinum","M. ulcerans","M. leprae","Sporothrix only","Grows at 30 °C."],
 ["Multibacillary leprosy is treated for","12 months","6 months","24 months","3 months","Three drugs."],
-["Skin temperature likes of M. leprae explain why it spares the","Warm midline and armpits","Ear lobes","Nose","Shins","It prefers 27 to 30 °C."]
+["Skin temperature likes of M. leprae explain why it spares the","Warm midline and armpits","Ear lobes and the nose","Nose","Shins","It prefers 27 to 30 °C."]
 ]};
 FULL["spiro-mi"]={n:[
 ["Syphilis: course",[
@@ -176,10 +176,10 @@ FULL["spiro-mi"]={n:[
 q:[
 ["Best test to follow the cure of syphilis","RPR titre","TPHA","FTA-ABS","Dark ground","Fourfold fall in 6 to 12 months."],
 ["Fever and shaking 4 hours after penicillin for secondary syphilis","Jarisch-Herxheimer reaction","Penicillin allergy","Sepsis","Malaria","Go on with treatment."],
-["Pregnant, 16 weeks, latent syphilis, true penicillin allergy","Desensitise, then penicillin","Doxycycline","Azithromycin","Wait until birth","Only penicillin protects the baby."],
-["Notched teeth, cloudy cornea and deafness","Late congenital syphilis","Rubella","CMV","Toxoplasmosis","Hutchinson triad."],
+["Pregnant, 16 weeks, latent syphilis, true penicillin allergy","Desensitise, then penicillin","Doxycycline for 4 weeks","Azithromycin","Wait until birth","Only penicillin protects the baby."],
+["Notched teeth, cloudy cornea and deafness","Late congenital syphilis","Congenital toxoplasmosis","CMV","Toxoplasmosis","Hutchinson triad."],
 ["Bilirubin 22, ALT 80, creatinine 5, calf pain in the monsoon","Weil disease","Hepatitis E","Dengue","Malaria only","Leptospira."],
-["Gold standard blood test for leptospirosis","Microscopic agglutination","Weil-Felix","Widal","Paul-Bunnell","Uses live serovars."],
+["Gold standard blood test for leptospirosis","Microscopic agglutination","Weil-Felix agglutination","Widal","Paul-Bunnell","Uses live serovars."],
 ["Spirochaete seen on an ordinary blood film","Borrelia recurrentis","Treponema pallidum","Leptospira","Borrelia burgdorferi","During fever."],
 ["Complete heart block in a hiker with facial palsy on both sides","Lyme disease","Diphtheria","Sarcoid only","Rheumatic fever","Ceftriaxone; block goes."],
 ["RPR positive, TPHA negative in a woman with joint pain. Think of","Lupus","Early syphilis","Yaws","Neurosyphilis","Biological false positive."],
@@ -211,14 +211,14 @@ FULL["atyp-mi"]={n:[
 q:[
 ["Infectious form of Chlamydia","Elementary body","Reticulate body","Inclusion","L-form","Reticulate replicates."],
 ["Newborn of 6 weeks: staccato cough, no fever, had sticky eyes. Drug","Oral erythromycin","Ceftriaxone","Eye drops only","Amoxicillin","Chlamydia pneumonia."],
-["Scrub typhus is carried by","Larva of trombiculid mite","Hard tick","Body louse","Rat flea","Weil-Felix OX-K."],
+["Scrub typhus is carried by","Larva of trombiculid mite","Bite of a hard tick","Body louse","Rat flea","Weil-Felix OX-K."],
 ["Fever, valve infection with sterile culture in a goat farmer","Coxiella burnetii","Brucella only","Bartonella henselae","HACEK","Doxycycline + hydroxychloroquine 18 months."],
 ["Pneumonia with low sodium, loose stools and confusion after a hotel stay","Legionella","Mycoplasma","Klebsiella","Pneumococcus","Urine antigen."],
 ["Why does ceftriaxone fail in Mycoplasma?","It has no cell wall","Beta-lactamase","Efflux","It lives in red cells","Use doxycycline or macrolide."],
 ["Dog bite in a man without a spleen, shock next day","Capnocytophaga","Pasteurella","Eikenella","Rabies","Give co-amoxiclav early after such bites."],
 ["Backache, night sweats, swollen testis in a dairy worker","Brucellosis","TB only","Typhoid","Leptospirosis","Standard agglutination 1:160 or more."],
-["Rash that starts on wrists and ankles and moves in","Rocky Mountain spotted fever","Epidemic typhus","Scrub typhus","Measles","Trunk to limbs is typhus."],
-["Groove sign belongs to","Lymphogranuloma venereum","Chancroid","Syphilis","Donovanosis","Nodes above and below the inguinal ligament."]
+["Rash that starts on wrists and ankles and moves in","Rocky Mountain spotted fever","Epidemic louse-borne typhus","Scrub typhus","Measles","Trunk to limbs is typhus."],
+["Groove sign belongs to","Lymphogranuloma venereum","Chancroid","Secondary syphilis","Donovanosis","Nodes above and below the inguinal ligament."]
 ]};
 FULL["dnavir-mi"]={n:[
 ["Rules of viruses",[
@@ -322,7 +322,7 @@ FULL["hivhep-mi"]={n:[
 q:[
 ["First marker to appear in blood after HIV infection","HIV RNA","p24","IgM","CD4 fall","About day 10."],
 ["Only IgM anti-HBc is positive. This is the","Window period","Vaccine response","Chronic carrier state","Old cure","Between HBsAg and anti-HBs."],
-["Hepatitis E is most dangerous in","Pregnancy, third trimester","Infancy","Old men","Diabetics","Death up to a quarter."],
+["Hepatitis E is most dangerous in","Pregnancy, third trimester","Infancy","Men over 60 with diabetes","Diabetics","Death up to a quarter."],
 ["Chance of chronic hepatitis B if infected at birth","90%","5%","30%","50%","5% in adults."],
 ["Baby of an HIV-positive mother is 6 weeks old. Test by","DNA PCR","ELISA","Western blot","CD4 count","Mother's IgG confuses antibody tests."],
 ["Drug group with no effect on HIV-2","NNRTI","NRTI","Integrase inhibitors","All protease inhibitors","Different pocket."],
@@ -359,12 +359,12 @@ FULL["arbo-mi"]={n:[
 q:[
 ["Dengue is most dangerous when","The fever falls","The fever peaks","On day 1","In the third week","Leak on day 3 to 7."],
 ["Best test on day 2 of fever for dengue","NS1 antigen","IgM","IgG","Tourniquet","IgM appears after day 5."],
-["Scratch by a stray dog with a drop of blood, never vaccinated","Wash, vaccine and immunoglobulin","Wash and vaccine","Wash only","Watch the dog","Category III."],
+["Scratch by a stray dog with a drop of blood, never vaccinated","Wash, vaccine and immunoglobulin","Wash and vaccine","Wash with soap and watch the dog","Watch the dog","Category III."],
 ["Bitten again; full rabies course 2 years ago. Give","Vaccine on days 0 and 3","Full course and RIG","RIG only","Nothing","No immunoglobulin."],
 ["In Japanese encephalitis the amplifying host is the","Pig","Human","Cow","Dog","Herons keep it going."],
-["Dead monkeys in a Karnataka forest, man with fever and bleeding","Kyasanur forest disease","Nipah","Dengue","Yellow fever","Haemaphysalis tick."],
+["Dead monkeys in a Karnataka forest, man with fever and bleeding","Kyasanur forest disease","Nipah","Dengue haemorrhagic fever","Yellow fever","Haemaphysalis tick."],
 ["Cluster of encephalitis in Kerala, nurse is also ill","Nipah","JE","Chandipura","Rabies","Person to person spread."],
-["Negri bodies are found most in the","Hippocampus and Purkinje cells","Thalamus","Anterior horn","Occipital cortex","In the cytoplasm."],
+["Negri bodies are found most in the","Hippocampus and Purkinje cells","Thalamus and anterior horn cells","Anterior horn","Occipital cortex","In the cytoplasm."],
 ["Man back from a Zika area should use condoms for","3 months","1 week","1 year","2 weeks","Virus stays in semen."],
 ["Haematocrit falls from 46 to 33 with fast pulse in dengue shock. Give","Fresh blood","More Ringer","Platelets","Dextran","Hidden bleeding."]
 ]};

@@ -54,7 +54,7 @@ FULL["sexhorm"]={n:[
 {x:"Spotting in the first 3 months of any hormone is common and safe. New bleeding later: test for Chlamydia and pregnancy, and look at the cervix."}]]],
 q:[
 ["Drug of choice for ovulation in PCOS","Letrozole","Clomiphene","Metformin alone","Gonadotropin","More live births (PPCOS II)."],
-["Bleeding after birth in an asthmatic with high blood pressure: next after oxytocin","Misoprostol and tranexamic acid","Carboprost","Methylergometrine","Dinoprost","Carboprost: asthma; ergometrine: pressure."],
+["Bleeding after birth in an asthmatic with high blood pressure: next after oxytocin","Misoprostol and tranexamic acid","Carboprost and methylergometrine","Methylergometrine","Dinoprost","Carboprost: asthma; ergometrine: pressure."],
 ["Absolute bar to the combined pill","Migraine with aura","Age 32","Acne","Fibroids","Stroke."],
 ["Most effective emergency contraceptive","Copper IUD","Levonorgestrel","Ulipristal","Mifepristone 10 mg","Under 0.1% failure."],
 ["Endometrial cancer risk rises with","Tamoxifen","Raloxifene","Letrozole","Combined pill","Partial oestrogen in the uterus."],
@@ -90,7 +90,7 @@ q:[
 ["Antibody to sclerostin","Romosozumab","Denosumab","Burosumab","Teprotumumab","Avoid within a year of infarct or stroke."],
 ["Low calcium that does not rise with calcium. Check","Magnesium","Potassium","Chloride","Zinc","Needed for PTH release and action."],
 ["High calcium of sarcoidosis is treated with","Prednisolone","Calcitonin only","Cinacalcet","Thiazide","It cuts calcitriol made by the granuloma."],
-["Bisphosphonates kill osteoclasts by blocking","Farnesyl pyrophosphate synthase","RANKL","Cathepsin K","Sclerostin","In the mevalonate path."],
+["Bisphosphonates kill osteoclasts by blocking","Farnesyl pyrophosphate synthase","RANKL","Cathepsin K in the resorption pit","Sclerostin","In the mevalonate path."],
 ["Cinacalcet acts on","Calcium-sensing receptor","PTH receptor","Vitamin D receptor","RANK","It fools the gland."],
 ["Osteoporosis with GFR 22. Choice","Denosumab","Zoledronate","Alendronate","Risedronate","After correcting vitamin D; watch calcium."]
 ]};
@@ -119,7 +119,7 @@ q:[
 ["Cephalosporin that covers MRSA","Ceftaroline","Cefepime","Ceftazidime","Cefazolin","Binds PBP2a."],
 ["Meningitis at age 68. Add which drug for Listeria?","Ampicillin","Vancomycin","Ceftazidime","Azithromycin","Cephalosporins never cover it."],
 ["Safe in a man with penicillin anaphylaxis and Pseudomonas","Aztreonam","Piperacillin","Ampicillin","Co-amoxiclav","Monobactam."],
-["Pregnant, syphilis, true penicillin allergy. Do","Desensitise and give penicillin","Doxycycline","Azithromycin","Ceftriaxone","Nothing else protects the baby."],
+["Pregnant, syphilis, true penicillin allergy. Do","Desensitise and give penicillin","Doxycycline for four weeks","Azithromycin","Ceftriaxone","Nothing else protects the baby."],
 ["Carbapenem with no action on Pseudomonas","Ertapenem","Meropenem","Imipenem","Doripenem","Nor on Acinetobacter."],
 ["Cilastatin is added to imipenem to block","Renal dehydropeptidase","Beta-lactamase","Tubular secretion","PBP","It also protects the kidney."],
 ["NDM-1 enzyme needs","Zinc","Magnesium","Iron","Copper","Avibactam and clavulanate do not block it."],
@@ -153,7 +153,7 @@ q:[
 ["Balance is harmed most by","Streptomycin","Amikacin","Neomycin","Kanamycin","Ask: can you read a sign while walking?"],
 ["Best against enzyme-carrying Gram-negatives","Amikacin","Gentamicin","Tobramycin","Streptomycin","Few enzymes can touch it."],
 ["Weakness and no breath after neomycin in the belly is reversed by","Calcium","Atropine","Magnesium","Naloxone","Neuromuscular block."],
-["Family deafness after short courses is due to a change in","Mitochondrial 12S rRNA","Connexin 26","Pendrin","Myosin VIIA","m.1555A>G; passed by mothers."],
+["Family deafness after short courses is due to a change in","Mitochondrial 12S rRNA","Nuclear connexin 26 gene","Pendrin","Myosin VIIA","m.1555A>G; passed by mothers."],
 ["Contraindicated in","Myasthenia gravis","Asthma","Diabetes","Gout","It may stop breathing."],
 ["Enterococcal endocarditis with high-level gentamicin resistance. Use","Ampicillin + ceftriaxone","Ampicillin + gentamicin","Vancomycin + gentamicin","Ceftriaxone alone","6 weeks."]
 ]};
@@ -215,7 +215,7 @@ q:[
 ["BPaLM contains, besides bedaquiline, pretomanid and linezolid,","Moxifloxacin","Meropenem","Mefloquine","Minocycline","Six months, all oral."],
 ["Man on ethambutol cannot tell red from green. Do","Stop ethambutol","Give vitamin A","Halve isoniazid","Reassure","Retrobulbar neuritis; usually recovers."],
 ["Low platelets with purpura on treatment. Never restart","Rifampicin","Isoniazid","Ethambutol","Pyrazinamide","Immune reaction."],
-["XDR TB is resistance to MDR drugs, a quinolone, and","Bedaquiline or linezolid","Amikacin","Ethambutol","Streptomycin","WHO 2021 definition."],
+["XDR TB is resistance to MDR drugs, a quinolone, and","Bedaquiline or linezolid","Amikacin","Ethambutol and pyrazinamide","Streptomycin","WHO 2021 definition."],
 ["Dose of dolutegravir with rifampicin","50 mg twice a day","50 mg once a day","25 mg once a day","100 mg once a week","UGT1A1 and CYP3A induction."],
 ["First drug to bring back after hepatitis","Rifampicin","Pyrazinamide","Isoniazid with Z","All together","Least toxic to liver of the three."],
 ["Usual total time for spinal TB in India","12 months","6 months","4 months","24 months for all","May go to 18."]
@@ -245,7 +245,7 @@ q:[
 ["Azole that shortens the QT interval","Isavuconazole","Voriconazole","Fluconazole","Posaconazole","Useful with other QT drugs."],
 ["Amphotericin B loses which ions?","Potassium and magnesium","Sodium and calcium","Calcium and phosphate","Chloride","Tubules leak."],
 ["Scalp ringworm by Microsporum canis. Best drug","Griseofulvin","Terbinafine","Clotrimazole cream","Nystatin","Creams do not reach the hair root."],
-["Nose crust in ketoacidosis with broad ribbon hyphae. Drug","Liposomal amphotericin B","Voriconazole","Fluconazole","Caspofungin","With surgery."],
+["Nose crust in ketoacidosis with broad ribbon hyphae. Drug","Liposomal amphotericin B","Voriconazole by mouth","Fluconazole","Caspofungin","With surgery."],
 ["Sees flashes of light after each dose. Drug","Voriconazole","Itraconazole","Terbinafine","Flucytosine","Harmless; warn before driving."],
 ["Itraconazole must be avoided in","Heart failure","Asthma","Psoriasis","Migraine","It weakens the heart."],
 ["Echinocandins block","Beta-1,3-glucan synthesis","Ergosterol synthesis","Squalene epoxidase","Microtubules","The cell wall."]
@@ -277,7 +277,7 @@ q:[
 ["Single-dose tablet for influenza","Baloxavir","Oseltamivir","Zanamivir","Amantadine","Cap-dependent endonuclease."],
 ["Sofosbuvir blocks","NS5B polymerase","NS3/4A protease","NS5A","Entry","Ending -buvir."],
 ["Dangerous slow heart rate when sofosbuvir is given with","Amiodarone","Metformin","Amlodipine","Losartan","Avoid the pair."],
-["Mother HBsAg positive, DNA 8 million at 26 weeks. Give","Tenofovir now, and vaccine + HBIG to baby","Only vaccine at 6 weeks","Interferon","Caesarean only","Cuts transmission to near zero."],
+["Mother HBsAg positive, DNA 8 million at 26 weeks. Give","Tenofovir now, and vaccine + HBIG to baby","Only vaccine for the baby at 6 weeks","Interferon","Caesarean only","Cuts transmission to near zero."],
 ["Needs no oxygen, COVID day 3, kidney transplant on tacrolimus. Safest","Remdesivir 3 days","Nirmatrelvir-ritonavir at full dose","Dexamethasone","Tocilizumab","Ritonavir makes tacrolimus soar."],
 ["Injection that protects a newborn from RSV for a season","Nirsevimab","Ribavirin","Oseltamivir","VZIG","Long-acting antibody."]
 ]};
@@ -308,8 +308,8 @@ q:[
 ["Best time to start HIV treatment in cryptococcal meningitis","4 to 6 weeks","Same day","3 days","6 months","Early start raised deaths."],
 ["PrEP drug given twice a year","Lenacapavir","Cabotegravir","Dapivirine","Islatravir","Capsid inhibitor."],
 ["Needle prick from an HIV positive patient. PEP lasts","28 days","7 days","6 months","3 days","Start within hours."],
-["Creatinine rises a little a week on dolutegravir, urine clean. Cause","Blocked tubular secretion","Kidney failure","Stones","Muscle injury","GFR is unchanged."],
-["Kidney loses phosphate and glucose on treatment. Drug","Tenofovir disoproxil","Abacavir","Lamivudine","Raltegravir","Fanconi syndrome; change to TAF or abacavir."],
+["Creatinine rises a little a week on dolutegravir, urine clean. Cause","Blocked tubular secretion","Early kidney failure","Stones","Muscle injury","GFR is unchanged."],
+["Kidney loses phosphate and glucose on treatment. Drug","Tenofovir disoproxil","Abacavir with lamivudine","Lamivudine","Raltegravir","Fanconi syndrome; change to TAF or abacavir."],
 ["Macrocytosis without anaemia on treatment points to","Zidovudine","Efavirenz","Darunavir","Rilpivirine","It also shows he takes his tablets."]
 ]};
 FULL["worm"]={n:[
@@ -334,10 +334,10 @@ q:[
 ["Drug that kills the sleeping liver form of vivax","Primaquine","Chloroquine","Artesunate","Quinine","Check G6PD first."],
 ["Falciparum malaria in Assam. First line under national policy","Artemether-lumefantrine","Artesunate + SP","Chloroquine","Mefloquine","SP resistance in the north-east."],
 ["Low sugar during treatment of severe malaria is most linked with","Quinine","Artesunate","Doxycycline","Primaquine","It frees insulin."],
-["After metronidazole for a liver abscess give","Paromomycin or diloxanide","Nothing","Albendazole","Praziquantel","To clear cysts from the gut."],
+["After metronidazole for a liver abscess give","Paromomycin or diloxanide","Nothing","Albendazole for three days","Praziquantel","To clear cysts from the gut."],
 ["Mass drug for filaria in chosen Indian districts (IDA) is","Ivermectin, DEC, albendazole","DEC alone","Doxycycline, DEC","Praziquantel, albendazole","Clears microfilariae for longer."],
 ["Before steroids in a man from a rural area with eosinophils, give","Ivermectin","Praziquantel","DEC","Metronidazole","Strongyloides may overrun him."],
-["Kala-azar in India: current first choice","Single dose liposomal amphotericin B","Sodium stibogluconate","Pentamidine","Ketoconazole","10 mg/kg."],
+["Kala-azar in India: current first choice","Single dose liposomal amphotericin B","Sodium stibogluconate for 20 days","Pentamidine","Ketoconazole","10 mg/kg."],
 ["Why steroid before albendazole in brain cysticercosis?","Dying cysts cause swelling","It kills the worm","It prevents allergy to food","It raises absorption","Dexamethasone also raises albendazole levels."],
 ["Pregnant, first trimester, vivax malaria. Give","Chloroquine only","Chloroquine + primaquine","Quinine + doxycycline","Tafenoquine","Primaquine after breastfeeding, by G6PD."]
 ]};
@@ -400,7 +400,7 @@ q:[
 ["Mouth thrush in a man with psoriasis on a biologic. Target","IL-17","TNF","IL-23","IgE","Defence against Candida."],
 ["Slow confusion and vision loss on natalizumab. Cause","JC virus","CMV","HSV","Toxoplasma","PML; test antibody index every 6 months."],
 ["Drug to stop at least 6 weeks before pregnancy","Mycophenolate","Azathioprine","Tacrolimus","Hydroxychloroquine","Change to azathioprine."],
-["Basiliximab blocks","IL-2 receptor (CD25)","CD3","CD20","CD52","Given on day 0 and 4."],
+["Basiliximab blocks","IL-2 receptor (CD25)","CD3","CD20 on mature B cells","CD52","Given on day 0 and 4."],
 ["Tacrolimus level rises steeply with","Fluconazole","Rifampicin","Phenytoin","St John wort","CYP3A4 inhibition."],
 ["Red itchy eyes on treatment for eczema. Drug","Dupilumab","Tralokinumab only","Upadacitinib","Omalizumab","Conjunctivitis in 10% or more."]
 ]};

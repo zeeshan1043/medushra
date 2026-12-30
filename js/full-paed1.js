@@ -28,7 +28,7 @@ q:[
 ["Murmur in a Fallot spell becomes","Softer","Louder","Diastolic","Continuous","Less blood across the valve."],
 ["Newborn, day 2, shock, weak femorals, acid. First drug","Prostaglandin E1","Digoxin","Indometacin","Dopamine alone","Duct-dependent."],
 ["Side effect to be ready for with prostaglandin E1","Apnoea","High BP","Deafness","Slow gut","Tube at hand."],
-["Snowman heart","Total anomalous pulmonary venous return","Transposition","Fallot","Truncus","Supracardiac type."],
+["Snowman heart","Total anomalous pulmonary venous return","Transposition of the great arteries","Fallot","Truncus","Supracardiac type."],
 ["Blue baby with left axis on ECG","Tricuspid atresia","Fallot","Transposition","Truncus","Others: right axis."],
 ["Best time for the arterial switch","First 2 weeks","6 months","1 year","5 years","Left ventricle still strong."],
 ["Child of 3 with Fallot: fever, headache, weak left arm","Brain abscess","Migraine","Meningitis only","Tumour","CT; no lumbar puncture."],
@@ -61,12 +61,12 @@ FULL["fetal-circ"]={n:[
 {r:[["Day 3 to 14 + shock + no femorals","The DUCT has just shut: body fed by it: COARCTATION, interrupted arch, hypoplastic left heart"],["Hand 94, foot 78","Lower body gets duct (blue) blood"],["Antibiotics: yes, sepsis cannot be excluded","But not only"],["PROSTAGLANDIN E1 0.05 to 0.1 mcg/kg/min now","Before echo, before transfer"],["One bolus of 10 mL/kg, not three","Liver is 4 cm: the heart is failing"],["Oxygen: just enough for 85 to 92","Too much opens the lungs and steals from the body"],["In 40 minutes femorals come, lactate 5","Duct open"],["Apnoea at 1 hour","Expected: tube"],["Echo: tight coarctation; repair on day 3","If pulses had been felt at the first check and foot SpO2 taken..."]]}]]],
 q:[
 ["Vessel with the most oxygen in the fetus","Umbilical vein","Umbilical artery","Ductus arteriosus","SVC","80%."],
-["Ductus arteriosus joins","Pulmonary artery to descending aorta","Umbilical vein to IVC","The two atria","Aorta to SVC","Beyond the left subclavian."],
+["Ductus arteriosus joins","Pulmonary artery to descending aorta","Umbilical vein to inferior vena cava","The two atria","Aorta to SVC","Beyond the left subclavian."],
 ["Remnant of the umbilical arteries","Medial umbilical ligaments","Median umbilical ligament","Ligamentum teres","Ligamentum venosum","Urachus = median."],
-["Main cause of early closing of the duct","Rise of oxygen, fall of prostaglandin E2","Rise of CO2","Cold","Fall of BP","After first breaths."],
+["Main cause of early closing of the duct","Rise of oxygen, fall of prostaglandin E2","Rise of carbon dioxide, fall of cortisol","Cold","Fall of BP","After first breaths."],
 ["Duct open in a girl of 2 years. Treat by","Catheter closure","Ibuprofen","Paracetamol","Watch for life","Drugs fail after the newborn weeks."],
-["Foramen ovale shuts because","Left atrial pressure exceeds right","The septum grows","Lungs collapse","Prostaglandin rises","Flap valve."],
-["Hand SpO2 96, foot 84 in a post-term baby with meconium","Persistent pulmonary hypertension","Fallot","Transposition","Normal","Right to left at the duct."],
+["Foramen ovale shuts because","Left atrial pressure exceeds right","Right atrial pressure exceeds left","Lungs collapse","Prostaglandin rises","Flap valve."],
+["Hand SpO2 96, foot 84 in a post-term baby with meconium","Persistent pulmonary hypertension","Fallot","Transposition of the great arteries","Normal","Right to left at the duct."],
 ["First choice inhaled drug in it","Nitric oxide","Salbutamol","Oxygen alone","Adrenaline","20 ppm."],
 ["Infection of the mother that leaves the duct open","Rubella","Toxoplasma","CMV","Syphilis","+ cataract, deaf."],
 ["Fetal haemoglobin holds oxygen tighter because it","Binds 2,3-BPG poorly","Has more iron","Is larger","Lacks alpha chains","Left shift."]
@@ -98,13 +98,13 @@ FULL["newborn-pe"]={n:[
 "Term, thick meconium, limp, no cry. The nurse reaches for a suction tube; you have a bag and mask, no monitor.",
 {r:[["0 s: warmer, dry, position, wipe the mouth","No windpipe sucking"],["40 s: gasps, heart 70 (feel the cord: 7 beats in 6 s)","BAG and MASK, room air, 'squeeze, two, three'"],["55 s: chest does not rise","MR SOPA: refit mask, chin up, clear mouth, open it, more pressure: RISES"],["90 s: heart 90; 2 min: 130, tone better","The chest moving did it: no drug"],["3 min: gasps, SpO2 72%","Oxygen 30 to 40%"],["5 min: breathes, 86%. Apgar 2 and 7","Skin to skin, watch"],["If heart had stayed 50 with a moving chest","3 : 1 and adrenaline 0.3 to 1 mL of 1:10,000 by vein (0.1 to 0.3 x 3.2)"],["Watch 24 h: breathing, sugar, fits","Meconium lung, brain"],["Tell the parents what was done and that he answered it well",""]]}]]],
 q:[
-["Most important step in newborn resuscitation","Ventilation that moves the chest","Compressions","Adrenaline","Suction","Heart rate rises."],
-["Compress when the heart is","Under 60 after 30 s of good ventilation","Under 100 at birth","Under 80","Absent only","3 : 1."],
+["Most important step in newborn resuscitation","Ventilation that moves the chest","Early chest compressions","Adrenaline","Suction","Heart rate rises."],
+["Compress when the heart is","Under 60 after 30 s of good ventilation","Under 100 in the first minute after birth","Under 80","Absent only","3 : 1."],
 ["Adrenaline by umbilical vein for a 3 kg baby, 1:10,000","0.3 to 0.9 mL","3 mL","0.03 mL","0.1 mL of 1:1,000","0.1 to 0.3 mL/kg."],
 ["Body pink, limbs blue, pulse 110, grimace, some bending, weak cry. Apgar","6","8","4","7","1+2+1+1+1."],
 ["Cooling must begin within","6 hours","1 hour","24 hours","12 hours","72 h at 33.5 °C."],
 ["Vitamin K at birth to a 3 kg baby","1 mg IM","5 mg IM","10 mg oral","0.1 mg IV","Stops bleeding disease."],
-["Limp baby, thick meconium. First","Dry, position, ventilate if not breathing","Tube and suck","Wash the stomach","Steroid","2015 onwards."],
+["Limp baby, thick meconium. First","Dry, position, ventilate if not breathing","Tube and suck the trachea before any breath","Wash the stomach","Steroid","2015 onwards."],
 ["Reflex that should have gone by 6 months","Moro","Parachute","Landau","Knee jerk","Persists: palsy."],
 ["Blotchy rash with pustules on day 2, well baby, smear eosinophils","Erythema toxicum","Staph infection","Herpes","Syphilis","No treatment."],
 ["Oxygen to begin with at 38 weeks","21%","100%","60%","40%","Room air."]
@@ -138,13 +138,13 @@ FULL["jaundice-pe"]={n:[
 q:[
 ["Yellow at 14 hours of age","Always pathological","Physiological","Breast milk","Wait 24 h","Haemolysis."],
 ["Main way phototherapy clears bilirubin","Lumirubin formation","Conjugation","Binding to albumin","Bile salt","Structural isomer."],
-["20 days old, thriving on breast milk, indirect 11, stool yellow, TSH normal","Breast milk jaundice: go on feeding","Stop milk","Exchange","Kasai","Harmless."],
+["20 days old, thriving on breast milk, indirect 11, stool yellow, TSH normal","Breast milk jaundice: go on feeding","Stop milk","Exchange","Biliary atresia: Kasai operation","Harmless."],
 ["Best age limit for Kasai surgery","60 days","6 months","120 days","2 weeks","Earlier is better."],
 ["Drug to avoid in a yellow newborn","Ceftriaxone","Ampicillin","Gentamicin","Paracetamol","Pushes bilirubin off albumin."],
 ["ABO disease: smear shows","Spherocytes","Target cells","Sickle cells","Heinz only","Mother O."],
 ["Late sign of kernicterus","Athetosis with deafness","Spastic diplegia","Blindness","Small head","Globus pallidus."],
 ["Volume for double exchange, 2.5 kg","400 mL","200 mL","250 mL","800 mL","160 mL/kg."],
-["Bronze baby follows light when","Direct bilirubin is high","G6PD is low","Rh disease","Baby is early","Clears later."],
+["Bronze baby follows light when","Direct bilirubin is high","G6PD is low","Rh disease is the cause","Baby is early","Clears later."],
 ["Direct bilirubin 4, pale stool, 3 weeks. First scan","Fasting ultrasound","MRI","CT","Barium","Then HIDA, cholangiogram."]
 ]};
 FULL["nbill-pe"]={n:[
@@ -176,11 +176,11 @@ FULL["nbill-pe"]={n:[
 q:[
 ["Ground glass lungs, 30 weeks, worsening. Cause","Surfactant lack","Wet lung","Meconium","Sepsis only","RDS."],
 ["Caesarean at 37 weeks, breath 80, fluid in the fissure, well by 48 h","Transient tachypnoea","RDS","Pneumonia","Heart failure","Wet lung."],
-["Gas in the bowel wall in a preterm on day 14","Necrotising enterocolitis","Volvulus","Hirschsprung","Meconium ileus","Stop feeds."],
+["Gas in the bowel wall in a preterm on day 14","Necrotising enterocolitis","Volvulus","Hirschsprung disease","Meconium ileus","Stop feeds."],
 ["Best protection against NEC","Mother's own milk","Formula","Late feeding","Antibiotics","Also bank milk."],
 ["Drug for apnoea of the early baby","Caffeine","Theophylline tablets","Doxapram first","Salbutamol","20 mg/kg load."],
 ["First eye check for a baby born at 30 weeks","4 weeks of age","At birth","3 months","1 week","Or 2 to 3 weeks if under 28."],
-["Commonest germs of early sepsis in Indian hospitals","Klebsiella, E. coli, Acinetobacter","Strep B","Listeria","Pneumococcus","Gram negative."],
+["Commonest germs of early sepsis in Indian hospitals","Klebsiella, E. coli, Acinetobacter","Strep B","Listeria","Pneumococcus, Haemophilus, Moraxella","Gram negative."],
 ["Jittery, glucose 18 mg/dL","10% glucose 2 mL/kg IV","Feed","50% glucose","Glucagon first","Then a drip."],
 ["White matter injury near the ventricles leads to","Spastic diplegia","Athetosis","Hemiplegia","Ataxia","Leg fibres run nearest."],
 ["10% glucose at 9 mL/h, 2 kg. mg/kg/min","7.5","4.5","15","9","10 x 9 / 12."]
@@ -281,8 +281,8 @@ q:[
 ["Milk richer in fat","Hind milk","Fore milk","Colostrum","First 2 minutes","Empty the breast."],
 ["Vitamin D for a healthy breast-fed baby","400 IU daily","2,000 IU daily","None","60,000 weekly","From the first days."],
 ["Severe malnutrition, some dehydration. Fluid","ReSoMal by mouth","Ringer 100 mL/kg","Normal ORS fast","5% glucose","Slowly."],
-["Iron in severe malnutrition is begun","When weight gain starts","Day 1","Never","With F-75","Feeds germs before."],
-["Rickets, phosphate 1.9, calcium and PTH normal, father bow-legged","X-linked hypophosphataemia","Vitamin D lack","Renal failure","RTA","FGF23."],
+["Iron in severe malnutrition is begun","When weight gain starts","On day 1 with the first feed","Never","With F-75","Feeds germs before."],
+["Rickets, phosphate 1.9, calcium and PTH normal, father bow-legged","X-linked hypophosphataemia","Lack of vitamin D and sun","Renal failure","RTA","FGF23."],
 ["Bitot spots: WHO grade","X1B","XN","X2","X3A","2 lakh x 3 doses."],
 ["Baby 3 months, breast-fed, hoarse, sudden heart failure; mother on polished rice","Thiamine lack","VSD","Myocarditis","Selenium lack","Give thiamine at once."],
 ["Baby 10 months, only breast milk, tremor, dark knuckles, forgets to sit","Vitamin B12 lack","Hypothyroid","Wilson","CP","Vegan mother."],
@@ -315,14 +315,14 @@ FULL["resp-pe"]={n:[
 {r:[["First wheeze ever, ONE side","Not asthma until proved"],["Ask in a new way: 'The day it began: was he eating, playing, laughing?'","'Peanuts at the wedding; he coughed till blue, then was fine'"],["Fine afterwards","The silent gap that fools all"],["Film in breath OUT (or lying on each side)","Right lung stays black, heart moves left: BALL VALVE"],["Normal film?","Nuts do not show; a normal film does not clear"],["RIGID BRONCHOSCOPE under anaesthetic today","Not a blind finger, not physiotherapy: it may move to the windpipe"],["Peanut in the right main bronchus","Straighter, wider; pus behind: amoxiclav"],["Next day: both sides alike",""],["Teach","No nuts under 5; choking under 1: 5 BACK BLOWS + 5 CHEST THRUSTS; over 1: 5 back blows + 5 belly thrusts"]]}]]],
 q:[
 ["Bark cough, stridor at rest, 14 months","Dexamethasone + nebulised adrenaline","Amoxicillin","Salbutamol","Lateral neck film first","Croup."],
-["Drooling, sits forward, 40 °C, will not lie. Do","Call anaesthetist; do not examine the throat","Throat swab","Lay flat for film","Nebulise","Epiglottitis."],
-["Baby of 4 months, RSV, SpO2 95, feeds well","Home, nose care, small feeds","Salbutamol","Steroid","Azithromycin","Support."],
+["Drooling, sits forward, 40 °C, will not lie. Do","Call anaesthetist; do not examine the throat","Throat swab","Lay him flat and take a side film of the neck","Nebulise","Epiglottitis."],
+["Baby of 4 months, RSV, SpO2 95, feeds well","Home, nose care, small feeds","Admit, salbutamol by nebuliser","Steroid","Azithromycin","Support."],
 ["Nirsevimab dose for a baby of 4.2 kg","50 mg","100 mg","15 mg/kg","200 mg","Under 5 kg."],
 ["Commonest cause of long stridor in infants","Laryngomalacia","Web","Croup","Ring","From week 2."],
-["Child 18 months, 44 a minute, no indrawing, SpO2 96","Oral amoxicillin at home","Admit, IV","No drug","Azithromycin","Fast at 40+."],
+["Child 18 months, 44 a minute, no indrawing, SpO2 96","Oral amoxicillin at home","Admit, IV ceftriaxone","No drug","Azithromycin","Fast at 40+."],
 ["Thin-walled air holes on film after skin boils","Staphylococcus","Mycoplasma","Klebsiella","Virus","Pneumatocele."],
-["Eight weeks old, no fever, staccato cough, past sticky eyes","Chlamydia: azithromycin","Pertussis","RSV","Strep B","Eosinophils."],
-["Severe asthma, third back-to-back nebuliser done, still tight","IV magnesium sulfate","Antibiotic","Chest film","Montelukast","40 to 50 mg/kg."],
+["Eight weeks old, no fever, staccato cough, past sticky eyes","Chlamydia: azithromycin","Pertussis: isolation and vaccine","RSV","Strep B","Eosinophils."],
+["Severe asthma, third back-to-back nebuliser done, still tight","IV magnesium sulfate","IV amoxicillin and a chest film","Chest film","Montelukast","40 to 50 mg/kg."],
 ["Best film for a nut in the bronchus","In breath out","In breath in","Lateral neck","Lying flat only","Air trapping."]
 ]};
 FULL["gut-pe"]={n:[
@@ -352,9 +352,9 @@ q:[
 ["Severe dehydration, 8 months, 7 kg. First hour of Ringer","210 mL","490","700","140","30 mL/kg."],
 ["Sodium 162: bring it down by at most per hour","0.5 mmol/L","2","5","1.5","Brain oedema."],
 ["Pale, no urine, platelets 30,000 a week after bloody stool. Avoid","Antibiotics","Dialysis","Red cells","Fluid balance","HUS."],
-["Best first test for coeliac","tTG-IgA with total IgA","Biopsy","HLA","Gliadin IgG","On a wheat diet."],
-["Soils daily, hard mass, tall and well, 6 years","Clear out, then polyethylene glycol for months","Loperamide","Colonoscopy","Biopsy","Overflow."],
-["Bloody stool with fever, 3 years. Drug in India","Ciprofloxacin or ceftriaxone","Metronidazole","Amoxicillin","None","Shigella."],
+["Best first test for coeliac","tTG-IgA with total IgA","Gliadin IgG and IgA","HLA","Gliadin IgG","On a wheat diet."],
+["Soils daily, hard mass, tall and well, 6 years","Clear out, then polyethylene glycol for months","Loperamide each morning before going to school","Colonoscopy","Biopsy","Overflow."],
+["Bloody stool with fever, 3 years. Drug in India","Ciprofloxacin or ceftriaxone","Metronidazole alone","Amoxicillin","None","Shigella."],
 ["Zinc for a baby of 4 months with diarrhoea","10 mg for 14 days","20 mg for 14 days","5 mg for 5 days","None","20 from 6 months."],
-["Breast-fed baby spits after each feed, gains well","Explain, hold upright","Omeprazole","Barium","Surgery","Physiological."]
+["Breast-fed baby spits after each feed, gains well","Explain, hold upright","Omeprazole for a month","Barium","Surgery","Physiological."]
 ]};

@@ -52,7 +52,7 @@ FULL["neck-an"]={n:[
 ],q:[
 ["Which structure lies outside the carotid sheath?","Sympathetic chain","Vagus nerve","Internal jugular vein","Internal carotid artery","It runs behind the sheath on the prevertebral fascia."],
 ["After a node biopsy in the posterior triangle a man cannot shrug. Which nerve?","Spinal accessory","Long thoracic","Dorsal scapular","Phrenic","It lies just under the investing fascia in the roof of the triangle."],
-["At surgery, how is the internal carotid told from the external?","It has no branches in the neck","It is smaller","It lies in front","It pulsates less","The external gives eight branches."],
+["At surgery, how is the internal carotid told from the external?","It has no branches in the neck","It is smaller","It lies in front and to the inner side","It pulsates less","The external gives eight branches."],
 ["After thyroidectomy a singer cannot reach high notes, but her cords move. Which nerve?","External laryngeal","Recurrent laryngeal","Internal laryngeal","Hypoglossal","It supplies cricothyroid, the tensor of the cords."],
 ["Arm exercise causes dizziness, and the pressure is 40 mmHg lower in that arm. Where is the block?","Subclavian, before the vertebral","Subclavian, after the vertebral","Vertebral artery","Common carotid","Blood is stolen from the brain down the vertebral artery."],
 ["Which muscle opens the vocal cords?","Posterior cricoarytenoid","Lateral cricoarytenoid","Cricothyroid","Thyroarytenoid","Paralysis on both sides is a threat to life."],
@@ -102,7 +102,7 @@ FULL["face-an"]={n:[
 {t:[["Fracture","Line","Clue"],[["Le Fort I","Above the teeth","Floating palate"],["Le Fort II","Pyramid through the nose","Infraorbital numbness, CSF leak"],["Le Fort III","Through the orbits","Face separated from skull"]]]}]]
 ],q:[
 ["Which layer of the scalp lets infection spread to the eyelids?","Loose areolar tissue","Dense connective tissue","Aponeurosis","Pericranium","The frontalis has no bony attachment in front, so fluid passes into the lids."],
-["Facial palsy with normal tears but loud sounds are painful and taste is lost. Where is the lesion?","Between the geniculate ganglion and the nerve to stapedius","At the internal acoustic meatus","At the stylomastoid foramen","In the parotid","Greater petrosal is spared, but stapedius and chorda tympani are lost."],
+["Facial palsy with normal tears but loud sounds are painful and taste is lost. Where is the lesion?","Between the geniculate ganglion and the nerve to stapedius","At the internal acoustic meatus, before the geniculate ganglion","At the stylomastoid foramen","In the parotid","Greater petrosal is spared, but stapedius and chorda tympani are lost."],
 ["Which ganglion serves the parotid gland?","Otic","Submandibular","Ciliary","Pterygopalatine","The fibres start in IX and travel by the lesser petrosal nerve."],
 ["In a left V3 lesion, which way does the open jaw move?","Left","Right","Straight down","Upward","The right lateral pterygoid pushes the jaw to the weak side."],
 ["Which structure is most superficial in the parotid gland?","Facial nerve","External carotid artery","Retromandibular vein","Maxillary artery","It divides the gland into superficial and deep parts."],
@@ -283,7 +283,7 @@ FULL["cortex-an"]={n:[
 ["Both eyes stay turned to the right with left hemiplegia. Where is the lesion?","Right frontal lobe","Left frontal lobe","Right pons","Left occipital lobe","The eyes look to a destructive hemisphere lesion, away from the weak side. In a pontine lesion they look to the weak side."],
 ["Which sign goes with the right parietal lobe?","Neglect of the left side","Finger agnosia","Inability to calculate","Alexia without agraphia","The other signs come from the left side."],
 ["The commonest site of a berry aneurysm is which artery?","Anterior communicating","Posterior communicating","Basilar tip","Middle cerebral bifurcation","A posterior communicating aneurysm is the one that presses III."],
-["Dense, equal weakness of face, arm and leg with normal speech and sensation. Where is the lesion?","Posterior limb of the internal capsule","Motor cortex","Thalamus","Cervical cord","It is a pure motor lacunar stroke."]
+["Dense, equal weakness of face, arm and leg with normal speech and sensation. Where is the lesion?","Posterior limb of the internal capsule","Motor cortex","Ventral nucleus of the thalamus","Cervical cord","It is a pure motor lacunar stroke."]
 ]};
 FULL["cord-an"]={n:[
 ["The cord and its coverings",[

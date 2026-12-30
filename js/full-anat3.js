@@ -43,7 +43,7 @@ FULL["abwall-an"]={n:[
 ["A hernia sac at operation lies medial to the inferior epigastric artery. Which hernia?","Direct inguinal","Indirect inguinal","Femoral","Obturator","It passes through the Hesselbach triangle."],
 ["A testicular cancer spreads first to which nodes?","Para-aortic","Superficial inguinal","Deep inguinal","External iliac","The testis keeps the lymph drainage of the place where it formed."],
 ["Only part of the bowel wall is caught in a hernia and becomes gangrenous. There is no obstruction. Name it.","Richter","Littre","Maydl","Spigelian","The passage stays open, so the diagnosis is often late."],
-["Which nerve carries the motor limb of the cremasteric reflex?","Genital branch of genitofemoral","Ilioinguinal","Pudendal","Obturator","Its roots are L1 and L2."],
+["Which nerve carries the motor limb of the cremasteric reflex?","Genital branch of genitofemoral","Anterior division of the obturator","Pudendal","Obturator","Its roots are L1 and L2."],
 ["The inferior epigastric artery is a branch of which artery?","External iliac","Internal iliac","Femoral","Internal thoracic","It arises just above the inguinal ligament and joins the superior epigastric."]
 ]};
 FULL["gutsupply-an"]={n:[
@@ -95,7 +95,7 @@ FULL["gutsupply-an"]={n:[
 "Spleen lies under ribs {9 to 11}. It enlarges towards the {right iliac fossa}. Accessory spleens are commonest at the hilum."]]
 ],q:[
 ["A posterior ulcer of the first part of the duodenum bleeds heavily. Which artery?","Gastroduodenal","Left gastric","Splenic","Right gastro-epiploic","It runs directly behind the first part of the duodenum."],
-["During the Pringle manoeuvre bleeding from the liver continues. Where is it from?","Hepatic veins or vena cava","Hepatic artery","Portal vein","Cystic artery","The clamp stops only what runs in the free edge of the lesser omentum."],
+["During the Pringle manoeuvre bleeding from the liver continues. Where is it from?","Hepatic veins or vena cava","Right hepatic artery or portal vein","Portal vein","Cystic artery","The clamp stops only what runs in the free edge of the lesser omentum."],
 ["Which segment of the liver enlarges in Budd-Chiari syndrome?","Caudate lobe","Quadrate lobe","Segment VI","Segment II","It has its own veins straight into the vena cava."],
 ["Which part of the colon suffers most when blood pressure falls?","Splenic flexure","Caecum","Hepatic flexure","Mid transverse colon","It is the watershed between the superior and inferior mesenteric arteries."],
 ["Where is the portal vein formed?","Behind the neck of the pancreas","Behind the head of the pancreas","In front of the uncinate process","At the porta hepatis","The splenic and superior mesenteric veins meet here at about L2."],
@@ -148,7 +148,7 @@ FULL["retro-an"]={n:[
 ],q:[
 ["Why is the left kidney chosen from a living donor?","Its renal vein is longer","Its artery is longer","It is lower","It has a single calyx","A longer vein makes joining it to the recipient easier."],
 ["What stops the ascent of a horseshoe kidney?","Inferior mesenteric artery","Superior mesenteric artery","Coeliac trunk","Aortic bifurcation","The isthmus is caught under it at L3."],
-["Which structure comes from the metanephric blastema?","Proximal convoluted tubule","Collecting duct","Major calyx","Ureter","The blastema makes the nephron up to the distal tubule. The ureteric bud makes the rest."],
+["Which structure comes from the metanephric blastema?","Proximal convoluted tubule","Collecting duct and minor calyx","Major calyx","Ureter","The blastema makes the nephron up to the distal tubule. The ureteric bud makes the rest."],
 ["In a complete duplex system, which ureter usually refluxes?","Lower pole ureter","Upper pole ureter","Both equally","Neither","Weigert-Meyer: the lower pole ureter enters higher and more laterally, with a short tunnel."],
 ["Order at the renal hilum from front to back?","Vein, artery, pelvis","Artery, vein, pelvis","Pelvis, artery, vein","Vein, pelvis, artery","Remember VAP."],
 ["Where does the left suprarenal vein drain?","Left renal vein","Inferior vena cava","Left gonadal vein","Splenic vein","The right one is short and enters the vena cava directly, which makes it dangerous in surgery."],
@@ -199,7 +199,7 @@ FULL["pelvis-an"]={n:[
 "Goodsall rule: a fistula with its outer opening in {front} runs straight; behind, it curves to the midline."]]
 ],q:[
 ["Which is a branch of the posterior division of the internal iliac artery?","Superior gluteal","Inferior gluteal","Internal pudendal","Obturator","The posterior division gives iliolumbar, lateral sacral and superior gluteal."],
-["The main support of the uterus is which ligament?","Transverse cervical","Round","Broad","Ovarian","It is also called the cardinal or Mackenrodt ligament."],
+["The main support of the uterus is which ligament?","Transverse cervical","Round","Broad ligament","Ovarian","It is also called the cardinal or Mackenrodt ligament."],
 ["After a pelvic fracture a man has blood at the meatus and a full bladder. What should be done first?","Retrograde urethrogram","Urethral catheter","Cystoscopy","Diuretic","A catheter can turn a partial tear into a complete one."],
 ["Lymph from the anal canal below the pectinate line goes to which nodes?","Superficial inguinal","Internal iliac","Para-aortic","Inferior mesenteric","This part comes from ectoderm and is supplied like skin."],
 ["Which zone of the prostate is the commonest site of cancer?","Peripheral","Transition","Central","Anterior stroma","It can be felt through the rectum. Benign enlargement is in the transition zone."],
@@ -381,11 +381,11 @@ FULL["organdev-an"]={n:[
 "Fingers separate by {apoptosis} in weeks 6 to 8. Failure is syndactyly.",
 "Upper limb turns {laterally} and lower limb {medially}, so the knee points forward and dermatomes spiral."]]
 ],q:[
-["Which congenital heart fault is due to a septum that does not spiral?","Transposition of the great arteries","Tetralogy of Fallot","Truncus arteriosus","Ostium primum defect","The aorta then arises from the right ventricle."],
-["A 2-year-old passes dark red blood without pain. Which test shows the cause?","Technetium-99m pertechnetate scan","Barium enema","Rectal biopsy","Upper endoscopy","It shows the gastric lining in a Meckel diverticulum."],
+["Which congenital heart fault is due to a septum that does not spiral?","Transposition of the great arteries","Total anomalous pulmonary veins","Truncus arteriosus","Ostium primum defect","The aorta then arises from the right ventricle."],
+["A 2-year-old passes dark red blood without pain. Which test shows the cause?","Technetium-99m pertechnetate scan","Barium enema with double contrast","Rectal biopsy","Upper endoscopy","It shows the gastric lining in a Meckel diverticulum."],
 ["Bowel lies outside the belly, to the right of the umbilicus, with no covering. What is it?","Gastroschisis","Omphalocele","Umbilical hernia","Prune belly","Other major faults are uncommon, unlike in omphalocele."],
 ["A tall girl of 17 has normal breasts, scanty pubic hair and no uterus. Karyotype?","46,XY","46,XX","45,X","47,XXY","This is androgen insensitivity. In Mullerian agenesis pubic hair is normal and karyotype is 46,XX."],
-["The smooth part of the right atrium comes from which structure?","Right horn of the sinus venosus","Primitive atrium","Bulbus cordis","Pulmonary veins","The crista terminalis marks the border with the rough part."],
+["The smooth part of the right atrium comes from which structure?","Right horn of the sinus venosus","Primitive atrium","Bulbus cordis","Pulmonary veins and their trunk","The crista terminalis marks the border with the rough part."],
 ["A newborn vomits bile. The bowel is found turned with the caecum high. Which vessel is twisted?","Superior mesenteric artery","Inferior mesenteric artery","Coeliac trunk","Left gastric artery","This is midgut volvulus, and hours matter."],
 ["What is the adult remnant of the umbilical vein?","Ligamentum teres of the liver","Ligamentum venosum","Median umbilical ligament","Medial umbilical ligament","It lies in the free edge of the falciform ligament."],
 ["Which uterine anomaly has the highest miscarriage rate and can be treated by hysteroscopy?","Septate","Bicornuate","Didelphys","Arcuate","The septum has a poor blood supply."]

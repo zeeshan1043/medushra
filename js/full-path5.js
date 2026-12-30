@@ -62,7 +62,7 @@ q:[
 ["CD99 positive small round cells with t(11;22). Shape on X-ray","Onion skin","Sunburst","Popcorn","Ground glass","Ewing sarcoma."],
 ["Calcium, phosphate, PTH normal; ALP 1400; hat too small. Slide shows","Mosaic cement lines","Wide osteoid seams","Pannus","Marble bone","Paget disease."],
 ["Commonest malignant tumour in the bone of an adult is","Metastasis","Myeloma","Osteosarcoma","Chondrosarcoma","Myeloma is the commonest primary."],
-["Joint fluid: 82,000 white cells, no crystals. Next","Urgent washout and antibiotics","Steroid injection","Allopurinol","Wait for culture","Septic until proved otherwise."],
+["Joint fluid: 82,000 white cells, no crystals. Next","Urgent washout and antibiotics","Steroid injection into the joint","Allopurinol","Wait for culture","Septic until proved otherwise."],
 ["Girl of 6 with vaginal bleeding, jagged brown patches and ground glass femur. The gene is","GNAS","NF1","EXT1","RET","McCune-Albright."],
 ["Many enchondromas with soft tissue haemangiomas is","Maffucci syndrome","Ollier disease","Gardner syndrome","Osler disease","Cancer risk is higher than in Ollier."]
 ]};
@@ -92,13 +92,13 @@ FULL["cns-path"]={n:[
 "{Sturge-Weber}: port-wine stain V1, tram-track calcium, glaucoma, fits; GNAQ, not inherited."]]],
 q:[
 ["Commonest brain tumour in adults is","Metastasis","Glioblastoma","Meningioma","Oligodendroglioma","Meningioma is the commonest primary."],
-["Frontal tumour with calcium, fried egg cells. The gene change that proves it is","IDH mutation with 1p/19q loss","BRAF fusion","EGFR gain","NF2 loss","Best response to chemotherapy among gliomas."],
+["Frontal tumour with calcium, fried egg cells. The gene change that proves it is","IDH mutation with 1p/19q loss","BRAF gene joined to KIAA1549","EGFR gain","NF2 loss","Best response to chemotherapy among gliomas."],
 ["Boy of 7: cerebellar cyst with a bright nodule. Slide shows","Rosenthal fibres","Palisading necrosis","Psammoma bodies","Verocay bodies","Pilocytic astrocytoma, grade 1."],
-["In Alzheimer disease severity goes best with","Neurofibrillary tangles","Plaque number","Vessel amyloid","Hirano bodies","Tau."],
+["In Alzheimer disease severity goes best with","Neurofibrillary tangles","Number of amyloid plaques","Vessel amyloid","Hirano bodies","Tau."],
 ["CSF: 180 lymphocytes, protein 210, glucose 25 (blood 100), cranial nerve VI palsy. Likely","Tuberculous meningitis","Viral meningitis","Pneumococcal meningitis","Multiple sclerosis","Start treatment with steroid at once."],
-["Headache for weeks in a man with CD4 40; opening pressure 40 cm. Best quick test","Cryptococcal antigen","ADA","Gram stain","VDRL","Drain CSF to lower pressure as well."],
+["Headache for weeks in a man with CD4 40; opening pressure 40 cm. Best quick test","Cryptococcal antigen","Adenosine deaminase level","Gram stain","VDRL","Drain CSF to lower pressure as well."],
 ["Rapid dementia in 10 weeks with jerks and a sponge-like cortex is due to","Misfolded prion protein","Tau","Alpha-synuclein","TDP-43","Creutzfeldt-Jakob disease."],
-["Putaminal bleeding in a man with pressure of 230/130 comes from","Charcot-Bouchard aneurysm","Berry aneurysm","Bridging vein","Amyloid vessel","Lenticulostriate branches."],
+["Putaminal bleeding in a man with pressure of 230/130 comes from","Charcot-Bouchard aneurysm","Ruptured berry aneurysm","Bridging vein","Amyloid vessel","Lenticulostriate branches."],
 ["Fits, temporal lobe swelling, blood in CSF. Start","Aciclovir","Ceftriaxone only","Steroid","Ganciclovir","Herpes simplex encephalitis: Cowdry A bodies."]
 ]};
 FULL["skin-path"]={n:[

@@ -65,9 +65,9 @@ FULL["steril-mi"]={n:[
 q:[
 ["Biological check of an autoclave uses","Geobacillus stearothermophilus","Bacillus pumilus","Clostridium tetani","Bacillus atrophaeus","Its spores die at 121 °C in 12 minutes or so."],
 ["Liquid paraffin is best sterilised by","Hot air oven","Autoclave","Filtration","Ethylene oxide","Steam cannot enter oil."],
-["Flexible endoscope between patients needs","High-level disinfection","Autoclaving","Alcohol wipe","Boiling","It is semi-critical and heat would spoil it."],
+["Flexible endoscope between patients needs","High-level disinfection","Autoclaving","Wiping with 70% alcohol","Boiling","It is semi-critical and heat would spoil it."],
 ["Used intravenous tubing goes to the","Red bag","Yellow bag","Blue box","White box","Contaminated plastic that can be recycled."],
-["Alcohol hand rub does not work against","Clostridioides difficile spores","MRSA","Influenza virus","Candida","Wash with soap and water."],
+["Alcohol hand rub does not work against","Clostridioides difficile spores","MRSA","Influenza and other enveloped viruses","Candida","Wash with soap and water."],
 ["Best way to sterilise heat-sensitive serum","Membrane filter","Inspissation","Autoclave","UV light","0.22 µm pores."],
 ["Large blood spill on the floor of a ward is treated with","Sodium hypochlorite","Glutaraldehyde","Chlorhexidine","Savlon","1% for at least 10 minutes, after covering."],
 ["Patient with measles needs which room?","Negative pressure","Positive pressure","Any room with a mask on staff","Room with laminar flow out to the corridor","It is airborne."],
@@ -98,7 +98,7 @@ FULL["lab-mi"]={n:[
 "A boy of 6 has fever and a stiff neck. CSF is cloudy: 2,400 cells, mostly neutrophils; sugar 18; protein 210. Gram stain shows Gram-negative rods of many lengths.",
 {r:[["Small pleomorphic Gram-negative rod","HAEMOPHILUS INFLUENZAE type b"],["Plate","CHOCOLATE agar in CO2; no growth on plain blood agar unless S. aureus is streaked near"],["Why near","S. aureus gives factor V; haemolysed blood gives factor X"],["Quick","Latex test for capsule antigen; PCR"],["Prevent","The pentavalent vaccine has Hib; rifampicin for the home if a small unvaccinated child lives there"]]}]]],
 q:[
-["Medium for rapid growth of Corynebacterium diphtheriae","Loeffler serum slope","LJ medium","MacConkey","TCBS","Growth in 6 to 8 hours."],
+["Medium for rapid growth of Corynebacterium diphtheriae","Loeffler serum slope","Lowenstein-Jensen medium","MacConkey","TCBS","Growth in 6 to 8 hours."],
 ["Best transport medium for cholera stool","Cary-Blair","Selenite F","Thayer-Martin","Stuart with charcoal","Venkatraman-Ramakrishnan medium also works."],
 ["CSF for culture should be kept at","37 °C","4 °C","-20 °C","56 °C","Cold kills meningococcus."],
 ["Oxidase positive and glucose non-fermenter","Pseudomonas","E. coli","Klebsiella","Proteus","Gut rods are oxidase negative."],
@@ -106,7 +106,7 @@ q:[
 ["Acid-fast with 1% sulphuric acid","Nocardia","M. tuberculosis","Actinomyces","M. leprae","M. leprae stands 5%."],
 ["Dilute the serum again if a brucella test is negative in a likely case, because of","Prozone","Cross-reaction","Low specificity","Haemolysis","Blocking antibodies or antibody excess."],
 ["A Ct value of 14 on PCR means","A high load","A low load","A failed test","A dead germ","Fewer cycles were needed."],
-["Medium in which Legionella grows","Buffered charcoal yeast extract","Chocolate agar only","MacConkey","Sabouraud","It needs iron and cysteine."]
+["Medium in which Legionella grows","Buffered charcoal yeast extract","Chocolate agar with vancomycin","MacConkey","Sabouraud","It needs iron and cysteine."]
 ]};
 FULL["innate-mi"]={n:[
 ["First walls and first cells",[
@@ -142,7 +142,7 @@ FULL["innate-mi"]={n:[
 q:[
 ["Girl with third attack of meningococcal disease. Check","CH50","IgA","Neutrophil count","T cell count","Lack of C5 to C9."],
 ["Peptides from a virus in the cytosol are shown on","MHC class I","MHC class II","CD1","Fc receptor","Through proteasome and TAP."],
-["Lack of AIRE leads to","Autoimmune polyendocrine disease","SCID","DiGeorge syndrome","Hyper-IgE","Self proteins are not shown in the thymus."],
+["Lack of AIRE leads to","Autoimmune polyendocrine disease","Severe combined immunodeficiency","DiGeorge syndrome","Hyper-IgE","Self proteins are not shown in the thymus."],
 ["A newborn's cord falls at 5 weeks, count 78,000, no pus. The fault is in","CD18","NADPH oxidase","Adenosine deaminase","BTK","Leukocyte adhesion deficiency type 1."],
 ["Cells that kill targets which have lost MHC I","NK cells","CD8 T cells","B cells","Neutrophils","MHC I normally holds them back."],
 ["Mucocutaneous candidiasis is linked with a fault in","TH17","TH2","NK","Complement","IL-17 defends mucosa against Candida."],
@@ -180,7 +180,7 @@ FULL["antibody-mi"]={n:[
 {r:[["Now","ADRENALINE 0.5 mg IM, outer thigh (1:1000, 0.5 mL)"],["Lie flat, legs up","Sitting up can stop the heart"],["Again in 5 minutes","If no better; then a drip"],["Fluid","1 to 2 L fast; oxygen"],["Later","Antihistamine for the itch, steroid (little proof)"],["Watch","6 to 12 hours: second wave in about 5%"],["Tryptase","At 1 to 2 hours, and again after a day"],["Home with","Adrenaline pen, food advice, allergy clinic"]]}]]],
 q:[
 ["Raised IgM in cord blood means","Infection before birth","Mother's antibody passed over","Normal birth","Rh disease","IgM does not cross the placenta."],
-["Enzyme needed for class switch and hypermutation","Activation-induced cytidine deaminase","RAG1","TdT","Adenosine deaminase","AID."],
+["Enzyme needed for class switch and hypermutation","Activation-induced cytidine deaminase","RAG1","Terminal deoxynucleotidyl transferase","Adenosine deaminase","AID."],
 ["Boy of 9 months, repeated ear infections, no tonsils, no CD19 cells","Bruton disease","Common variable immunodeficiency","SCID","IgA deficiency","BTK gene."],
 ["Which vaccine is live?","Rotavirus","IPV","Hepatitis A (killed)","Hib","Given by mouth."],
 ["Serum sickness is which type?","III","I","II","IV","Fever, joints, hives a week after antivenom."],
@@ -219,13 +219,13 @@ q:[
 ["Vomiting 3 hours after sweets at a party. The toxin","Is heat stable and already formed","Is made in the gut over a day","Raises cGMP","Blocks EF-2","Staphylococcal enterotoxin."],
 ["Protein A of S. aureus binds","Fc of IgG","Fab of IgG","C3b","Fibrinogen","It blocks opsonisation."],
 ["Best blood test for strep infection of the skin","Anti-DNase B","ASO","Anti-hyaluronidase alone","CRP","Skin lipids bind streptolysin O."],
-["Newborn meningitis; CAMP test positive. The germ","Streptococcus agalactiae","Listeria","E. coli","S. pyogenes","Group B."],
+["Newborn meningitis; CAMP test positive. The germ","Streptococcus agalactiae","Listeria monocytogenes","E. coli","S. pyogenes","Group B."],
 ["Blood grows Streptococcus gallolyticus. Next step besides echo","Colonoscopy","Dental X-ray","CT chest","Bone scan","Linked with colon cancer."],
 ["Cocci grow in 6.5% salt and split esculin","Enterococcus","S. pneumoniae","Viridans","S. pyogenes","PYR positive too."],
 ["Methicillin resistance is due to","PBP2a","Beta-lactamase","Efflux","Thick wall","mecA gene."],
 ["Blisters in scalded skin syndrome are sterile because","The toxin comes from a distant site","Antibiotics were given","They are viral","Neutrophils killed the germ","It cuts desmoglein 1 in the granular layer."],
 ["Novobiocin-resistant staphylococcus from the urine of a woman of 22","S. saprophyticus","S. epidermidis","S. aureus","S. lugdunensis","Second only to E. coli."],
-["S. aureus in one blood culture bottle, patient better on day 2. Best plan","Echo and at least 14 days IV","Stop: contaminant","5 days by mouth","Repeat in a month","It is never treated as skin contamination."]
+["S. aureus in one blood culture bottle, patient better on day 2. Best plan","Echo and at least 14 days IV","Stop: contaminant","Oral cloxacillin for 5 days at home","Repeat in a month","It is never treated as skin contamination."]
 ]};
 FULL["gpc"]={n:[
 ["The path to the name",[
@@ -248,12 +248,12 @@ FULL["gpc"]={n:[
 q:[
 ["First test to separate Staphylococcus from Streptococcus","Catalase","Coagulase","Optochin","Oxidase","Bubbles with staphylococci."],
 ["Alpha-haemolytic, optochin sensitive, bile soluble","S. pneumoniae","S. mutans","Enterococcus","S. agalactiae","Lancet-shaped pairs."],
-["Group A streptococcus is identified by","Bacitracin sensitivity and PYR","CAMP test","Optochin","Growth in salt","And Lancefield A."],
-["False positive catalase comes from","Blood agar picked up with the colony","Old peroxide","A plastic loop","Cold reagent","Red cells hold catalase."],
+["Group A streptococcus is identified by","Bacitracin sensitivity and PYR","CAMP test","Optochin sensitivity and bile test","Growth in salt","And Lancefield A."],
+["False positive catalase comes from","Blood agar picked up with the colony","Peroxide that is too old to bubble","A plastic loop","Cold reagent","Red cells hold catalase."],
 ["Cephalosporin given for 10 days; urine now grows Gram-positive cocci in short chains","Enterococcus","S. aureus","Pneumococcus","S. pyogenes","It resists all cephalosporins."],
 ["Tube coagulase is positive at 4 h and negative at 24 h. Why?","Fibrinolysin melted the clot","Wrong plasma","It is S. epidermidis","Old culture","Always read at 4 hours."],
-["Arrowhead haemolysis beside S. aureus means","Group B streptococcus","Group A","Enterococcus","Viridans","CAMP factor."],
-["Green colour round a colony is due to","Oxidised haemoglobin","Bile pigment","Pyocyanin","Burst cells","Alpha-haemolysis."]
+["Arrowhead haemolysis beside S. aureus means","Group B streptococcus","Group A streptococcus","Enterococcus","Viridans","CAMP factor."],
+["Green colour round a colony is due to","Oxidised haemoglobin","Pyocyanin made by the colony","Pyocyanin","Burst cells","Alpha-haemolysis."]
 ]};
 FULL["gpb-mi"]={n:[
 ["Sort the rods",[
@@ -293,7 +293,7 @@ q:[
 ["Yellow granules from a sinus on the jaw. Treatment","Penicillin","Co-trimoxazole","Itraconazole","Metronidazole","Actinomyces israelii."],
 ["Vomiting 2 hours after fried rice","Bacillus cereus","Clostridium perfringens","Vibrio parahaemolyticus","Salmonella","Cereulide."],
 ["Test that shows a diphtheria strain is toxigenic","Elek gel","Schick","Quellung","CAMP","Precipitation in agar."],
-["Coral red glow of the groin under Wood's lamp","Corynebacterium minutissimum","Candida","Trichophyton","Pseudomonas","Erythrasma; erythromycin."]
+["Coral red glow of the groin under Wood's lamp","Corynebacterium minutissimum","Candida","Trichophyton rubrum","Pseudomonas","Erythrasma; erythromycin."]
 ]};
 FULL["anaerobe-mi"]={n:[
 ["When to think of them",[
@@ -331,7 +331,7 @@ q:[
 ["Descending paralysis with fixed wide pupils and clear mind","Botulism","Guillain-Barre","Polio","Myasthenia","Guillain-Barre climbs up."],
 ["Nagler reaction detects","Alpha toxin","Tetanospasmin","Toxin B","Exotoxin A","Lecithinase on egg yolk, stopped by antitoxin."],
 ["Dirty wound, last tetanus dose 7 years ago, full course in childhood. Give","Vaccine only","Vaccine + TIG","TIG only","Nothing","Over 5 years since the last dose."],
-["Best specimen for anaerobes from a lung abscess","Needle aspirate or lavage in an airless tube","Sputum","Throat swab","Nose swab","Mouth flora spoils sputum."],
+["Best specimen for anaerobes from a lung abscess","Needle aspirate or lavage in an airless tube","Sputum coughed into an open sterile cup","Throat swab","Nose swab","Mouth flora spoils sputum."],
 ["Gas gangrene with no wound in a man of 68. Look for","Colon cancer","Lung cancer","Lymphoma","Diabetes only","Clostridium septicum."],
 ["First choice in a first attack of C. difficile, if available","Fidaxomicin","Oral metronidazole","IV vancomycin","Ciprofloxacin","IV vancomycin does not reach the gut."],
 ["Floppy baby of 4 months given honey. Treat with","Human botulism immune globulin","Gentamicin","Horse antitoxin and penicillin","Neostigmine","Aminoglycosides make it worse."],

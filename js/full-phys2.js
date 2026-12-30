@@ -38,7 +38,7 @@ q:[
 ["Which volume cannot be measured with a simple spirometer?","Functional residual capacity","Vital capacity","Inspiratory capacity","Expiratory reserve volume","It includes the residual volume, which never leaves the lung."],
 ["Tidal volume 400 mL, dead space 150 mL, rate 20 a minute. Alveolar ventilation is","5 L/min","8 L/min","3 L/min","6 L/min","(400 - 150) x 20 = 5000 mL."],
 ["Surfactant is made by","Type II pneumocytes","Type I pneumocytes","Club cells only","Alveolar macrophages","Type II cells are cuboidal, hold lamellar bodies and also replace type I cells."],
-["At functional residual capacity the pressure in the alveoli is","Equal to atmospheric","-5 cm H2O","+5 cm H2O","-8 cm H2O","No air moves, so alveolar pressure is zero. Pleural pressure is about -5."],
+["At functional residual capacity the pressure in the alveoli is","Equal to atmospheric","5 cm of water below zero","+5 cm H2O","-8 cm H2O","No air moves, so alveolar pressure is zero. Pleural pressure is about -5."],
 ["Highest resistance to air flow in the normal lung is in the","Medium-sized bronchi","Terminal bronchioles","Respiratory bronchioles","Alveolar ducts","Small airways are so many that their total resistance is low."],
 ["FEV1/FVC 0.85, TLC 60% of predicted, DLCO low. The likely disease is","Lung fibrosis","Emphysema","Asthma","Obesity","Restriction with low gas transfer means the lung tissue itself is diseased. DLCO is near normal in obesity."],
 ["Which condition raises lung compliance?","Emphysema","Fibrosis","ARDS","Pulmonary oedema","Loss of elastic tissue makes the lung easy to inflate but poor at recoil."],
@@ -116,7 +116,7 @@ FULL["rctrl-ph"]={n:[
 "{Decompression sickness}: nitrogen bubbles after fast ascent. Joint pain (bends), itching, cough (chokes), paralysis. Treat with 100% oxygen and {recompression}.",
 "Air embolism from holding the breath on ascent is the most dangerous: seizure or coma within minutes of surfacing."]]],
 q:[
-["The main stimulus to central chemoreceptors is","Hydrogen ions in brain interstitial fluid","Low PaO2","Blood bicarbonate","Lactic acid in blood","CO2 crosses the barrier and forms H+ there."],
+["The main stimulus to central chemoreceptors is","Hydrogen ions in brain interstitial fluid","Low oxygen pressure in arterial blood","Blood bicarbonate","Lactic acid in blood","CO2 crosses the barrier and forms H+ there."],
 ["A patient with haemoglobin 5 g/dL and normal lungs is not breathing harder at rest, because","Arterial PO2 is normal","Arterial content is normal","Central chemoreceptors are depressed","Carotid bodies need CO2 to work","Carotid bodies sense partial pressure, and their own flow is very high."],
 ["The basic rhythm of breathing arises in the","Pre-Botzinger complex","Pneumotaxic centre","Dorsal respiratory group","Apneustic centre","These cells in the ventral medulla act as the pacemaker."],
 ["Apneusis is seen after a cut through the mid pons with","Both vagi cut","Both phrenic nerves cut","The carotid nerves cut","The spinal cord cut","Without the pneumotaxic centre and without vagal input nothing ends inspiration."],
@@ -163,7 +163,7 @@ FULL["gfr-ph"]={n:[
 q:[
 ["Urine inulin 60 mg/mL, urine flow 2 mL/min, plasma inulin 1 mg/mL. What is the GFR?","120 mL/min","60 mL/min","30 mL/min","125 mL/min","U x V / P = 60 x 2 / 1."],
 ["Moderate constriction of the efferent arteriole causes","Higher GFR and lower plasma flow","Lower GFR and lower plasma flow","Higher GFR and higher plasma flow","No change in filtration fraction","Pressure backs up in the glomerulus. The filtration fraction rises."],
-["Which substance measures renal plasma flow?","Para-aminohippuric acid","Inulin","Creatinine","Mannitol","It is filtered and secreted so well that nearly all is removed in one pass."],
+["Which substance measures renal plasma flow?","Para-aminohippuric acid","Inulin","Creatinine in the urine","Mannitol","It is filtered and secreted so well that nearly all is removed in one pass."],
 ["Clearance of a freely filtered drug is 300 mL/min. It must be","Secreted","Reabsorbed","Bound to protein","Neither secreted nor reabsorbed","A value above GFR needs secretion."],
 ["Tubuloglomerular feedback begins with a signal at the","Macula densa","Podocytes","Mesangial cells","Collecting duct","It senses salt in the thick ascending limb through NKCC2."],
 ["The main reason albumin does not enter normal filtrate is","Its size and negative charge","Its binding to globulin","Its positive charge","Active return by the capillary","Nephrin at the slit and the charged barrier both hold it back."],
@@ -206,7 +206,7 @@ q:[
 ["pH 7.25, PCO2 25, bicarbonate 11. The disorder is","Metabolic acidosis with proper compensation","Metabolic acidosis with respiratory acidosis","Respiratory alkalosis","Metabolic acidosis with respiratory alkalosis","Winters: 1.5 x 11 + 8 = 24.5, which matches."],
 ["Na 140, Cl 100, bicarbonate 12. The anion gap is","28","16","12","40","140 - 112 = 28: high, as in ketoacidosis."],
 ["Acidosis with a normal anion gap, low potassium, urine pH 6.5 and kidney stones suggests","Type 1 renal tubular acidosis","Type 2 renal tubular acidosis","Type 4 renal tubular acidosis","Diarrhoea","The distal tubule cannot make acid urine. Calcium phosphate stones form."],
-["A person on lithium passes 8 L of dilute urine. Desmopressin does not help. The fault is in the","Collecting duct response to ADH","Posterior pituitary","Thirst centre","Glomerulus","Lithium enters by ENaC and reduces aquaporin 2: nephrogenic diabetes insipidus."],
+["A person on lithium passes 8 L of dilute urine. Desmopressin does not help. The fault is in the","Collecting duct response to ADH","Posterior pituitary store of ADH","Thirst centre","Glomerulus","Lithium enters by ENaC and reduces aquaporin 2: nephrogenic diabetes insipidus."],
 ["Which acts on ENaC?","Amiloride","Furosemide","Hydrochlorothiazide","Acetazolamide","It keeps potassium. Furosemide blocks NKCC2 and thiazides block NCC."],
 ["In lasting acidosis the kidney increases acid excretion mainly as","Ammonium","Free hydrogen ions","Phosphate","Uric acid","Ammonia production from glutamine can rise several times."],
 ["Low potassium, alkalosis, low magnesium and low urine calcium in a normotensive young adult suggest","Gitelman syndrome","Bartter syndrome","Liddle syndrome","Conn syndrome","It mimics thiazide use. Bartter has high urine calcium; Liddle and Conn have high pressure."],
@@ -243,8 +243,8 @@ q:[
 ["ACE inhibitors cause cough because of a rise in","Bradykinin","Angiotensin II","Renin","Histamine","ACE also breaks bradykinin. ARBs do not affect it."],
 ["Oedema is absent in Conn syndrome because of","Aldosterone escape","High renin","Low sodium intake","High ADH","After a few days pressure natriuresis and ANP restore sodium loss."],
 ["Which is the strongest stimulus for ADH when a patient has lost 25% of blood?","Low blood volume","High osmolality","Low potassium","Low sodium","Large volume loss overrides osmolality, and sodium may fall as a result."],
-["Aldosterone acts mainly on","Principal cells of the collecting duct","Proximal tubule cells","Thick ascending limb","Podocytes","It raises ENaC there and potassium is lost in exchange."],
-["Sodium of 108 mmol/L is raised to 132 in one day. The danger is","Osmotic demyelination","Brain oedema","Kidney stones","Arrhythmia","Too quick a rise shrinks brain cells. The limit is 8 to 10 mmol/L in 24 hours."],
+["Aldosterone acts mainly on","Principal cells of the collecting duct","Brush border cells of the proximal tubule","Thick ascending limb","Podocytes","It raises ENaC there and potassium is lost in exchange."],
+["Sodium of 108 mmol/L is raised to 132 in one day. The danger is","Osmotic demyelination","Swelling of the brain","Kidney stones","Arrhythmia","Too quick a rise shrinks brain cells. The limit is 8 to 10 mmol/L in 24 hours."],
 ["Eating large amounts of liquorice causes high pressure by blocking","11-beta-HSD2","21-hydroxylase","ACE","Renin release","Cortisol then acts on the aldosterone receptor."],
 ["Sacubitril must not be given with","Enalapril","Valsartan","Bisoprolol","Dapagliflozin","Both raise bradykinin, and angio-oedema may follow."]
 ]};

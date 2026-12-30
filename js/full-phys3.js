@@ -35,7 +35,7 @@ q:[
 ["Slow wave frequency is highest in the","Duodenum","Stomach","Ileum","Colon","About 12 a minute, against 3 in the stomach."],
 ["Histamine raises acid secretion through","H2 receptor and cAMP","H1 receptor and calcium","M3 receptor and calcium","CCK-B receptor and calcium","H2 blockers therefore cut acid. Proton pump inhibitors block the last common step."],
 ["Bile salts are taken back actively in the","Terminal ileum","Duodenum","Jejunum","Colon","Disease here, such as Crohn, causes bile salt diarrhoea."],
-["Oral rehydration solution works because of","Sodium and glucose uptake together by SGLT1","Active chloride uptake","GLUT5","Potassium exchange","This carrier still works in cholera."],
+["Oral rehydration solution works because of","Sodium and glucose uptake together by SGLT1","Active chloride secretion by CFTR in crypts","GLUT5","Potassium exchange","This carrier still works in cholera."],
 ["The nerve cells lost in achalasia release","Nitric oxide and VIP","Acetylcholine","Substance P","Gastrin","Without these the lower sphincter cannot relax."],
 ["Vomiting for a week causes","Low chloride, low potassium, alkalosis","High chloride acidosis","High potassium alkalosis","Low sodium acidosis","Acid is lost, volume falls, aldosterone rises and the kidney loses potassium and acid."],
 ["Diarrhoea continues while fasting and the stool osmotic gap is 20. The type is","Secretory","Osmotic","Fat malabsorption","Lactose intolerance","Salt accounts for nearly all stool osmolality. VIPoma and cholera do this."],
@@ -76,7 +76,7 @@ FULL["endo-ph"]={n:[
 "Against low glucose: insulin falls first (about 80 mg/dL), then {glucagon and adrenaline} (about 65 to 70), then GH and cortisol."]]],
 q:[
 ["Cutting the pituitary stalk raises which hormone?","Prolactin","Growth hormone","TSH","LH","Prolactin is held down by dopamine; the rest need a push from the hypothalamus."],
-["Total T4 high, free T4 normal, TSH normal in a pregnant woman is due to","Raised thyroxine-binding globulin","Graves disease","Iodine excess","TSH-making tumour","Oestrogen slows clearance of the binding protein. She needs no treatment."],
+["Total T4 high, free T4 normal, TSH normal in a pregnant woman is due to","Raised thyroxine-binding globulin","Graves disease of early pregnancy","Iodine excess","TSH-making tumour","Oestrogen slows clearance of the binding protein. She needs no treatment."],
 ["High calcium, low phosphate and high PTH suggest","Primary hyperparathyroidism","Bone metastases","Vitamin D poisoning","Sarcoidosis","In the other three PTH is suppressed."],
 ["Low calcium, high phosphate, high PTH, normal kidneys, short fourth metacarpal. The diagnosis is","Pseudohypoparathyroidism","Hypoparathyroidism","Vitamin D lack","Primary hyperparathyroidism","The receptor signal (Gs alpha) fails, so PTH is high but has no effect."],
 ["A newborn girl has ambiguous genitalia, vomiting, low sodium and high potassium. Which level is raised?","17-hydroxyprogesterone","Aldosterone","11-deoxycortisol","Cortisol","21-hydroxylase lack is the usual cause. Give hydrocortisone, fluids and fludrocortisone."],
@@ -122,10 +122,10 @@ q:[
 ["The egg released at ovulation is arrested in","Metaphase of meiosis II","Prophase of meiosis I","Metaphase of meiosis I","Anaphase of meiosis II","It finishes only if a sperm enters."],
 ["Which hormone drives the Leydig cell?","LH","FSH","Prolactin","Inhibin","L for Leydig and LH. FSH acts on Sertoli cells."],
 ["In a 35-day cycle ovulation is expected on about day","21","14","17","28","The luteal phase is fixed at 14 days: 35 - 14."],
-["What switches oestradiol feedback from negative to positive?","A high level held for about two days","A fall in progesterone","A rise in inhibin A","A rise in hCG","It takes over 200 pg/mL for about 50 hours to cause the LH surge."],
+["What switches oestradiol feedback from negative to positive?","A high level held for about two days","A short fall in the progesterone level","A rise in inhibin A","A rise in hCG","It takes over 200 pg/mL for about 50 hours to cause the LH surge."],
 ["Which change is normal in the third trimester?","PCO2 of 30 mmHg","Creatinine of 1.2 mg/dL","PCO2 of 45 mmHg","Bicarbonate of 28 mmol/L","Progesterone raises breathing. Creatinine of 1.2 means kidney disease in pregnancy."],
 ["Progesterone in early pregnancy comes first from the","Corpus luteum","Placenta","Fetal adrenal","Maternal adrenal","The placenta takes over at 7 to 9 weeks."],
-["First sign of puberty in a boy is","Testicular enlargement","Beard","Voice change","Growth spurt","A volume of 4 mL or more on the orchidometer."],
+["First sign of puberty in a boy is","Testicular enlargement","Growth of the beard","Voice change","Growth spurt","A volume of 4 mL or more on the orchidometer."],
 ["Granulosa cells turn androgen into oestradiol with","Aromatase","5-alpha-reductase","17-alpha-hydroxylase","21-hydroxylase","FSH drives this enzyme. Letrozole blocks it, and so raises FSH."],
 ["The best simple test that ovulation took place is","Mid-luteal progesterone","Day 3 FSH","Day 14 oestradiol","Prolactin","Taken seven days before the next period is due, so day 21 only suits a 28-day cycle."],
 ["Milk ejection depends on","Oxytocin","Prolactin","Oestrogen","Placental lactogen","It contracts myoepithelial cells. Prolactin makes the milk."]
@@ -167,7 +167,7 @@ FULL["senses-ph"]={n:[
 q:[
 ["When light falls on a rod, the cell","Hyperpolarises and releases less glutamate","Depolarises and releases more glutamate","Hyperpolarises and releases more glutamate","Fires more action potentials","Phosphodiesterase lowers cGMP and sodium channels close."],
 ["Which receptor best detects vibration of 250 Hz?","Pacinian corpuscle","Merkel disc","Ruffini ending","Free nerve ending","It adapts very fast, so it answers only to change."],
-["High-pitched sounds move the basilar membrane most at the","Base, near the oval window","Apex","Middle turn","Helicotrema","The base is narrow and stiff. High tones are lost first with age and noise."],
+["High-pitched sounds move the basilar membrane most at the","Base, near the oval window","Apex, near the helicotrema","Middle turn","Helicotrema","The base is narrow and stiff. High tones are lost first with age and noise."],
 ["Weber goes to the right ear and Rinne is negative on the right. This is","Right conductive loss","Right sensorineural loss","Left conductive loss","Left sensorineural loss","Bone conduction is better on that side, and sound goes to the ear with conductive loss."],
 ["Loss of the upper right quadrant in both eyes comes from the","Left temporal lobe","Left parietal lobe","Right temporal lobe","Optic chiasm","Meyer loop carries the upper field and swings through the temporal lobe."],
 ["Hair cells depolarise by the entry of","Potassium","Sodium","Chloride","Bicarbonate","Endolymph is rich in potassium and strongly positive."],
@@ -208,7 +208,7 @@ q:[
 ["Which cell is the only output of the cerebellar cortex?","Purkinje","Granule","Golgi","Basket","It inhibits the deep nuclei with GABA."],
 ["Arms flexed and legs extended after a head injury means damage","Above the red nucleus","Between the red and vestibular nuclei","In the medulla","In the cervical cord","Rubrospinal flexor drive to the arms is spared."],
 ["Violent flinging of the left arm follows a stroke of the","Right subthalamic nucleus","Left subthalamic nucleus","Right substantia nigra","Left cerebellum","The subthalamic nucleus normally brakes movement of the opposite side."],
-["Dopamine helps movement by","Exciting D1 in the direct path and inhibiting D2 in the indirect path","Exciting both paths","Inhibiting both paths","Acting only in the cortex","Both effects free the thalamus."],
+["Dopamine helps movement by","Exciting D1 in the direct path and inhibiting D2 in the indirect path","Inhibiting D1 in the direct path and exciting D2 in the indirect path","Inhibiting both paths","Acting only in the cortex","Both effects free the thalamus."],
 ["Past-pointing and intention tremor of the right hand come from the","Right cerebellar hemisphere","Left cerebellar hemisphere","Vermis","Right basal ganglia","Cerebellar signs are on the side of the lesion."],
 ["Which reflex usually returns first after spinal shock?","Bulbocavernosus","Knee jerk","Ankle jerk","Abdominal","Its return marks the end of spinal shock in practice."],
 ["The receptor in the clasp-knife response is classically the","Golgi tendon organ","Muscle spindle","Pacinian corpuscle","Joint receptor","High tension fires Ib fibres and the muscle gives way."],
@@ -255,5 +255,5 @@ q:[
 ["Fever is brought about in the hypothalamus by","Prostaglandin E2","Histamine","Bradykinin","Leukotriene B4","COX inhibitors lower fever by cutting PGE2."],
 ["An old man kicks and shouts during dreams. He is at higher risk of","Parkinson disease","Alzheimer disease only","Epilepsy","Narcolepsy","REM behaviour disorder often comes years before a synuclein disease."],
 ["Entry of calcium in long-term potentiation is through","NMDA receptors","AMPA receptors","GABA-A receptors","L-type channels only","Depolarisation through AMPA first removes the magnesium block."],
-["Alpha rhythm on EEG is seen when a person is","Awake and relaxed with eyes closed","Reading","In N3 sleep","In REM sleep","It is best seen over the occipital lobe and stops on eye opening."]
+["Alpha rhythm on EEG is seen when a person is","Awake and relaxed with eyes closed","Awake and reading with full attention","In N3 sleep","In REM sleep","It is best seen over the occipital lobe and stops on eye opening."]
 ]};

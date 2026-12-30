@@ -24,12 +24,12 @@ FULL["breast-ben"]={n:[
 {x:"Rule: breast 'infection' that does not settle in 10 to 14 days gets a biopsy, whatever the age."}]]],
 q:[
 ["Woman of 22, smooth lump that slips away. First image","Ultrasound","Mammogram","MRI","CT","Dense breast."],
-["Blood from one duct, no lump, 42 years","Intraductal papilloma","Paget","Duct ectasia","Prolactinoma","Remove the duct."],
+["Blood from one duct, no lump, 42 years","Intraductal papilloma","Paget disease of the nipple","Duct ectasia","Prolactinoma","Remove the duct."],
 ["Fast-growing 14 cm breast lump, skin thin, leaf-like slide","Phyllodes tumour","Giant fibroadenoma","Sarcoma","Abscess","1 cm margin; no axillary surgery."],
 ["Eczema of one nipple for 6 months, nipple flattened","Punch biopsy","Steroid cream","Antifungal","Watch","Paget disease."],
-["Breast abscess in a feeding mother. Best first","Ultrasound needle drainage, go on feeding","Wide cut","Stop feeding","Bromocriptine","Repeat as needed."],
+["Breast abscess in a feeding mother. Best first","Ultrasound needle drainage, go on feeding","Wide surgical cut, stop feeding the baby","Stop feeding","Bromocriptine","Repeat as needed."],
 ["BI-RADS 4 means","Biopsy","Repeat in 1 year","Repeat in 6 months","Normal","2 to 95% risk."],
-["Which raises the risk of cancer 4 to 5 times?","Atypical ductal hyperplasia","Fibroadenoma","Duct ectasia","Simple cyst","LCIS more."],
+["Which raises the risk of cancer 4 to 5 times?","Atypical ductal hyperplasia","Fibroadenoma in a young woman","Duct ectasia","Simple cyst","LCIS more."],
 ["Cord-like tender line on the breast","Mondor disease","Lymphangitis of cancer","Zuska","Shingles","Superficial phlebitis."],
 ["Repeated abscess near the areola in a smoker who never fed","Duct excision","Cloxacillin for a month","Mastectomy","TB drugs","Periductal mastitis."]
 ]};
@@ -56,9 +56,9 @@ FULL["breast-ca"]={n:[
 "Teacher of 36, mother died of ovarian cancer. Right breast 4.2 cm, one mobile axillary node (FNA +). Core: grade 3, ER 0, PR 0, HER2 1+, Ki67 80%.",
 {r:[["cT2 N1, triple negative","CHEMO first, not surgery"],["Before drip 1","BRCA test; echo; HBV; EGG FREEZING; goserelin; clip in breast and node"],["KEYNOTE-522: 6 months","TSH, cortisol: pembrolizumab side effects"],["MRI: gone","BRCA1 +: she may choose both breasts off; or save + radiation + MRI"],["Marked node + sentinel (3+ nodes)","Nil: no clearance; radiation to nodes"],["Slide: nothing left (pCR)","5-year free over 90%; finish pembrolizumab"],["If some left","Capecitabine or OLAPARIB"],["At 35 to 40, family done","Tubes and ovaries out; test sisters"]]}]]],
 q:[
-["Best guide to outcome in early breast cancer","Axillary node status","Size","Age","ER","Number of nodes."],
+["Best guide to outcome in early breast cancer","Axillary node status","Size","Age at the diagnosis","ER","Number of nodes."],
 ["Lump 3 cm, skin ulcer over it. T stage","T4b","T2","T3","T4a","Skin."],
-["Triple negative, 3.5 cm, node positive. First","Chemotherapy + pembrolizumab","Mastectomy","Radiation","Tamoxifen","KEYNOTE-522."],
+["Triple negative, 3.5 cm, node positive. First","Chemotherapy + pembrolizumab","Mastectomy, then tamoxifen","Radiation","Tamoxifen","KEYNOTE-522."],
 ["Breast saved, two sentinel nodes positive, radiation planned. Axilla","No clearance","Full clearance","Chemo only","Repeat biopsy","Z0011."],
 ["HER2 2+ on staining. Next","FISH","Trastuzumab now","Call it negative","Repeat in a month","Gene count."],
 ["Shoulder blade sticks out after axillary surgery","Long thoracic nerve","Thoracodorsal","Intercostobrachial","Axillary","Serratus anterior."],
@@ -88,9 +88,9 @@ FULL["thyroid-sx"]={n:[
 "Woman of 33, total thyroidectomy for Graves, done at 10:00. At 16:15 the nurse says she 'cannot settle'. Neck tight, drain dry, noise on breathing in, SpO2 95%.",
 {r:[["Restless + tight neck","HAEMATOMA; the drain is blocked: dry means nothing"],["Do not send for scan, do not lay flat","SpO2 falls last"],["SCOOP: Skin exposed, Cut sutures, Open skin, Open muscles, Pack","At the bed, by whoever is there"],["Relief at once: clot was blocking VEINS: the larynx swells","So the tube is still hard: senior now, small tube"],["Theatre","Superior artery stump"],["If she still has stridor with an empty neck","Look at cords: both nerves; or calcium spasm"],["Next morning: tingling","Ca 7.4: calcium, calcitriol"],["Set beside each such bed","Scissors, clip remover, light"]]}]]],
 q:[
-["Stridor and tight neck 4 h after thyroidectomy","Open the wound at the bedside","CT neck","Nebuliser","Calcium","Clot."],
+["Stridor and tight neck 4 h after thyroidectomy","Open the wound at the bedside","CT of the neck, then theatre","Nebuliser","Calcium","Clot."],
 ["FNA cannot separate","Follicular adenoma and carcinoma","Papillary and medullary","Cyst and cancer","Hashimoto and lymphoma never","Capsular or vessel invasion."],
-["Singer loses high notes after surgery. Nerve","External branch of superior laryngeal","Recurrent","Internal laryngeal","Glossopharyngeal","Cricothyroid."],
+["Singer loses high notes after surgery. Nerve","External branch of superior laryngeal","Recurrent","Internal branch of superior laryngeal","Glossopharyngeal","Cricothyroid."],
 ["Midline cyst rises on putting the tongue out. Operation","Sistrunk","Lobectomy","Aspiration","Kocher","Remove mid-hyoid."],
 ["Tingling round the lips 30 h after total thyroidectomy","Check calcium","Panic","Low potassium","Storm","Bruised parathyroids."],
 ["Before surgery for Graves give iodine for","10 days","6 months","1 day","None ever","Less blood in the gland."],
@@ -125,8 +125,8 @@ q:[
 ["Baby carries RET M918T. Thyroid out","In the first year","At 5","At 10","When calcitonin rises","MEN 2B."],
 ["Woman of 48 with papillary cancer and lung spread. AJCC 8 stage","2","4","3","1","Under 55: never above 2."],
 ["Marker after total thyroidectomy for follicular cancer","Thyroglobulin","Calcitonin","CEA","TSH","With its antibody."],
-["Pulsing skull lump, follicular cells","Follicular thyroid cancer","Papillary","Myeloma","Osteosarcoma","Spreads by blood."],
-["Hashimoto for 15 years, neck doubles in 4 weeks, 68 years","Lymphoma: core biopsy","Goitre","De Quervain","Papillary","R-CHOP + radiation."],
+["Pulsing skull lump, follicular cells","Follicular thyroid cancer","Papillary thyroid cancer","Myeloma","Osteosarcoma","Spreads by blood."],
+["Hashimoto for 15 years, neck doubles in 4 weeks, 68 years","Lymphoma: core biopsy","Goitre","De Quervain: aspirin","Papillary","R-CHOP + radiation."],
 ["Anaplastic cancer: test that opens a treatment today","BRAF V600E","ER","HER2","KRAS","Dabrafenib + trametinib."],
 ["Radioiodine has no use in","Medullary cancer","Papillary with lung spread","Follicular with bone spread","High-risk papillary","C cells do not take iodine."]
 ]};
@@ -157,14 +157,14 @@ FULL["saliv-sx"]={n:[
 q:[
 ["Slow lump that lifts the ear lobe, face normal","Pleomorphic adenoma","Warthin","Mucoepidermoid","Lymph node","Superficial parotidectomy."],
 ["Sweating of the cheek while eating, a year after surgery","Botulinum toxin","Antibiotic","Reoperate","Steroid","Frey syndrome."],
-["Swelling under the jaw at each meal","Submandibular stone","Ranula","Mumps","Ludwig","X-ray, bimanual feel."],
+["Swelling under the jaw at each meal","Submandibular stone","Mumps in an adult","Mumps","Ludwig","X-ray, bimanual feel."],
 ["Hot on technetium scan, smoker of 62, both sides","Warthin tumour","Adenoid cystic","Pleomorphic","Lymphoma","Oncocytes."],
 ["Which salivary cancer creeps along nerves?","Adenoid cystic","Acinic","Mucoepidermoid","Warthin","Late lung spread."],
 ["Lump at the carotid fork: moves sideways only, pulses. Avoid","Biopsy","CT angiogram","Doppler","MRI","Paraganglioma."],
-["Man of 55, cystic neck node: 'branchial cyst'. Think","HPV oropharyngeal cancer","Branchial cyst","TB","Lipoma","Tonsil, tongue base."],
+["Man of 55, cystic neck node: 'branchial cyst'. Think","HPV oropharyngeal cancer","Branchial cyst","Tuberculous lymph node","Lipoma","Tonsil, tongue base."],
 ["Tongue pushed up, floor of mouth hard, drooling","Secure the airway","Cut and drain first","Tablets","CT first","Ludwig angina."],
 ["Skin over a neck abscess is cold, matted nodes, FNA CBNAAT +","HRZE, aspirate if needed","Cut and drain","Total node clearance","Cloxacillin","Avoids a sinus."],
-["Lower lip droops on one side after removing the submandibular gland","Marginal mandibular nerve","Hypoglossal","Lingual","Buccal","Cut lies too high."]
+["Lower lip droops on one side after removing the submandibular gland","Marginal mandibular nerve","Hypoglossal","Lingual nerve in the floor","Buccal","Cut lies too high."]
 ]};
 FULL["oral-ca"]={n:[
 ["Why India",[
@@ -187,14 +187,14 @@ FULL["oral-ca"]={n:[
 {r:[["CT: 12 mm deep, touches the jaw, masseter free, skin thin","cT3 N1 (deep) : stage 3"],["Teeth cleaned, feeding tube planned, Hb, sugar, quit today","Two weeks from door to theatre"],["WIDE cut + RIM of jaw + clear 1 to 5","Release bands of fibrosis; cut coronoid both sides"],["Lining and thin skin gone","ALT or folded radial flap"],["Slide: margin 6 mm; 3 of 34 nodes; one BURST","pT3 N3b"],["RADIATION 60 Gy + CISPLATIN 40 weekly","Start within 6 WEEKS of surgery"],["Follow","Monthly first year; 80% of returns in 2 years; mouth exercise; work"],["His brothers","Look in their mouths today"]]}]]],
 q:[
 ["Which patch is most likely to hide cancer?","Erythroplakia","Leukoplakia","Lichen planus","Candida","Biopsy at once."],
-["Cannot open the mouth, pale bands, chews areca","Oral submucous fibrosis","Tetanus","TMJ","Scleroderma","Premalignant."],
+["Cannot open the mouth, pale bands, chews areca","Oral submucous fibrosis","Tetanus","Temporomandibular ankylosis","Scleroderma","Premalignant."],
 ["Tongue cancer 2.5 cm, 6 mm deep, no nodes on scan. Neck","Selective clearance now","Watch","Radiation only","Radical both sides","Level 1 to 4."],
 ["Add cisplatin to radiation after surgery for","Extranodal spread","T2","One node","Age over 50","Or positive margin."],
 ["Best flap to rebuild the jaw","Free fibula","Pectoralis major","Radial forearm","Forehead","Bone, takes implants."],
 ["Cancer 1.8 cm across, 7 mm deep is","T2","T1","T3","T4","Depth over 5 mm."],
-["Ear pain with a tongue ulcer comes by the","Lingual to auriculotemporal (V3)","Facial","Hypoglossal","C2","Referred."],
-["Teeth in the field should be pulled","2 weeks before radiation","A month after","During","Never","Or the jaw may die."],
-["Node at level 5, blocked ear, 38 years, from Nagaland","Nasopharyngeal cancer","Larynx","Tonsil","Thyroid","EBV; scope."],
+["Ear pain with a tongue ulcer comes by the","Lingual to auriculotemporal (V3)","Facial to greater petrosal nerve","Hypoglossal","C2","Referred."],
+["Teeth in the field should be pulled","2 weeks before radiation","A month after radiation","During","Never","Or the jaw may die."],
+["Node at level 5, blocked ear, 38 years, from Nagaland","Nasopharyngeal cancer","Cancer of the larynx","Tonsil","Thyroid","EBV; scope."],
 ["Workhorse flap in the head and neck where microsurgery is not at hand","Pectoralis major","TRAM","Gastrocnemius","DIEP","Thoracoacromial artery."]
 ]};
 FULL["oeso-sx"]={n:[
@@ -223,12 +223,12 @@ FULL["oeso-sx"]={n:[
 {x:"Gullet has no serosa, and lymph runs along its length, so growth spreads early and nodes may be far from the tumour. It holds stitches poorly for the same reason."}]]],
 q:[
 ["Solids and liquids stick from day one, food comes back at night, bird beak","Achalasia","Cancer","Peptic stricture","Zenker","Manometry."],
-["Man of 72, achalasia picture for 2 months, 12 kg lost","Endoscopic ultrasound for cancer","Heller now","Botox","Balloon","Pseudoachalasia."],
-["Bad breath, gurgle in the neck, old food comes up","Zenker diverticulum","Achalasia","Rumination","Web","Barium first: scope may perforate."],
+["Man of 72, achalasia picture for 2 months, 12 kg lost","Endoscopic ultrasound for cancer","Heller operation this week","Botox","Balloon","Pseudoachalasia."],
+["Bad breath, gurgle in the neck, old food comes up","Zenker diverticulum","Achalasia of the cardia","Rumination","Web","Barium first: scope may perforate."],
 ["Barrett with high-grade dysplasia, flat","Radiofrequency ablation","PPI only","Oesophagectomy for all","Scope in 3 years","After removing any nodule."],
-["Lower gullet adenocarcinoma T3 N1, fit","FLOT before and after surgery","Surgery only","Radiation only","Stent","ESOPEC beat CROSS."],
+["Lower gullet adenocarcinoma T3 N1, fit","FLOT before and after surgery","Surgery alone, then review","Radiation only","Stent","ESOPEC beat CROSS."],
 ["After Ivor Lewis: milky drain 1.5 L a day","Thoracic duct leak","Leak of the join","Empyema","Bile","Fat-free feed; tie at 48 h to 5 days if large."],
-["Toddler swallowed a button battery 40 min ago, in the gullet","Remove at once; honey on the way","Wait for it to pass","Vomit","X-ray daily","Burns in 2 hours."],
+["Toddler swallowed a button battery 40 min ago, in the gullet","Remove at once; honey on the way","Wait for it to pass; X-ray every day","Vomit","X-ray daily","Burns in 2 hours."],
 ["Before a Nissen always do","Manometry","CT","Capsule","MRI","To rule out achalasia."],
 ["Retching with nothing up, pain, tube will not pass, gas bubble in chest","Gastric volvulus","Infarct","Boerhaave","Pancreatitis","Borchardt triad."],
 ["Gullet replaced by the stomach lives on which artery?","Right gastroepiploic","Left gastric","Short gastric","Splenic","Keep it at all cost."]
@@ -257,15 +257,15 @@ FULL["stomach-sx"]={n:[
 {r:[["Pain out of proportion after bypass","INTERNAL HERNIA (Petersen, mesentery gap): fat is gone, gaps are wide"],["Normal film, normal lactate","Mean nothing: closed loop, no gas"],["CT: mesenteric SWIRL, bowel cluster on the left","60 to 80% seen; may be missed"],["Laparoscopy TONIGHT","Start from the ileocaecal valve, run back; undo; close gaps with silk"],["Waited till morning?","Metres of dead bowel: short gut"],["Never","Blind stomach tube with force; NSAID later (ulcer at the join)"],["Pregnant after bypass with pain","Same rule, two lives"]]},
 {x:"H. pylori lowers the risk of junction cancer but raises that of the rest of the stomach. Treat it still."}]]],
 q:[
-["Sudden belly pain, hard as board, air under the diaphragm","Omental patch repair","PPI only","Vagotomy","Gastrectomy","After fluid."],
-["Sweats, shakes 2 hours after a meal, bypass last year","Late dumping: low sugar","Early dumping","Leak","Ulcer","Insulin overshoot."],
+["Sudden belly pain, hard as board, air under the diaphragm","Omental patch repair","PPI only","Vagotomy and drainage","Gastrectomy","After fluid."],
+["Sweats, shakes 2 hours after a meal, bypass last year","Late dumping: low sugar","Early dumping: high sugar","Leak","Ulcer","Insulin overshoot."],
 ["Young woman, stomach stiff like leather, signet cells","Diffuse cancer, CDH1","Intestinal type","Lymphoma","GIST","Linitis plastica."],
 ["Low-grade MALT lymphoma, H. pylori +","Treat H. pylori","R-CHOP","Gastrectomy","Radiation first","80% clear."],
-["GIST of 12 cm removed, 9 mitoses. Then","Imatinib for 3 years","Nothing","FLOT","Radiation","High risk."],
-["T3 N1 stomach cancer, fit. Best now","FLOT + durvalumab around surgery","Surgery only","Radiation only","ECF after","MATTERHORN."],
-["Two years after bypass: cramps, swirl of the mesentery on CT","Explore now for internal hernia","Watch","Scope","Laxative","Bowel may die."],
+["GIST of 12 cm removed, 9 mitoses. Then","Imatinib for 3 years","Nothing, only scans","FLOT","Radiation","High risk."],
+["T3 N1 stomach cancer, fit. Best now","FLOT + durvalumab around surgery","Surgery alone, then ECF if nodes are +","Radiation only","ECF after","MATTERHORN."],
+["Two years after bypass: cramps, swirl of the mesentery on CT","Explore now for internal hernia","Watch, liquid diet and laxatives","Scope","Laxative","Bowel may die."],
 ["Many ulcers past the bulb, diarrhoea, gastrin 1,800, pH 1","Zollinger-Ellison","H. pylori","Pernicious anaemia","VIPoma","Look for MEN 1."],
-["Ulcer on the back wall of the duodenum bleeds from","Gastroduodenal artery","Left gastric","Splenic","Right gastric","Stitch top, bottom, middle."],
+["Ulcer on the back wall of the duodenum bleeds from","Gastroduodenal artery","Left gastric artery","Splenic","Right gastric","Stitch top, bottom, middle."],
 ["Vomits for 5 weeks after a sleeve; eyes wobble, unsteady","Thiamine IV","B12","Dextrose first","MRI and wait","Wernicke."]
 ]};
 FULL["obstruct"]={n:[
@@ -291,11 +291,11 @@ FULL["obstruct"]={n:[
 {x:"In a belly never opened before and no hernia, 'adhesions' is a guess. Look for cancer, TB, Meckel or internal hernia by CT and operate early."}]]],
 q:[
 ["Dye by tube is seen in the colon at 12 h. So the adhesion block will","Settle without surgery","Need surgery","Strangle","Return tonight","96% right."],
-["Coffee bean from the pelvis, old man in a care home, soft belly","Scope untwist, then resect","Hartmann now","Barium enema","Neostigmine","If no peritonitis."],
+["Coffee bean from the pelvis, old man in a care home, soft belly","Scope untwist, then resect","Hartmann operation at once","Barium enema","Neostigmine","If no peritonitis."],
 ["AF, sudden agony, soft belly, lactate 2.1","CT angiogram now","Ultrasound","Scope","Morphine and wait","SMA embolus."],
 ["Air in bile ducts, small bowel levels, stone in the iliac fossa","Gallstone ileus","Cholangitis","ERCP effect","Emphysematous cholecystitis","Take the stone out."],
-["Colon 13 cm, no cut point, day 5 after hip surgery, K normal","Neostigmine with monitor","Laparotomy","Laxative","Barium","Ogilvie."],
-["Best sign that a loop is closed on CT","Two change points side by side with a twist","Free fluid","Levels","Wide stomach","Goes to theatre."],
+["Colon 13 cm, no cut point, day 5 after hip surgery, K normal","Neostigmine with monitor","Laparotomy and caecostomy","Laxative","Barium","Ogilvie."],
+["Best sign that a loop is closed on CT","Two change points side by side with a twist","Free fluid in the pelvis with a wide stomach","Levels","Wide stomach","Goes to theatre."],
 ["Collapsed caecum at laparotomy for block means","Small bowel block","Colon cancer","Pseudo-obstruction","Volvulus of sigmoid","Trace back from it."],
 ["Left colon cancer, blocked, valve shut, caecum 12 cm tender","Emergency surgery","Prep for scope","Stent next week","Gastrografin","About to burst."],
 ["Commonest cause of small bowel block in a woman with a scar","Adhesion","Hernia","Cancer","TB","Pelvic surgery most."],

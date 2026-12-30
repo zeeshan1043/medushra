@@ -25,15 +25,15 @@ FULL["fract-or"]={n:[
 "Man of 36, open tibia fracture 10 months ago, three plasters. He still limps with pain. The shin moves a little when you bend it. He smokes 15 bidis a day. X-ray: thin tapered ends, no callus.",
 {r:[["Over 9 months, still moves","NON-UNION"],["Tapered ends","ATROPHIC: biology has failed"],["First ask: infected? It was open","CRP 14, ESR 38; sinus? CT, deep samples x 5 off antibiotics"],["Two of five grow the same staph epidermidis","Low-grade INFECTION"],["Stage 1: cut dead bone to bleeding ends, antibiotic cement spacer, frame","Masquelet"],["Stage 2 at 6 to 8 weeks: graft inside the membrane, nail","-"],["Stop smoking, vitamin D 11 ng/mL: treat","Doubles the chance"],["Fibula united early","Holds the tibia apart: cut a piece"],["8 months later: walks","A fourth plaster would have been the fourth failure"]]}]]],
 q:[
-["Healing without callus needs","Absolute stability with compression","A plaster cast","A nail","Traction","Direct healing."],
+["Healing without callus needs","Absolute stability with compression","A plaster cast with early walking","A nail","Traction","Direct healing."],
 ["Elephant-foot ends at 10 months. Treat by","Stable fixation","Bone graft alone","Plaster","Electric waves only","Good blood, too much movement."],
 ["Growth-plate fracture with a piece of metaphysis","Salter-Harris II","I","III","IV","Commonest."],
 ["Distraction rate in Ilizarov lengthening","1 mm a day","1 cm a day","1 mm a week","5 mm a day","In 4 steps."],
 ["Earliest test for a stress fracture","MRI","X-ray","Bone density","Ultrasound","X-ray lags 2 to 3 weeks."],
 ["Displacement not corrected by growth","Rotation","Angulation near a hinge","Shift","Shortening of 1 cm","Reduce exactly."],
 ["Hard mass in the thigh 5 weeks after a kick and massage; edge denser than the centre","Myositis ossificans","Osteosarcoma","Abscess","Haematoma only","Do not biopsy early."],
-["Fracture typical of child abuse","Corner fracture of a metaphysis","Greenstick radius","Clavicle at 3 years","Toddler's tibia","Pull and twist."],
-["Clinical union means","No tenderness, no movement at the site","Remodelling complete","No swelling","Callus gone","X-ray may lag."],
+["Fracture typical of child abuse","Corner fracture of a metaphysis","Greenstick fracture of the radius","Clavicle at 3 years","Toddler's tibia","Pull and twist."],
+["Clinical union means","No tenderness, no movement at the site","Remodelling is seen to be complete","No swelling","Callus gone","X-ray may lag."],
 ["Fracture most apt to unite in a bad position","Colles","Scaphoid","Femoral neck","Talus","Cancellous bone, good blood."]
 ]};
 FULL["emerg-or"]={n:[
@@ -62,14 +62,14 @@ FULL["emerg-or"]={n:[
 q:[
 ["Most useful step to prevent infection in an open fracture","IV antibiotic within an hour","Washing in casualty","Swab culture","Plaster","Then clean in theatre."],
 ["Open tibia with bare bone that needs a flap, pulses good","IIIB","IIIA","IIIC","II","Needs soft tissue."],
-["First sign of compartment syndrome","Pain out of proportion","No pulse","Pale toes","Weakness","Pain on stretch."],
+["First sign of compartment syndrome","Pain out of proportion","Loss of the pulse","Pale toes","Weakness","Pain on stretch."],
 ["Compartment 45, blood pressure 100/65. Do","Fasciotomy","Elevate the leg","Wait 6 hours","Ice","Gap 20: under 30."],
-["Day 2 after femur fracture: confused, SpO2 82%, spots in the armpit","Fat embolism: oxygen, support","Clot: thrombolysis","Sepsis","Stroke","Gurd."],
-["Best prevention of fat embolism","Early fixation of long bones","Steroid for all","Heparin","Alcohol drip","Within 24 h."],
+["Day 2 after femur fracture: confused, SpO2 82%, spots in the armpit","Fat embolism: oxygen, support","Clot in the lung: thrombolysis","Sepsis","Stroke","Gurd."],
+["Best prevention of fat embolism","Early fixation of long bones","Steroid for all","Heparin from the first hour","Alcohol drip","Within 24 h."],
 ["Limb with a suspected compartment syndrome is kept","At heart level","High on pillows","Hanging down","In ice","Raising lowers inflow."],
 ["Pelvic binder is placed over the","Greater trochanters","Iliac crests","Belly","Thighs","Closes the ring."],
 ["Number of leg compartments opened","4","2","3","5","Two cuts."],
-["Farm injury, soil in an open fracture: add","Penicillin or metronidazole for clostridia","Vancomycin only","Fluconazole","Nothing","Plus tetanus cover."]
+["Farm injury, soil in an open fracture: add","Penicillin or metronidazole for clostridia","Vancomycin and fluconazole for fungi","Fluconazole","Nothing","Plus tetanus cover."]
 ]};
 FULL["fracture-nerve"]={n:[
 ["Why the nerve is hurt",[
@@ -93,15 +93,15 @@ FULL["fracture-nerve"]={n:[
 {r:[["Lower third, spiral","HOLSTEIN-LEWIS: nerve pierces the septum there"],["'NV intact': what was tested?","No one had asked her to raise the thumb"],["Take the slab off, let the bone go back; test","No change"],["Lost AFTER pulling","May be caught between the ends: earlier exploration is reasonable; many still watch: share the choice"],["Theatre: nerve bruised, pinched at the edge, whole; plate","Free it"],["Splint wrist up; move fingers daily","Hand must not stiffen while it waits"],["Tinel at 6 weeks: 4 cm lower","1 mm a day: elbow to wrist muscles in 3 to 4 months"],["Month 4: brachioradialis, then wrist","In order from above"],["The note now used in casualty","Three movements, three touches, one pulse"]]}]]],
 q:[
 ["Humeral shaft fracture, closed, cannot raise the wrist at arrival","Splint and watch","Explore today","Tendon transfer","Amputate","85 to 90% recover."],
-["Cannot make an 'OK' sign after a supracondylar fracture","Anterior interosseous nerve","Ulnar","Radial","Axillary","FPL, FDP index."],
+["Cannot make an 'OK' sign after a supracondylar fracture","Anterior interosseous nerve","Superficial radial nerve","Radial","Axillary","FPL, FDP index."],
 ["Foot drop after a long-leg plaster","Common peroneal","Tibial","Femoral","L5 root","Neck of the fibula."],
-["Fingers cannot straighten, wrist can, no numbness","Posterior interosseous nerve","High radial","Median","Ulnar","Monteggia."],
+["Fingers cannot straighten, wrist can, no numbness","Posterior interosseous nerve","Radial nerve in the axilla","Median","Ulnar","Monteggia."],
 ["Speed of nerve regrowth","1 mm a day","1 cm a day","1 mm a week","5 mm a day","Tinel advances."],
 ["Earliest useful time for nerve tests","3 weeks","1 day","3 days","6 months","Wallerian degeneration."],
 ["Knife cut at the wrist, ring and little fingers numb","Repair now","Watch 3 months","Splint only","Nerve test first","Clean cut."],
 ["Shoulder dislocation: feeling lost over the lower deltoid","Axillary nerve","Radial","Musculocutaneous","Median","Quadrangular space."],
 ["Child: pink hand without a pulse after supracondylar fracture. Next","Urgent closed reduction and pins","Angiogram first","Plaster in full bend","Observe at home","Pulse mostly returns."],
-["Hip dislocated backwards, cannot lift the foot","Sciatic nerve, peroneal part","Femoral","Obturator","Tibial only","Reduce soon."]
+["Hip dislocated backwards, cannot lift the foot","Sciatic nerve, peroneal part","Femoral nerve, main trunk","Obturator","Tibial only","Reduce soon."]
 ]};
 FULL["upper-or"]={n:[
 ["Shoulder girdle",[
@@ -130,12 +130,12 @@ q:[
 ["Commonest late deformity after a supracondylar fracture","Cubitus varus","Cubitus valgus","Claw hand","Stiff elbow","Gunstock."],
 ["Ulnar nerve weakness 15 years after a childhood elbow fracture","Lateral condyle non-union","Supracondylar","Medial epicondyle","Olecranon","Tardy ulnar palsy."],
 ["Fracture of the ulna with a dislocated radial head","Monteggia","Galeazzi","Colles","Essex-Lopresti","MUGR."],
-["Child of 2 pulled by the hand, will not use the arm, no swelling","Reduce without X-ray","CT","Plaster","Surgery","Pulled elbow."],
+["Child of 2 pulled by the hand, will not use the arm, no swelling","Reduce without X-ray","CT of the elbow","Plaster","Surgery","Pulled elbow."],
 ["Tender snuffbox, normal film","Splint, MRI or repeat film","Reassure","Physiotherapy","Bandage, no follow-up","Scaphoid."],
-["Part of the scaphoid that loses its blood","Near (proximal) pole","Tubercle","Far pole","All equally","Supply enters distally."],
+["Part of the scaphoid that loses its blood","Near (proximal) pole","Tubercle","Far (distal) pole","All equally","Supply enters distally."],
 ["Cannot straighten the thumb tip 6 weeks after Colles","EPL rupture","Radial nerve","Median nerve","Trigger thumb","Tendon transfer."],
 ["Dinner-fork wrist","Colles","Smith","Barton","Chauffeur","Backward displacement."],
-["Mallet finger care","Splint the end joint straight 6 to 8 weeks","Surgery for all","Buddy tape 1 week","Nothing","Day and night."]
+["Mallet finger care","Splint the end joint straight 6 to 8 weeks","Buddy tape for a week, then free movement","Buddy tape 1 week","Nothing","Day and night."]
 ]};
 FULL["hip"]={n:[
 ["The leg tells you",[
@@ -165,14 +165,14 @@ FULL["hip"]={n:[
 {r:[["X-ray: neck, displaced (Garden IV)","Head has lost its blood"],["Traction at home","6 weeks in bed: sores, clots, chest: half die. Say it kindly and plainly"],["Block at once","She smiles, drinks tea"],["Murmur: bedside echo by the anaesthetist tonight: mild stenosis","No wait till Monday"],["Saturday 10.00, 28 h: CEMENTED HEMI (or total: she walks well)","Watch pressure at cementing"],["Sunday: stands","Zoledronate at 2 weeks after vitamin D"],["Night 2: sees insects","Delirium: light, glasses, son beside her; no diazepam"],["Day 6 home; rails, light, no loose mat","Cataract: next month"],["Month 3: temple with a stick","The family tells the next family"]]}]]],
 q:[
 ["Leg bent, turned in and short after a dashboard injury","Posterior hip dislocation","Anterior dislocation","Neck fracture","Trochanteric fracture","Reduce within 6 h."],
-["Man of 38, displaced femoral neck fracture","Urgent reduction and fixation","Hemiarthroplasty","Total hip","Traction","Save the head."],
+["Man of 38, displaced femoral neck fracture","Urgent reduction and fixation","Cemented hemiarthroplasty","Total hip","Traction","Save the head."],
 ["Main artery to the femoral head in an adult","Medial circumflex femoral","Obturator","Lateral circumflex","Superior gluteal","Retinacular branches."],
-["Foot lies flat on the bed, much bruising, age 84","Intertrochanteric fracture","Neck fracture","Dislocation","Pubic ramus","Outside the capsule."],
-["Reverse oblique trochanteric fracture: fix with","Cephalomedullary nail","DHS","Three screws","Hemi","DHS slides apart."],
+["Foot lies flat on the bed, much bruising, age 84","Intertrochanteric fracture","Impacted femoral neck fracture","Dislocation","Pubic ramus","Outside the capsule."],
+["Reverse oblique trochanteric fracture: fix with","Cephalomedullary nail","Dynamic hip screw","Three screws","Hemi","DHS slides apart."],
 ["Best time for surgery in a hip fracture of the old","Within 24 to 36 hours","After a week","After full tests","When pain settles","Fewer deaths."],
 ["Old woman, groin pain after a fall, cannot walk, normal film","MRI","Discharge","Bone density","Repeat in a month","Hidden fracture."],
 ["Earliest sign of avascular necrosis on imaging","Double line on MRI","Crescent on X-ray","Flat head","Narrow joint","X-ray normal in stage I."],
-["Years on alendronate, thigh pain, now a transverse break below the trochanter","Atypical femoral fracture","Cancer surely","Paget","Osteomalacia","Check the other side."],
+["Years on alendronate, thigh pain, now a transverse break below the trochanter","Atypical femoral fracture","Cancer surely","Paget disease with a crack","Osteomalacia","Check the other side."],
 ["Movement lost first in hip AVN","Internal rotation","Flexion","Extension","External rotation","Same in early arthritis."]
 ]};
 FULL["lower-or"]={n:[
@@ -200,7 +200,7 @@ q:[
 ["Hawkins sign at 7 weeks means","The talus has blood","The talus is dead","Infection","Non-union","Subchondral bone is resorbed."],
 ["Bohler's angle of 5° means","Calcaneal fracture","Normal","Talus fracture","Lisfranc","Normal 20 to 40."],
 ["Bruise on the sole, midfoot pain, cannot stand on tiptoe","Lisfranc injury","Jones fracture","Plantar fasciitis","March fracture","Weight-bearing films."],
-["Dislocated knee, foot pulse felt. Next","Ankle-brachial index, CT angiogram if under 0.9","Discharge","MRI next month","Plaster","Popliteal artery."],
+["Dislocated knee, foot pulse felt. Next","Ankle-brachial index, CT angiogram if under 0.9","No test is needed as the pulse can be felt","MRI next month","Plaster","Popliteal artery."],
 ["Femoral shaft fracture in a man of 25","Locked nail within 24 hours","Traction 12 weeks","Plate only","Hip spica","Look at the neck."],
 ["Squeezing the calf does not move the foot","Achilles rupture","Clot","Sciatica","Compartment","Thompson."],
 ["Open-book pelvis with shock: first device","Pelvic binder","Traction","Plaster","Iliac screws","At the trochanters."]
@@ -234,8 +234,8 @@ q:[
 ["Best early test for acute osteomyelitis","MRI","X-ray","CT","Bone density","X-ray lags 10 to 14 days."],
 ["Dead bone in a cavity","Sequestrum","Involucrum","Cloaca","Callus","Must be removed."],
 ["Child: fever, no weight, ESR 60, WBC 15,000","Septic hip: aspirate and wash","Transient synovitis","Perthes","Slipped epiphysis","Kocher 4."],
-["Where infection begins in Pott's spine","Paradiscal vertebral body","Disc","Lamina","Facet","Two bones share an artery."],
-["Swollen finger, pain most on passive straightening","Flexor sheath infection: wash out","Paronychia","Felon","Gout","Kanavel."],
+["Where infection begins in Pott's spine","Paradiscal vertebral body","Centre of the disc itself","Lamina","Facet","Two bones share an artery."],
+["Swollen finger, pain most on passive straightening","Flexor sheath infection: wash out","Paronychia: lift the nail fold","Felon","Gout","Kanavel."],
 ["Metaphysis inside the joint capsule","Upper femur","Lower femur","Upper tibia","Lower radius","Pus enters the hip."],
 ["Night ache relieved by aspirin, cavity with a dense rim in the upper tibia after old fever","Brodie's abscess","Osteosarcoma","Ewing","Garre","Differ from osteoid osteoma."],
 ["Hip TB in the first stage: the leg seems","Longer","Shorter","Same","Dislocated","Abducted, turned out."],

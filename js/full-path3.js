@@ -22,7 +22,7 @@ FULL["lymphoma"]={n:[
 {x:"Do not give steroid before biopsy: a lymphoma can melt and hide the diagnosis."}]]],
 q:[
 ["Classic Reed-Sternberg cells are positive for","CD15 and CD30","CD20 and CD45","CD3 and CD4","CD5 and CD23","Popcorn cells have the opposite pattern."],
-["The commonest type of non-Hodgkin lymphoma is","Diffuse large B cell","Follicular","Burkitt","Mantle cell","In India it is a third or more of cases."],
+["The commonest type of non-Hodgkin lymphoma is","Diffuse large B cell","Follicular lymphoma grade 1","Burkitt","Mantle cell","In India it is a third or more of cases."],
 ["t(14;18) results in excess of","BCL2","MYC","Cyclin D1","ALK","Follicular lymphoma: cells do not die."],
 ["A child with a jaw mass, starry sky pattern, Ki-67 of 99%. The gene is","MYC","BCL2","ALK","BCL6","Burkitt lymphoma."],
 ["First treatment of an early gastric MALT lymphoma with H. pylori is","Eradicate H. pylori","Gastrectomy","R-CHOP","Radiotherapy","Most shrink over months. t(11;18) predicts failure."],
@@ -61,7 +61,7 @@ q:[
 ["Main growth factor for myeloma cells is","IL-6","IL-2","IL-4","TGF beta","Stromal cells make it."],
 ["Urine dipstick misses Bence Jones protein since it detects","Albumin","Globulin","Haemoglobin","Light chain only","Use electrophoresis and free light chain assay."],
 ["Blurred vision, nose bleeds, IgM 6 g/dL and nodes. First treatment","Plasma exchange","Rituximab first","Steroid","Diuretic","Rituximab alone may cause an IgM flare."],
-["Before starting daratumumab always do","Extended blood grouping","Bone scan","G6PD","HLA typing","It binds CD38 on red cells and confuses cross-match."],
+["Before starting daratumumab always do","Extended blood grouping","Bone scan","G6PD","HLA typing of the family","It binds CD38 on red cells and confuses cross-match."],
 ["Neuropathy, big liver, M protein lambda and a sclerotic bone lesion suggest","POEMS syndrome","Multiple myeloma","Amyloid","Metastasis","VEGF is high."],
 ["Commonest cause of death in myeloma is","Infection","Kidney failure","Hypercalcaemia","Heart failure","Normal antibodies are low."]
 ]};
@@ -94,10 +94,10 @@ q:[
 ["Giant platelets, count 70,000 and no response to ristocetin even with added normal plasma. This is","Bernard-Soulier","Von Willebrand disease","ITP","Grey platelet syndrome","Added plasma corrects von Willebrand disease but not this."],
 ["A child of 4, well, with petechiae after a cold. Platelets 18,000; no gum or nose bleeding. Best plan","Observe and advise","Platelet transfusion","Splenectomy","Marrow first","Most recover without drugs."],
 ["Desmopressin must not be used in von Willebrand type","2B","1","2N","2A mild","It brings out a sticky factor and platelets fall."],
-["Aortic stenosis with bowel bleeding from angiodysplasia is linked with loss of","Large von Willebrand multimers","Factor VII","Fibrinogen","Platelet GpIb","Shear stress uncoils them for ADAMTS13 to cut."],
+["Aortic stenosis with bowel bleeding from angiodysplasia is linked with loss of","Large von Willebrand multimers","Factor VII made in the liver","Fibrinogen","Platelet GpIb","Shear stress uncoils them for ADAMTS13 to cut."],
 ["The spleen in ITP is typically","Not palpable","Huge","Moderately large","Absent","A palpable spleen suggests another diagnosis."],
-["Platelets 45,000 on the machine, but clumps on the smear. Next step","Repeat in a citrate tube","Start steroid","Marrow biopsy","Give platelets","EDTA pseudothrombocytopenia is harmless."],
-["A girl has low factor VIII with normal vWF antigen. Think of","Von Willebrand type 2N","Haemophilia B","Type 3","Glanzmann","The factor cannot carry VIII."]
+["Platelets 45,000 on the machine, but clumps on the smear. Next step","Repeat in a citrate tube","Start steroid the same day","Marrow biopsy","Give platelets","EDTA pseudothrombocytopenia is harmless."],
+["A girl has low factor VIII with normal vWF antigen. Think of","Von Willebrand type 2N","Haemophilia B carrier","Type 3","Glanzmann","The factor cannot carry VIII."]
 ]};
 FULL["transfusion"]={n:[
 ["Groups",[
@@ -229,9 +229,9 @@ q:[
 ["A child has fever for 6 days, red eyes, red tongue, peeling fingers. The drug that prevents aneurysm is","Intravenous immunoglobulin","Prednisolone alone","Penicillin","Colchicine","Give 2 g/kg within 10 days, with aspirin."],
 ["Young woman with no radial pulse on the left, bruits and hypertension. Likely","Takayasu arteritis","Buerger disease","Coarctation only","Giant cell arteritis","In India the abdominal aorta and renal arteries are often involved."],
 ["Corkscrew collaterals in a man of 32 who smokes. The one treatment that works is","Stopping all tobacco","Warfarin","Steroid","Bypass always","Thromboangiitis obliterans."],
-["Purpura on the buttocks with normal platelets, belly pain, in a boy of 6. What needs follow-up?","Urine and blood pressure","Platelets","Echocardiogram","ANA","Kidney disease decides the long-term outlook."],
+["Purpura on the buttocks with normal platelets, belly pain, in a boy of 6. What needs follow-up?","Urine and blood pressure","Platelets","Echocardiogram and ECG","ANA","Kidney disease decides the long-term outlook."],
 ["Late asthma, eosinophils 6000, foot drop and MPO ANCA. Main cause of death is","Heart disease","Kidney failure","Asthma","Brain bleed","Eosinophilic myocarditis."],
-["Linear IgG on kidney biopsy with lung bleeding is treated with","Plasma exchange, steroid, cyclophosphamide","Steroid only","Rituximab only","IVIG","The antibody is removed and its making stopped."]
+["Linear IgG on kidney biopsy with lung bleeding is treated with","Plasma exchange, steroid, cyclophosphamide","Steroid only","Rituximab alone for one year","IVIG","The antibody is removed and its making stopped."]
 ]};
 FULL["mi-path"]={n:[
 ["Which artery, which wall",[
@@ -334,7 +334,7 @@ q:[
 ["Dust disease that starts in the lower zones is","Asbestosis","Silicosis","Coal","Berylliosis","With pleural plaques."],
 ["Charcot-Leyden crystals come from","Eosinophils","Neutrophils","Mast cells","Goblet cells","Galectin-10."],
 ["A pigeon keeper has fever and cough 6 hours after cleaning cages. Main treatment","Avoid the birds","Antibiotic","Omalizumab","Salbutamol","Steroid helps short term only."],
-["Hyaline membranes in an adult lung indicate","Diffuse alveolar damage","Pneumonia","Emphysema","Fibrosis","The acute stage of ARDS."],
+["Hyaline membranes in an adult lung indicate","Diffuse alveolar damage","Lobar pneumonia, early stage","Emphysema","Fibrosis","The acute stage of ARDS."],
 ["Best breath size in ARDS is","6 mL/kg predicted weight","12 mL/kg actual weight","10 mL/kg","15 mL/kg","It lowers deaths by sparing the good lung."],
 ["Young woman with lung cysts, repeated pneumothorax and chylous fluid. Drug","Sirolimus","Prednisolone","Nintedanib","Tamoxifen","Lymphangioleiomyomatosis; mTOR path."]
 ]};
@@ -363,8 +363,8 @@ FULL["lung-ca"]={n:[
 {x:"Hoarse voice or high calcium does not by itself rule out surgery. Pleural fluid with cells, other organs or a paralysed left cord from node invasion usually does."}]]],
 q:[
 ["The commonest lung cancer in a woman who never smoked is","Adenocarcinoma","Squamous","Small cell","Large cell","Test for EGFR, ALK, ROS1."],
-["Central mass, high calcium, keratin pearls. Type is","Squamous cell carcinoma","Small cell","Adenocarcinoma","Carcinoid","PTHrP."],
-["Small dark moulded nuclei with crush artefact and low sodium. First-line drugs are","Platinum and etoposide with a PD-L1 antibody","Gefitinib","Surgery alone","Pemetrexed","Small cell cancer has usually spread at diagnosis."],
+["Central mass, high calcium, keratin pearls. Type is","Squamous cell carcinoma","Small cell","Adenocarcinoma in situ","Carcinoid","PTHrP."],
+["Small dark moulded nuclei with crush artefact and low sodium. First-line drugs are","Platinum and etoposide with a PD-L1 antibody","Gefitinib","Surgery alone","Pemetrexed with bevacizumab for a year","Small cell cancer has usually spread at diagnosis."],
 ["Horner syndrome with hand weakness suggests","Pancoast tumour","Small cell cancer of the hilum","Thymoma","Aneurysm","Apex tumour on T1 and the sympathetic chain."],
 ["TTF-1 and napsin A positive tumour is","Lung adenocarcinoma","Mesothelioma","Squamous carcinoma","Colon metastasis","p40 marks squamous."],
 ["EGFR exon 19 deletion, stage IV. First choice","Osimertinib","Pembrolizumab alone","Docetaxel","Cetuximab","It also enters the brain."],
@@ -398,12 +398,12 @@ FULL["gastro-path"]={n:[
 {t:[["Tumour","Clue"],[["GIST","Cajal cell; CD117 (KIT), DOG1, CD34; stomach 60%; size and mitoses; Carney (SDH); imatinib"],["MALT lymphoma","H. pylori"],["Carcinoid","Type 1 with atrophic gastritis: small, many, mild"],["Fundic gland polyp","PPI, FAP"],["Hyperplastic polyp","Commonest; inflammation"],["Adenoma","Precancer"]]]},
 {x:"PDGFRA D842V GIST does not respond to imatinib: use avapritinib."}]]],
 q:[
-["Barrett oesophagus is defined by","Goblet cells in the lower oesophagus","Squamous hyperplasia","Eosinophils","Pancreatic cells","Intestinal metaplasia (some guidelines accept gastric type)."],
-["Commonest cancer of the oesophagus in India is","Squamous cell carcinoma","Adenocarcinoma","Small cell","Melanoma","Middle third."],
+["Barrett oesophagus is defined by","Goblet cells in the lower oesophagus","Squamous hyperplasia at the top end","Eosinophils","Pancreatic cells","Intestinal metaplasia (some guidelines accept gastric type)."],
+["Commonest cancer of the oesophagus in India is","Squamous cell carcinoma","Adenocarcinoma of the lower end","Small cell","Melanoma","Middle third."],
 ["No acid, very high gastrin, low B12. The gastritis is in the","Body and fundus","Antrum","Pylorus","Duodenum","Autoimmune; carcinoids may follow."],
 ["Leather bottle stomach with signet ring cells has lost","E-cadherin","APC","KRAS","MLH1","CDH1; family cases need preventive gastrectomy."],
 ["A duodenal ulcer that bleeds a lot has eaten into the","Gastroduodenal artery","Left gastric artery","Splenic artery","Right gastric artery","Back wall ulcer."],
-["Spindle cell tumour of the stomach, CD117 and DOG1 positive. Comes from","Interstitial cells of Cajal","Smooth muscle","Schwann cells","Fibroblasts","GIST; imatinib for high risk or spread."],
+["Spindle cell tumour of the stomach, CD117 and DOG1 positive. Comes from","Interstitial cells of Cajal","Smooth muscle of the wall","Schwann cells","Fibroblasts","GIST; imatinib for high risk or spread."],
 ["Punched-out ulcers with multinucleate cells at the edge are due to","Herpes simplex","CMV","Candida","Pills","CMV changes are at the base."],
 ["Test of cure for H. pylori is best done with","Urea breath test at 4 weeks","Blood antibody","Repeat endoscopy in all","Serum gastrin","Antibody stays positive for months."],
 ["Burn patient with stomach bleeding has a","Curling ulcer","Cushing ulcer","Cameron lesion","Dieulafoy lesion","From poor mucosal blood flow."]

@@ -54,14 +54,14 @@ FULL["epist-en"]={n:[
 "A boy of 15 has soaked two towels. Pulse 124, pressure 92/60. He has been packed twice elsewhere. He has breathed through his mouth for a year; his left cheek is a little fuller. A junior has biopsy forceps in hand.",
 {r:[["Sit him, wide needle x 2, blood for cross-match","Count the towels"],["BOY + blocked nose + big bleeds","ANGIOFIBROMA until shown otherwise"],["Put the forceps DOWN","A biopsy could kill"],["Pack front and back; admit","Bleeding stops"],["CT with contrast: bright mass from the sphenopalatine foramen, antrum's back wall bowed forward","Holman-Miller"],["MRI: not in the brain","Stage II"],["Angiogram, embolised on Monday","Internal maxillary branch"],["Endoscopic removal on Wednesday: 350 mL lost, 1 unit","Not 2 litres"],["Hb 7.1: iron","Scan at 3 to 6 months: a fifth come back"],["The two earlier packs","A pack treats a bleed. A question finds its cause"]]}]]],
 q:[
-["Correct first aid for a nosebleed","Sit forward, pinch the soft nose 10 to 15 minutes","Lie flat","Head back, ice","Pinch the bridge","No swallowing of blood."],
+["Correct first aid for a nosebleed","Sit forward, pinch the soft nose 10 to 15 minutes","Lie flat","Lie flat, head back, ice on the bridge of the nose","Pinch the bridge","No swallowing of blood."],
 ["Artery of a back nosebleed","Sphenopalatine","Anterior ethmoidal","Superior labial","Facial","Woodruff."],
 ["Boy of 15, blocked nose, big bleeds, red mass. Do not","Biopsy","CT","Embolise","MRI","Angiofibroma."],
-["Holman-Miller sign","Bowed back wall of the antrum","Opaque sphenoid","Widened sella","Lost turbinate","Angiofibroma."],
-["Adult with a high neck node, deaf in one ear with fluid","Nasopharyngeal cancer","Lymphoma only","TB only","Glue ear","Look and biopsy."],
+["Holman-Miller sign","Bowed back wall of the antrum","Opaque sphenoid","Widened floor of the sella","Lost turbinate","Angiofibroma."],
+["Adult with a high neck node, deaf in one ear with fluid","Nasopharyngeal cancer","Lymphoma of the neck","TB only","Glue ear","Look and biopsy."],
 ["Virus linked to nasopharyngeal cancer","Epstein-Barr","HPV 16","CMV","HTLV-1","DNA in plasma."],
 ["Both sides of the septum cauterised at one time risk","Perforation","Infection only","Loss of smell","CSF leak","Cartilage starves."],
-["Lips with red dots, family nosebleeds","Hereditary haemorrhagic telangiectasia","von Willebrand","Scurvy","Angiofibroma","Lung, brain AVMs."],
+["Lips with red dots, family nosebleeds","Hereditary haemorrhagic telangiectasia","Von Willebrand disease, type 1","Scurvy","Angiofibroma","Lung, brain AVMs."],
 ["Child with foul discharge from one nostril","Foreign body","Sinusitis","Allergy","Adenoids","Battery: urgent."],
 ["One-sided polyp in a man of 58, side wall","Biopsy: inverted papilloma","Steroid spray only","Allergy test","Ignore","Can hold cancer."]
 ]};
@@ -89,13 +89,13 @@ FULL["tonsil-en"]={n:[
 q:[
 ["Reactionary bleeding after tonsillectomy occurs","Within 24 hours","On day 6","During surgery","After 2 weeks","Theatre."],
 ["Child asleep after tonsillectomy swallows again and again","Bleeding","Pain","Dreaming","Thirst","Look with a torch."],
-["Grey membrane that bleeds on peeling, bull neck","Diphtheria: antitoxin at once","Strep","Glandular fever","Candida","Do not wait for culture."],
+["Grey membrane that bleeds on peeling, bull neck","Diphtheria: antitoxin at once","Strep","Glandular fever: rest and fluids","Candida","Do not wait for culture."],
 ["Hot-potato voice, trismus, uvula pushed to the left","Right quinsy: drain","Left quinsy","Epiglottitis","Ludwig","Pushed away."],
 ["Rash after amoxicillin, big spleen, sore throat, age 17","Infectious mononucleosis","Allergy to penicillin","Scarlet fever","Measles","EBV."],
 ["Cure of most children with sleep apnoea","Adenotonsillectomy","CPAP for life","Steroid tablets","Oxygen","80%."],
-["Hard floor of the mouth, tongue pushed up, bad molar","Ludwig angina: airway first","Quinsy","Ranula","Mumps","May close in hours."],
+["Hard floor of the mouth, tongue pushed up, bad molar","Ludwig angina: airway first","Quinsy: needle through the mouth","Ranula","Mumps","May close in hours."],
 ["Main artery of the tonsil","Tonsillar branch of facial","Lingual","Ascending pharyngeal","Maxillary","External carotid."],
-["Ear pain after tonsil removal travels in","Glossopharyngeal nerve","Vagus","Facial","Trigeminal","Jacobson."],
+["Ear pain after tonsil removal travels in","Glossopharyngeal nerve","Auricular branch of vagus","Facial","Trigeminal","Jacobson."],
 ["Sore throat, cough, runny nose, age 30, no fever","No antibiotic","Penicillin","Culture","Azithromycin","Centor 0."]
 ]};
 FULL["larynx-rln"]={n:[
@@ -150,7 +150,7 @@ FULL["voice-en"]={n:[
 "A boy of 4, unvaccinated, sits upright on his mother's lap, chin forward, mouth open, spit on his shirt. Fever 39.8 °C since noon. No cough. Voice muffled. An intern comes with a tongue depressor and a cannula.",
 {r:[["STOP both","A cry can shut the airway"],["Sick + drooling + quiet + no cough","EPIGLOTTITIS"],["Leave him on her lap; oxygen near the face held by her","Speak softly; no X-ray trip"],["Call: senior anaesthetist, ENT, paediatrician; theatre ready","Tracheostomy set open"],["Gas induction sitting; tube one size smaller: cherry-red epiglottis","Then cannula, blood culture"],["CEFTRIAXONE 100 mg/kg ± vancomycin","Dexamethasone at the team's choice"],["36 hours: leak round the tube: out",""],["Rifampicin for the house: baby sister under 4 not vaccinated","Notify"],["Sister: pentavalent today","Hib vaccine has nearly wiped this out where it is given"]]}]]],
 q:[
-["Infant of 6 weeks, noisy when crying, quiet lying on the tummy, thriving","Laryngomalacia: wait","Tracheostomy","Croup","Foreign body","Commonest."],
+["Infant of 6 weeks, noisy when crying, quiet lying on the tummy, thriving","Laryngomalacia: wait","Tracheostomy","Croup","Foreign body: bronchoscopy","Commonest."],
 ["Barking cough, steeple sign","Dexamethasone","Antibiotic","Tracheostomy","Salbutamol","Croup."],
 ["Child drools, sits forward, 40 °C","Theatre, controlled tube","Look with a spatula","X-ray first","Home on amoxicillin","Epiglottitis."],
 ["Vocal nodules in a teacher","Voice therapy","Surgery first","Steroid","Radiation","Junction of front third."],
@@ -159,7 +159,7 @@ q:[
 ["Tube falls out on day 2, patient blue. Best","Oxygen and tube through the mouth","Push the tube in blindly","Wait","Nebuliser","False passage."],
 ["Child with warts on the cords: virus","HPV 6 and 11","HPV 16","EBV","HSV","Mother's birth canal."],
 ["No voice, but coughs aloud","Functional aphonia","Cord palsy","Cancer","Croup","Cords can close."],
-["Stridor in and out, 3 months old, strawberry mark on the chin","Subglottic haemangioma: propranolol","Laryngomalacia","Croup","Cyst","Beard area."]
+["Stridor in and out, 3 months old, strawberry mark on the chin","Subglottic haemangioma: propranolol","Laryngomalacia: wait until 2 years","Croup","Cyst","Beard area."]
 ]};
 FULL["cancer-en"]={n:[
 ["The Indian cancer",[
@@ -192,7 +192,7 @@ q:[
 ["Laryngeal cancer with the earliest warning","Glottic","Supraglottic","Subglottic","Piriform fossa","Hoarse."],
 ["Fixed cord, no cartilage eaten. Usual treatment","Chemoradiation","Total laryngectomy","Laser","Observation","T3."],
 ["Depth of invasion 7 mm, 1.8 cm tongue cancer","T2","T1","T3","T4","AJCC 8."],
-["Neck in T1 to T2 mouth cancer with no nodes felt","Elective dissection improves survival","Watch only","Radiation always","None","Tata Memorial, 2015."],
+["Neck in T1 to T2 mouth cancer with no nodes felt","Elective dissection improves survival","Watching is as good as surgery","Radiation always","None","Tata Memorial, 2015."],
 ["Best voice after total laryngectomy","Tracheo-oesophageal valve","Oesophageal speech","Electrolarynx","Writing","80 to 90%."],
 ["Cystic neck node, small tonsil tumour, p16 positive","Better outlook","Worse outlook","TB","Branchial cyst surely","HPV."],
 ["Anaemic woman, web, post-cricoid growth","Plummer-Vinson","Achalasia","Zenker","Scleroderma","Iron."]
@@ -218,14 +218,14 @@ FULL["deepneck-en"]={n:[
 "A girl of 2 dribbles and refuses food since breakfast. The clinic film shows a round shadow at the level of the collar bones, 'a coin; it will pass; come tomorrow'. The mother looks at the film: 'Why does it have two rings?'",
 {r:[["DOUBLE RING on the front view, step on the side view","BUTTON BATTERY, not a coin"],["Time: 08.00 swallowed? now 11.20","Burn begins in 15 minutes, deep by 2 hours"],["Honey 10 mL now, again each 10 min","Over 1 year; do not delay the trip"],["Phone ahead: theatre, ENT or gastro surgeon, heart surgeon told","No waiting for an empty stomach"],["Out at 12.35; black burn on the front wall","Rinse with 0.25% acetic acid; NG tube under sight"],["The danger is NOT over","Hole, windpipe fistula, cords, AORTA: to 3 to 4 weeks"],["Day 9: a spoon of bright blood","HERALD BLEED: back to theatre, CT angiogram: repaired"],["Home at 5 weeks","Stretching twice later"],["Family","Batteries locked, remote taped, dead ones out of the house"],["The mother","Read the film better than the clinic did"]]}]]],
 q:[
-["Round object, double rim, in the gullet of a child","Remove within 2 hours","Wait 24 hours","Laxative","Vomit","Button battery."],
+["Round object, double rim, in the gullet of a child","Remove within 2 hours","Wait 24 hours, film again","Laxative","Vomit","Button battery."],
 ["Coin seen as a full circle on the front film lies in","The oesophagus","The trachea","The bronchus","The larynx","Trachea: edge on."],
 ["Sudden choking at play, now well, X-ray normal","Bronchoscopy","Reassure","Antibiotic","Salbutamol","History decides."],
-["Choking infant of 8 months who cannot cry","5 back blows, 5 chest thrusts","Belly thrusts","Finger sweep","Water","No belly thrusts under 1."],
+["Choking infant of 8 months who cannot cry","5 back blows, 5 chest thrusts","5 belly thrusts, then a finger sweep","Finger sweep","Water","No belly thrusts under 1."],
 ["Old man, gurgling neck, food comes back undigested. First test","Barium swallow","Blind endoscopy","CT chest","Manometry","Scope may burst the pouch."],
 ["Difficulty with solids and liquids from the beginning","Achalasia","Cancer","Stricture","Ring","Movement disorder."],
 ["Lump in the throat, eats well, comes with stress","Globus","Cancer","Pouch","Web","One look, reassure."],
 ["Commonest site of a stuck coin in the gullet","Cricopharynx","Aortic arch","Lower end","Left bronchus crossing","Narrowest."],
 ["Vomiting, chest pain, crackling neck","Oesophageal rupture","Heart attack","Pneumonia","Pancreatitis","Mackler."],
-["Young man, meat sticks often, has asthma","Eosinophilic oesophagitis","Cancer","Achalasia","Candida","Biopsy; PPI, budesonide, dupilumab."]
+["Young man, meat sticks often, has asthma","Eosinophilic oesophagitis","Cancer of the lower oesophagus","Achalasia","Candida","Biopsy; PPI, budesonide, dupilumab."]
 ]};

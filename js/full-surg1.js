@@ -25,13 +25,13 @@ q:[
 ["Most important cell in wound healing","Macrophage","Neutrophil","Lymphocyte","Platelet","It runs the change to repair."],
 ["Highest strength a scar reaches","80%","100%","50%","95%","At about 3 months."],
 ["Scar on the ear lobe larger than the piercing, 8 months","Keloid","Hypertrophic scar","Dermatofibroma","Granuloma","It passes the wound edge."],
-["Antibiotic to prevent wound infection in elective hernia mesh is given","Within 60 minutes before the cut","After the cut","The night before","For 5 days after","One dose."],
+["Antibiotic to prevent wound infection in elective hernia mesh is given","Within 60 minutes before the cut","For five days after the operation","The night before","For 5 days after","One dose."],
 ["Planned gall bladder removal, no spill, is","Clean-contaminated","Clean","Contaminated","Dirty","Tract opened under control."],
 ["Pink fluid from a midline wound on day 6 means","Burst abdomen is near","Seroma only","Normal healing","Infection only","Re-explore early."],
 ["Vitamin that undoes the effect of steroid on healing","A","C","E","K","25,000 IU a day."],
-["Dirty leg wound at 14 hours. Best closing","Clean, leave open, stitch on day 4","Stitch now","Never stitch","Graft now","Delayed primary."],
+["Dirty leg wound at 14 hours. Best closing","Clean, leave open, stitch on day 4","Stitch now with a deep drain","Never stitch","Graft now","Delayed primary."],
 ["Hair at the site before surgery should be","Left, or clipped","Shaved the night before","Shaved on the table","Waxed","Razor cuts feed infection."],
-["Non-healing burn scar ulcer of 20 years, raised edge","Squamous cell carcinoma","Basal cell","Keloid","Pyoderma","Marjolin ulcer."]
+["Non-healing burn scar ulcer of 20 years, raised edge","Squamous cell carcinoma","Basal cell","Keloid","Pyoderma gangrenosum","Marjolin ulcer."]
 ]};
 FULL["fluid-sx"]={n:[
 ["Fluid: three questions",[
@@ -59,8 +59,8 @@ FULL["fluid-sx"]={n:[
 q:[
 ["Best fluid for loss by stomach tube","0.9% saline + KCl","Ringer lactate","5% dextrose","Hypertonic saline","Chloride heals the alkalosis."],
 ["Breathless 3 h into plasma, white lungs, BP 84/50, BNP normal","TRALI","TACO","Anaphylaxis","ABO reaction","Stop, support, tell the blood bank."],
-["Platelets are kept at","20 to 24 °C, shaken","4 °C","-18 °C","37 °C","5 days."],
-["Commonest cause of a fatal ABO reaction","Wrong label or patient","Rare antibody","Old blood","Heat","Check at the bed."],
+["Platelets are kept at","20 to 24 °C, shaken","4 °C","-18 °C, thawed on use","37 °C","5 days."],
+["Commonest cause of a fatal ABO reaction","Wrong label or patient","A rare antibody in the patient","Old blood","Heat","Check at the bed."],
 ["Hourly fluid for a child of 24 kg","64 mL","100 mL","40 mL","24 mL","40 + 20 + 4."],
 ["TPN day 3 in a starved man: weak, breathless","Low phosphate","Low sodium","High calcium","Low zinc","Refeeding."],
 ["Which will stop a gut fistula from closing?","Distal obstruction","Low output","Long track","Good albumin","FRIENDS."],
@@ -100,7 +100,7 @@ q:[
 ["SGLT2 inhibitor should be stopped before surgery by","3 days","The same morning","7 days","6 hours","Ketoacidosis."],
 ["WHO time out is done","Before the skin cut","Before anaesthesia","After closing","In the ward","Everyone stops."],
 ["Last part of the gut to wake after surgery","Colon","Stomach","Small bowel","Gullet","48 to 72 hours."],
-["Day 1 after belly surgery, 37.9 °C, quiet bases","Chest physio, sit, walk","Meropenem","CT belly","Remove drain","Atelectasis."]
+["Day 1 after belly surgery, 37.9 °C, quiet bases","Chest physio, sit, walk","Meropenem and a CT of the belly","CT belly","Remove drain","Atelectasis."]
 ]};
 FULL["burn-sx"]={n:[
 ["Depth and size",[
@@ -132,7 +132,7 @@ q:[
 ["Burn does not blanch, little pain, day 2. It will","Need a graft","Heal in 10 days","Heal without scar","Turn malignant soon","Deep dermal."],
 ["Flap turns blue, bleeds dark on a prick, refill under 1 s","Venous block","Artery block","Normal","Infection","Back to theatre."],
 ["Child: both feet and buttocks scalded, sharp line. Think","Inflicted injury","Kettle spill","Chemical","Epidermolysis","Tell child protection."],
-["Best graft for a lower eyelid","Full thickness from behind the ear","Split from the thigh","Mesh","Amnion","Shrinks less later."],
+["Best graft for a lower eyelid","Full thickness from behind the ear","Split skin graft from the front of the thigh","Mesh","Amnion","Shrinks less later."],
 ["High-voltage burn, dark urine. Aim for urine","1 to 1.5 mL/kg/h","0.5 mL/kg/h","0.2","As it comes","Myoglobin; ECG too."]
 ]};
 FULL["suture-sx"]={n:[
@@ -167,7 +167,7 @@ q:[
 ["Clamp for holding the appendix gently","Babcock","Allis","Kocher","Spencer Wells","No teeth."],
 ["Blade for draining an abscess","11","15","10","22","Stab."],
 ["Stitches on the face come out by day","5","10","14","2","Less scar."],
-["Why CO2 for pneumoperitoneum?","Dissolves fast and does not burn","It is cheap only","It gives light","It relaxes muscle","Safer if it enters a vein."],
+["Why CO2 for pneumoperitoneum?","Dissolves fast and does not burn","It is cheap only","It gives a brighter picture","It relaxes muscle","Safer if it enters a vein."],
 ["Shoulder tip pain after keyhole surgery","Gas under the diaphragm","Infarct always","Bile leak always","Rotator cuff","Phrenic nerve C3 to 5."],
 ["Laser for ureter stones","Holmium","CO2","Argon","Excimer","Or thulium."]
 ]};
@@ -197,7 +197,7 @@ q:[
 ["Deep 9 cm thigh lump, growing. Next","MRI, then core biopsy","Remove under local","FNA only","Watch","Sarcoma rules."],
 ["Edge undermined, thin blue skin","Tuberculous ulcer","Venous ulcer","Squamous cancer","Arterial","Also pressure sore."],
 ["Commonest melanoma in dark skin","Acral lentiginous","Nodular","Lentigo maligna","Superficial spreading","Soles, nails."],
-["Kidney transplant patient: scaly growing lump on the ear","Squamous cell carcinoma","Basal cell","Wart","Keloid","Risk 65 to 100 times."],
+["Kidney transplant patient: scaly growing lump on the ear","Squamous cell carcinoma","Seborrhoeic keratosis","Wart","Keloid","Risk 65 to 100 times."],
 ["Baby's strawberry mark over the eyelid closing it","Oral propranolol","Leave","Radiation","Surgery now","Or the eye goes lazy."],
 ["Sarcoma that goes to nodes","Rhabdomyosarcoma","Liposarcoma","Osteosarcoma","Leiomyosarcoma","SCARE."]
 ]};
@@ -232,7 +232,7 @@ q:[
 ["Low BP is accepted in bleeding except with","Head injury","Spleen injury","Pelvic fracture","Stab in the leg","Brain needs flow."],
 ["Disaster: man breathing 36, obeys, radial pulse +. Tag","Red","Yellow","Green","Black","Over 30 a minute."],
 ["Three body parts with AIS 4, 3, 2. ISS","29","9","24","81","16 + 9 + 4."],
-["Blood at the tip of the penis after pelvic fracture","Urethrogram before a catheter","Foley at once","Ice","Cystoscopy now","Urethral tear."],
+["Blood at the tip of the penis after pelvic fracture","Urethrogram before a catheter","Foley catheter at once","Ice","Cystoscopy now","Urethral tear."],
 ["Pregnant, 32 weeks, crash, BP 80 lying flat. First","Tilt her to the left","Noradrenaline","Deliver","CT","Womb on the vena cava."],
 ["Extra member of the 'lethal diamond'","Low calcium","High sugar","Low sodium","High potassium","Citrate, shock."]
 ]};
@@ -259,13 +259,13 @@ FULL["chest-tr"]={n:[
 q:[
 ["Shock, veins full, lungs clear on both sides after a stab","Tamponade","Tension","Massive haemothorax","Asthma","eFAST; open."],
 ["Drain gives 1,600 mL at once. Next","Theatre","Clamp the drain","Second drain","Watch","With blood."],
-["Chest film after a crash: mediastinum 10 cm, tube pushed to the right","CT angiogram for aorta","Barium","Bronchoscopy","Echo only","Isthmus tear."],
+["Chest film after a crash: mediastinum 10 cm, tube pushed to the right","CT angiogram for aorta","Barium","Bronchoscopy, then barium","Echo only","Isthmus tear."],
 ["Harm in flail chest comes mainly from","Lung contusion","Swinging air","Pain only","Blood loss","It blooms at 24 to 48 hours."],
 ["Big leak, lung not up with two drains","Bronchial tear","Bleb","Gullet tear","Drain out of place always","Bronchoscopy."],
 ["Sucking wound in the field","Seal on three sides","Pack tightly on four","Leave open","Stitch","Vented seal is best."],
 ["Emergency room thoracotomy does best in","Stab to the heart, arrest 5 min ago","Blunt crash, arrest 20 min","Fall, asystole","Gunshot head","Release tamponade."],
 ["Stomach tube curls in the left chest","Diaphragm rupture","Hiatus hernia always","Empyema","Wrong tube","Repair by the belly."],
-["72-year-old, 5 rib fractures, SpO2 93%. Best for him","Regional block and chest care","Strapping","Discharge","Tube now","Splinting brings pneumonia."],
+["72-year-old, 5 rib fractures, SpO2 93%. Best for him","Regional block and chest care","Tight strapping of the chest","Discharge","Tube now","Splinting brings pneumonia."],
 ["Sac is opened in front of the phrenic nerve so as not to","Paralyse the diaphragm","Cut the vagus","Hit the LAD","Injure the lung","Cut long ways."]
 ]};
 FULL["abdo-tr"]={n:[
@@ -291,13 +291,13 @@ FULL["abdo-tr"]={n:[
 q:[
 ["Blunt injury, BP 76, FAST positive","Laparotomy","CT","DPL","Angiography","No scan in shock."],
 ["Stable adult, spleen grade 3 with blush on CT","Embolisation","Splenectomy","Send home","Repeat FAST","Then watch."],
-["Seat belt bruise, fluid but no solid organ injury","Bowel injury: explore","Normal","Bladder only","Watch at home","And film the spine."],
+["Seat belt bruise, fluid but no solid organ injury","Bowel injury: explore","Normal","Bladder injury: catheter","Watch at home","And film the spine."],
 ["Pringle done, dark blood still wells from behind the liver","Hepatic veins or cava","Portal vein","Hepatic artery","Cystic artery","Not in the ligament."],
 ["Boy, handlebar 2 days ago, vomits bile, coiled spring on contrast","Duodenal wall haematoma","Volvulus","Intussusception","Annular pancreas","Conservative."],
 ["Zone 1 retroperitoneal haematoma","Explore","Leave","Pack only","Embolise only","Aorta, cava."],
 ["Best time for vaccines after emergency splenectomy","Day 14","Day 1","3 months","1 year","Better reply."],
 ["Fever, 6 years after splenectomy","IV ceftriaxone now","Wait for culture","Paracetamol","Blood film first","OPSI kills in hours."],
-["Pancreas cut to the left of the mesenteric vein, duct torn","Distal pancreatectomy","Whipple","Drain only","Stent only","Then close the head end."],
+["Pancreas cut to the left of the mesenteric vein, duct torn","Distal pancreatectomy","Whipple operation today","Drain only","Stent only","Then close the head end."],
 ["Low left chest stab, stable, clear films. Best to look at the diaphragm","Laparoscopy","CT","FAST","Barium","CT misses small tears."]
 ]};
 FULL["head-tr"]={n:[
@@ -327,11 +327,11 @@ q:[
 ["Opens eyes to voice, says odd words, pulls hand away. GCS","10","8","12","9","E3 V3 M4."],
 ["Lens-shaped bleed, 35 mL, GCS 14","Operate","Watch at home","Mannitol only","Steroid","Over 30 mL whatever the GCS."],
 ["MAP 80, ICP 28. CPP is","52: too low","108","60: right","80","Aim for 60 to 70."],
-["Right pupil big, RIGHT side weak","Left peduncle pressed on the tentorium","Left-sided bleed always","Stroke","Seizure","Kernohan notch."],
+["Right pupil big, RIGHT side weak","Left peduncle pressed on the tentorium","A left-sided clot in every such case","Stroke","Seizure","Kernohan notch."],
 ["Which harms in head injury?","Dexamethasone","Levetiracetam","Saline 3%","Head up","CRASH: more deaths."],
-["Coma since the crash, CT near normal, dots at the grey-white edge","Diffuse axonal injury","Concussion","Extradural","Fat only","MRI (SWI)."],
+["Coma since the crash, CT near normal, dots at the grey-white edge","Diffuse axonal injury","Concussion with a long sleep","Extradural","Fat only","MRI (SWI)."],
 ["Man of 78 on apixaban, 5 weeks of headache, unsteady; dark crescent","Burr hole and drain","Craniotomy for all","Lysis","Steroid only","Embolisation lowers return."],
-["BP 190/100, pulse 46, irregular breath after a fall. First","Mannitol or hypertonic saline","Labetalol","Atropine","Nifedipine","Do not treat the BP."],
+["BP 190/100, pulse 46, irregular breath after a fall. First","Mannitol or hypertonic saline","Labetalol to lower the pressure","Atropine","Nifedipine","Do not treat the BP."],
 ["Clear nose drip after a blow. Best proof","Beta-2 transferrin","Glucose strip","Protein","Smell","CSF."],
 ["CO2 is lowered to 32 in raised ICP only","As a short bridge","For 5 days","From the start in all","After surgery","It narrows vessels."]
 ]};

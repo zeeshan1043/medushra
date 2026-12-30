@@ -77,9 +77,9 @@ q:[
 ["Which effect of morphine shows no tolerance?","Constipation","Euphoria","Pain relief","Vomiting","Nor do small pupils."],
 ["LD50 is 200 mg, ED50 is 10 mg. Therapeutic index is","20","0.05","190","2000","200/10."],
 ["Receptor for insulin is","Tyrosine kinase","G protein","Ion channel","Nuclear","It phosphorylates itself."],
-["Buprenorphine given to a regular heroin user may cause withdrawal because it is a","Partial agonist with high affinity","Full agonist","Chemical antagonist","Kappa agonist only","It pushes heroin off and does less."],
+["Buprenorphine given to a regular heroin user may cause withdrawal because it is a","Partial agonist with high affinity","Full agonist that acts for a short time","Chemical antagonist","Kappa agonist only","It pushes heroin off and does less."],
 ["Sudden stop of propranolol causes angina through","Up-regulated beta receptors","Down-regulated beta receptors","Tachyphylaxis","Enzyme induction","Taper over 1 to 2 weeks."],
-["A benzodiazepine at the GABA-A receptor is a","Positive allosteric modulator","Full agonist","Inverse agonist","Channel blocker","It needs GABA to act."]
+["A benzodiazepine at the GABA-A receptor is a","Positive allosteric modulator","Full agonist at the GABA site","Inverse agonist","Channel blocker","It needs GABA to act."]
 ]};
 FULL["adr"]={n:[
 ["Kinds of reaction",[
@@ -142,10 +142,10 @@ q:[
 ["Two days after recovery from poisoning he cannot lift his head. This is","Intermediate syndrome","Relapse","Delayed neuropathy","Atropine excess","Support breathing; atropine does not help."],
 ["Pralidoxime works only","Before the enzyme ages","After ageing","In carbamate poisoning","In the brain","It pulls phosphate off the enzyme."],
 ["Drug of choice for bladder that will not empty after surgery, no block","Bethanechol","Tamsulosin","Oxybutynin","Atropine","M3 agonist; often a catheter is used first."],
-["Botulinum toxin blocks","Release of acetylcholine","Its synthesis","Its breakdown","The receptor","It cuts SNARE proteins."],
+["Botulinum toxin blocks","Release of acetylcholine","Its synthesis","Breakdown of acetylcholine","The receptor","It cuts SNARE proteins."],
 ["Muscle twitching in poisoning is due to receptor","Nm","M3","M2","Nn","Atropine will not stop it."],
 ["Which agent helps memory in Alzheimer disease?","Donepezil","Neostigmine","Bethanechol","Edrophonium","It enters the brain."],
-["Methacholine inhalation is used to","Provoke bronchospasm in a test for asthma","Treat asthma","Treat COPD","Dry secretions","A 20% fall in FEV1 at a low dose is positive."]
+["Methacholine inhalation is used to","Provoke bronchospasm in a test for asthma","Treat asthma","Open the airways in an attack of COPD","Dry secretions","A 20% fall in FEV1 at a low dose is positive."]
 ]};
 FULL["antimusc"]={n:[
 ["Atropine",[
@@ -175,9 +175,9 @@ FULL["antimusc"]={n:[
 q:[
 ["The effect most resistant to atropine is on","Stomach acid","Saliva","Sweat","Pupil","It needs high doses, so it is of no use in ulcers."],
 ["Shortest-acting drops to widen the pupil","Tropicamide","Atropine","Homatropine","Cyclopentolate","4 to 6 hours."],
-["For acute dystonia after metoclopramide give","Benztropine or promethazine by injection","Levodopa","Haloperidol","Propranolol","Relief within minutes."],
+["For acute dystonia after metoclopramide give","Benztropine or promethazine by injection","Levodopa","Haloperidol","Propranolol tablets for 3 days","Relief within minutes."],
 ["Old man with urge incontinence and poor memory. Better choice","Mirabegron","Oxybutynin","Tolterodine","Amitriptyline","Beta 3 agonist has no anticholinergic load."],
-["Physostigmine must be avoided in poisoning with","Tricyclic antidepressant and wide QRS","Datura","Atropine drops","Antihistamine","Asystole has been reported."],
+["Physostigmine must be avoided in poisoning with","Tricyclic antidepressant and wide QRS","Datura","Atropine eye drops taken by a child","Antihistamine","Asystole has been reported."],
 ["Drug of choice to stop travel sickness","Hyoscine","Ondansetron","Domperidone","Metoclopramide","It blocks the vestibular pathway."],
 ["Slow pulse in a heart transplant patient. Use","Isoprenaline","Atropine","Neostigmine","Digoxin","The vagus is cut."],
 ["Dry mouth but clear mind is expected from which bladder drug?","Trospium","Oxybutynin","Scopolamine","Benztropine","A quaternary amine."]
@@ -237,7 +237,7 @@ q:[
 ["Beta blockers proven to prolong life in heart failure include","Carvedilol","Atenolol","Propranolol","Pindolol","With bisoprolol and metoprolol succinate."],
 ["Sign of low sugar that is not hidden by a beta blocker","Sweating","Tremor","Palpitation","Hunger from adrenaline","It is cholinergic."],
 ["Safest for a hypertensive crisis in pregnancy","Labetalol","Atenolol","Nitroprusside","Enalapril","Hydralazine and nifedipine are the other choices."],
-["Antidote in propranolol poisoning with shock","Glucagon or high-dose insulin","Atropine only","Isoprenaline only","Naloxone","Both raise contraction without the beta receptor."],
+["Antidote in propranolol poisoning with shock","Glucagon or high-dose insulin","Atropine in repeated doses","Isoprenaline only","Naloxone","Both raise contraction without the beta receptor."],
 ["Which has the shortest action?","Esmolol","Metoprolol","Propranolol","Nadolol","Red cell esterase breaks it."],
 ["In phaeochromocytoma, propranolol given first causes","A rise in pressure","A fall in pressure","Hypoglycaemia","No change","Alpha narrowing is left unopposed."],
 ["Preferred beta blocker in a man with COPD after infarct","Bisoprolol","Propranolol","Nadolol","Sotalol","Beta 1 selective."],
@@ -336,7 +336,7 @@ FULL["hf-dig"]={n:[
 q:[
 ["Drug that treats heart failure with preserved EF and lowers admissions","Dapagliflozin","Digoxin","Bisoprolol","Ivabradine","DELIVER; EMPEROR-Preserved."],
 ["Sacubitril raises natriuretic peptides by blocking","Neprilysin","ACE","AT1","Renin","So BNP rises; follow NT-proBNP."],
-["The rhythm most typical of digoxin poisoning","Atrial tachycardia with block","Atrial flutter 2:1","Mobitz II","Torsades","Ectopics are commonest."],
+["The rhythm most typical of digoxin poisoning","Atrial tachycardia with block","Atrial flutter with 2:1 block","Mobitz II","Torsades","Ectopics are commonest."],
 ["Which makes digoxin poisoning more likely?","Low potassium","High potassium","Low calcium","High magnesium","Less competition at the pump."],
 ["Digoxin level doubles after adding","Amiodarone","Metoprolol","Ramipril","Rifampicin","Halve the digoxin dose."],
 ["Best marker for antibody treatment in acute digoxin overdose","High potassium","Vomiting","Yellow vision","Level at 1 hour","Over 5 to 5.5 mmol/L."],

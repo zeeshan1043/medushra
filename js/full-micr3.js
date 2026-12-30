@@ -28,10 +28,10 @@ q:[
 ["Germ tube at 2 hours in serum identifies","Candida albicans","C. auris","Cryptococcus","C. glabrata","Also C. dubliniensis."],
 ["Fungus that never infects nails","Microsporum","Trichophyton","Epidermophyton","Candida","It takes skin and hair."],
 ["Nodules climbing the arm of a gardener","Sporothrix","Nocardia only","Histoplasma","Candida","Rose gardener disease."],
-["HIV patient from Manipur with dimpled face spots; yeasts divide by a central wall","Talaromyces marneffei","Molluscum","Cryptococcus","Histoplasma","It splits, does not bud."],
+["HIV patient from Manipur with dimpled face spots; yeasts divide by a central wall","Talaromyces marneffei","Molluscum","Cryptococcus neoformans","Histoplasma","It splits, does not bud."],
 ["Spaghetti and meatballs on KOH","Malassezia","Candida","Trichophyton","Aspergillus","Pityriasis versicolor."],
 ["Nose mass, strawberry-like, in a man who bathes in ponds","Rhinosporidiosis","Mucor","Rhinoscleroma","Papilloma","Large sporangia."],
-["Opening pressure is 38 in cryptococcal meningitis. Next","Drain CSF to halve the pressure","Give acetazolamide","Give dexamethasone","Shunt first","Repeat daily."],
+["Opening pressure is 38 in cryptococcal meningitis. Next","Drain CSF to halve the pressure","Give acetazolamide","Give dexamethasone for a week","Shunt first","Repeat daily."],
 ["Beta-D-glucan stays negative in","Mucormycosis","Candida","Pneumocystis","Aspergillus","Also Cryptococcus."],
 ["Yeast with ship's wheel buds","Paracoccidioides","Blastomyces","Coccidioides","Histoplasma","South America."]
 ]};
@@ -94,16 +94,16 @@ FULL["proto-mi"]={n:[
 {r:[["Looks bacterial, no bacteria, pond","PRIMARY AMOEBIC MENINGOENCEPHALITIS"],["Ask for a WET MOUNT of warm CSF at once","Amoebae that move; never chill the tube"],["PCR","Naegleria fowleri"],["Start on suspicion","AMPHOTERICIN B IV (and into CSF) + MILTEFOSINE + AZITHROMYCIN + RIFAMPICIN + FLUCONAZOLE + dexamethasone"],["Cool, lower the pressure","World figure: about 97% die. Kerala 2025, all amoebae together, found and treated early: 42 deaths in 170"],["Also keep ceftriaxone, vancomycin","Until culture is back"],["Health office","Close and chlorinate; nose clips"]]},
 {x:"Rings in the brain in HIV: many, with IgG + and no prevention: toxoplasma. One, over 4 cm, crosses the corpus callosum, EBV in CSF: lymphoma."}]]],
 q:[
-["Trophozoite with red cells inside","Entamoeba histolytica","E. coli","Giardia","Balantidium","Proof of invasion."],
+["Trophozoite with red cells inside","Entamoeba histolytica","Entamoeba coli (harmless)","Giardia","Balantidium","Proof of invasion."],
 ["Greasy stools after a camp, pear-shaped flagellates","Giardia","Cryptosporidium","Cyclospora","Entamoeba","Tinidazole 2 g."],
 ["Acid-fast oocysts of 5 µm in HIV diarrhoea","Cryptosporidium","Cystoisospora","Cyclospora","Microsporidia","The smallest of the coccidia."],
 ["Lens wearer, severe eye pain, ring infiltrate","Acanthamoeba","HSV","Pseudomonas","Fusarium","Star-shaped cysts."],
 ["Test of choice in the field for kala-azar","rK39","Napier aldehyde","Montenegro","Widal","But it cannot tell relapse."],
 ["Safest useful aspirate for LD bodies","Bone marrow","Spleen","Liver","Lymph node","Spleen is more sensitive but may bleed."],
-["High IgG avidity for toxoplasma at 10 weeks of pregnancy","Old infection, before conception","New infection","Fetal infection","False positive","Reassure."],
+["High IgG avidity for toxoplasma at 10 weeks of pregnancy","Old infection, before conception","New infection in the last month","Fetal infection","False positive","Reassure."],
 ["Swollen eyelid, later a big heart and big colon","Trypanosoma cruzi","T. brucei","Leishmania","Trichinella","Chagas."],
 ["Tetrads like a Maltese cross in red cells","Babesia","P. malariae","Bartonella","Anaplasma","From Ixodes ticks."],
-["CSF looks bacterial after a swim, Gram stain is nil. First ask for","Wet mount for moving amoebae","India ink","ZN stain","VDRL","Naegleria."]
+["CSF looks bacterial after a swim, Gram stain is nil. First ask for","Wet mount for moving amoebae","India ink for capsulated yeasts","ZN stain","VDRL","Naegleria."]
 ]};
 FULL["helm-mi"]={n:[
 ["How each worm gets in",[
@@ -132,10 +132,10 @@ q:[
 ["Cysticercosis comes from eating","Eggs of T. solium","Pork with cysts","Beef with cysts","Raw fish","Undercooked pork gives the adult worm."],
 ["Itchy bottom at night in a child. Best test","Morning tape test","Stool float","Blood count","Colonoscopy","Enterobius."],
 ["Larvae, not eggs, are seen in fresh stool of","Strongyloides","Hookworm","Ascaris","Trichuris","Rhabditiform larvae."],
-["Blood in urine in a man from Egypt; egg with a spine at the end","Schistosoma haematobium","S. mansoni","S. japonicum","Fasciola","Risk of squamous bladder cancer."],
+["Blood in urine in a man from Egypt; egg with a spine at the end","Schistosoma haematobium","Schistosoma mansoni","S. japonicum","Fasciola","Risk of squamous bladder cancer."],
 ["Man from Manipur who eats crab, rusty sputum, TB tests nil","Paragonimus","Ascaris","Echinococcus","Clonorchis","Praziquantel."],
 ["Adult Taenia with hooks and 9 uterine branches","T. solium","T. saginata","H. nana","D. latum","Armed worm."],
-["Night cough, eosinophils 6,000, IgE high, no microfilariae in blood","Tropical pulmonary eosinophilia","Loeffler syndrome","ABPA","Churg-Strauss","Replies to DEC."],
-["Anaemia with large red cells after eating raw lake fish","Diphyllobothrium latum","Hookworm","T. saginata","Clonorchis","It takes vitamin B12."],
+["Night cough, eosinophils 6,000, IgE high, no microfilariae in blood","Tropical pulmonary eosinophilia","Loeffler syndrome from roundworm","ABPA","Churg-Strauss","Replies to DEC."],
+["Anaemia with large red cells after eating raw lake fish","Diphyllobothrium latum","Ancylostoma duodenale","T. saginata","Clonorchis","It takes vitamin B12."],
 ["Liver cyst with a floating membrane, 'water lily'","Hydatid","Amoebic abscess","Simple cyst","Fasciola","Detached endocyst."]
 ]};

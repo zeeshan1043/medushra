@@ -33,10 +33,10 @@ q:[
 ["Crypt abscesses and unbroken disease from the rectum mean","Ulcerative colitis","Crohn disease","Tuberculosis","Ischaemia","Granulomas point to Crohn or TB."],
 ["Highest cancer risk is in which polyp?","Villous adenoma of 4 cm","Hyperplastic polyp","Single juvenile polyp","Inflammatory polyp","Size, villous type and dysplasia decide."],
 ["Colon cancer at 38, mother had endometrial cancer at 45. Suspect","Lynch syndrome","FAP","Peutz-Jeghers","Gardner","Test the tumour for mismatch repair proteins."],
-["A man of 60 with iron lack and a mass in the caecum. The cancer is usually","A bleeding polyp-like growth","A ring stricture","Squamous","Linitis plastica","The right colon is wide, so block is late."],
+["A man of 60 with iron lack and a mass in the caecum. The cancer is usually","A bleeding polyp-like growth","A tight ring-like stricture","Squamous","Linitis plastica","The right colon is wide, so block is late."],
 ["Dark spots on the lips and intussusception come from mutation in","STK11","APC","SMAD4","MLH1","Peutz-Jeghers syndrome."],
-["PAS-positive macrophages in the gut wall, joint pain and memory loss. Treat with","Ceftriaxone then co-trimoxazole","Gluten-free diet","Steroid","Tinidazole","Whipple disease."],
-["Stage III colon cancer after surgery needs","Oxaliplatin-based chemotherapy","Nothing","Radiotherapy","Imatinib","It cuts the risk of return by about a third."],
+["PAS-positive macrophages in the gut wall, joint pain and memory loss. Treat with","Ceftriaxone then co-trimoxazole","Gluten-free diet and iron","Steroid","Tinidazole","Whipple disease."],
+["Stage III colon cancer after surgery needs","Oxaliplatin-based chemotherapy","Nothing","Radiotherapy","Imatinib tablets for 3 years","It cuts the risk of return by about a third."],
 ["Smooth yellow 0.8 cm tumour at the tip of the appendix. Further treatment","None","Right hemicolectomy","Chemotherapy","Octreotide","Neuroendocrine tumour under 1 cm (to 2 cm) is cured."]
 ]};
 FULL["cirrhosis"]={n:[
@@ -104,7 +104,7 @@ q:[
 ["Woman of 28 on the pill has a 6 cm bleeding liver tumour without ducts. It is an","Adenoma","FNH","Haemangioma","Fibrolamellar carcinoma","Stop the pill and remove it after bleeding is controlled."],
 ["Central scar in a well woman's liver mass with Kupffer cell uptake is","Focal nodular hyperplasia","Adenoma","Liver cell cancer","Metastasis","It needs no treatment."],
 ["Commonest malignant tumour in the liver is","Metastasis","Hepatocellular carcinoma","Cholangiocarcinoma","Angiosarcoma","Colon is the leading source."],
-["Man of 24, large liver tumour, normal AFP, no cirrhosis, pink cells in bands. It is","Fibrolamellar carcinoma","Hepatoblastoma","Adenoma","Angiosarcoma","Resection offers a good chance."],
+["Man of 24, large liver tumour, normal AFP, no cirrhosis, pink cells in bands. It is","Fibrolamellar carcinoma","Hepatoblastoma, adult type","Adenoma","Angiosarcoma","Resection offers a good chance."],
 ["Painless jaundice with a palpable gall bladder suggests","Cancer of the head of the pancreas","Stone in the common duct","Hepatitis","Mirizzi syndrome","A stone-bearing gall bladder is scarred and cannot stretch."],
 ["Mutation found in over 90% of pancreatic duct cancers is","KRAS","APC","VHL","RET","It appears early in PanIN."],
 ["Pancreatic cyst joined to the main duct with mucus from the papilla in a man of 70 is","IPMN","Pseudocyst","Serous cystadenoma","Mucinous cystic neoplasm","Main duct type should be removed."],
@@ -133,14 +133,14 @@ FULL["nephritic"]={n:[
 {x:"Days, not weeks, after a sore throat: IgA. One to three weeks: post-strep. C3 low: post-strep. C3 normal: IgA."}]]],
 q:[
 ["Cola urine 2 days after a cold in a man of 20, C3 normal. It is","IgA nephropathy","Post-streptococcal","Lupus","MPGN","Same time as the infection."],
-["Humps under the epithelial cells are seen in","Post-streptococcal disease","Membranous","Minimal change","Diabetes","C3 is low and returns by 8 weeks."],
+["Humps under the epithelial cells are seen in","Post-streptococcal disease","Membranous nephropathy","Minimal change","Diabetes","C3 is low and returns by 8 weeks."],
 ["A child of 4 with puffy face, protein 4+, no blood, normal pressure. Next","Start prednisolone","Kidney biopsy","Cyclophosphamide","ACE inhibitor only","Typical minimal change needs no biopsy."],
-["Spike and dome with anti-PLA2R antibody is","Membranous nephropathy","FSGS","MPGN","Amyloid","Look for cancer and hepatitis B."],
+["Spike and dome with anti-PLA2R antibody is","Membranous nephropathy","FSGS","MPGN with double contours","Amyloid","Look for cancer and hepatitis B."],
 ["Nodules in the mesangium of a man with 15 years of diabetes are","Kimmelstiel-Wilson","Aschoff","Gamna-Gandy","Durck","Light chain disease can look alike."],
 ["Boy with blood in urine, hearing loss and a maternal uncle on dialysis has a fault in","Type IV collagen","Nephrin","Type I collagen","Fibrillin","Alport, usually COL4A5."],
 ["Sudden flank pain, blood in urine and rising creatinine in membranous disease means","Renal vein thrombosis","Stone","Pyelonephritis","Papillary necrosis","Antithrombin is lost in urine."],
 ["Pauci-immune crescents suggest","ANCA vasculitis","Anti-GBM disease","Lupus","IgA vasculitis","Little is seen on fluorescence."],
-["Lowest and most lasting C3 is typical of","Membranoproliferative disease","Minimal change","IgA","Alport","C3 nephritic factor keeps the alternative path on."]
+["Lowest and most lasting C3 is typical of","Membranoproliferative disease","Minimal change disease","IgA","Alport","C3 nephritic factor keeps the alternative path on."]
 ]};
 FULL["renal-path"]={n:[
 ["Acute kidney injury",[
@@ -240,7 +240,7 @@ q:[
 ["The gene most often lost in endometrioid cancer is","PTEN","TP53","BRCA1","VHL","TP53 is for the serous type."],
 ["Bleeding at 62, lining 9 mm. Next step","Endometrial biopsy","Repeat scan in 6 months","Hysterectomy","Progesterone","Over 4 mm needs tissue."],
 ["A mole with no fetal parts, p57 negative. Its chromosomes come from","The father only","The mother only","Both, equally","Two eggs and one sperm","Empty egg fertilised by one sperm that doubles, or by two."],
-["Breathless woman 3 months after a mole, cannon ball lungs, hCG 90,000. Next","Chemotherapy without biopsy","Lung biopsy","Hysterectomy","Radiotherapy","Biopsy may bleed badly; hCG is enough."],
+["Breathless woman 3 months after a mole, cannon ball lungs, hCG 90,000. Next","Chemotherapy without biopsy","Biopsy of the lung lesion first","Hysterectomy","Radiotherapy","Biopsy may bleed badly; hCG is enough."],
 ["Grape-like mass at the vagina of a girl of 3 is","Embryonal rhabdomyosarcoma","Clear cell carcinoma","Polyp","Yolk sac tumour","Sarcoma botryoides."],
 ["Hyperplasia with atypia in a woman of 50 who has completed her family. Best treatment","Hysterectomy","Repeat biopsy in a year","Oral contraceptive","Tamoxifen","Up to 4 in 10 already have cancer."]
 ]};
@@ -272,7 +272,7 @@ q:[
 ["Ovarian fibroma with ascites and right pleural fluid is","Meigs syndrome","Budd-Chiari syndrome","Ovarian hyperstimulation","Krukenberg tumour","All clears after removal."],
 ["Commonest ovarian tumour complication in a woman of 22 with a dermoid is","Torsion","Rupture","Cancer","Infection","Fat makes it heavy and mobile."],
 ["Signet ring cells in both ovaries. Look first at the","Stomach","Lung","Kidney","Thyroid","Krukenberg tumour."],
-["Which lowers the risk of ovarian cancer most reliably?","Combined pill for 5 years or more","Clomiphene","Hormone therapy","Talc","By up to half, lasting for decades."],
+["Which lowers the risk of ovarian cancer most reliably?","Combined pill for 5 years or more","Clomiphene","Hormone therapy after menopause","Talc","By up to half, lasting for decades."],
 ["Ovarian mass, LDH very high, lymphocytes among large clear cells, age 19. Spread is best treated with","BEP chemotherapy","Carboplatin alone","Tamoxifen","Hysterectomy only","Dysgerminoma; fertility is saved."],
 ["Coffee bean nuclei in urothelium-like nests are found in","Brenner tumour","Serous tumour","Clear cell tumour","Dysgerminoma","Granulosa cells also have them, but with follicles."]
 ]};
@@ -299,9 +299,9 @@ FULL["breast-path"]={n:[
 "Tamoxifen: clots, {endometrial cancer}, fewer fractures. Aromatase inhibitor: {fractures}, joint pain. Trastuzumab: heart, reversible; echo every 3 months. Doxorubicin: heart, for good.",
 "Screen: mammogram every 2 years 40 to 74 (US); BRCA: MRI from 25 to 30. India: clinical breast examination at 30 to 65 every 5 years."]]],
 q:[
-["Bloody discharge from one nipple duct in a woman of 42. Commonest cause","Intraductal papilloma","Cancer","Duct ectasia","Prolactinoma","Cancer must still be excluded by imaging and removal."],
+["Bloody discharge from one nipple duct in a woman of 42. Commonest cause","Intraductal papilloma","Invasive ductal cancer","Duct ectasia","Prolactinoma","Cancer must still be excluded by imaging and removal."],
 ["Single-file tumour cells lacking E-cadherin are","Invasive lobular carcinoma","Ductal carcinoma","Tubular carcinoma","Medullary carcinoma","CDH1 loss."],
-["Best single guide to outlook with no distant spread is","Axillary node status","Age","Ki-67","Side","Number of nodes also counts."],
+["Best single guide to outlook with no distant spread is","Axillary node status","Age at the first birth","Ki-67","Side","Number of nodes also counts."],
 ["Peau d'orange is caused by tumour in the","Dermal lymphatics","Cooper ligaments","Nipple ducts","Axillary vein","Cooper ligaments cause dimples."],
 ["HER2 score is 2+. Next step","FISH","Start trastuzumab","Call it negative","Repeat mammogram","Gene copy number decides."],
 ["Leaf-like large breast lump in a woman of 45. Treat with","Wide excision","Simple shelling out","Axillary clearance","Tamoxifen","Phyllodes returns if margins are narrow; nodes are rarely involved."],

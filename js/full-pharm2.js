@@ -108,7 +108,7 @@ q:[
 ["Given as a single bolus for STEMI","Tenecteplase","Alteplase","Streptokinase","Urokinase","Weight-based."],
 ["Absolute bar to thrombolysis","Past brain haemorrhage","Age 78","Menstruation","Diabetic eye disease","At any time in the past."],
 ["Leg pain on walking 100 m. Drug that helps, if the heart is sound","Cilostazol","Dipyridamole","Prasugrel","Warfarin","Forbidden in heart failure."],
-["Small stroke, NIHSS 2, seen at 8 hours. Give","Aspirin + clopidogrel for 21 days","Alteplase","Heparin","Warfarin","CHANCE and POINT."],
+["Small stroke, NIHSS 2, seen at 8 hours. Give","Aspirin + clopidogrel for 21 days","Alteplase at the full dose","Heparin","Warfarin","CHANCE and POINT."],
 ["Proton pump inhibitor that weakens clopidogrel most","Omeprazole","Pantoprazole","Rabeprazole","Famotidine","CYP2C19; use pantoprazole."],
 ["Tranexamic acid in trauma must be given within","3 hours","24 hours","12 hours","6 hours","CRASH-2: later may harm."]
 ]};
@@ -143,8 +143,8 @@ q:[
 ["First drug for status epilepticus with a vein","Lorazepam","Phenytoin","Phenobarbital","Valproate","Then levetiracetam, valproate or fosphenytoin."],
 ["Sleep drug that blocks orexin receptors","Suvorexant","Ramelteon","Zolpidem","Doxepin","It lowers wake drive."],
 ["Anxiety drug with no sedation or dependence, slow to act","Buspirone","Alprazolam","Hydroxyzine","Clonazepam","5-HT1A."],
-["No IV line, child fitting for 6 minutes. Give","Midazolam in the cheek or nose","Phenytoin IM","Diazepam IM","Lorazepam oral","IM diazepam is slow and erratic."],
-["Barbiturates are forbidden in","Acute intermittent porphyria","Epilepsy","Asthma","Gilbert syndrome","They induce ALA synthase."]
+["No IV line, child fitting for 6 minutes. Give","Midazolam in the cheek or nose","Phenytoin into the thigh","Diazepam IM","Lorazepam oral","IM diazepam is slow and erratic."],
+["Barbiturates are forbidden in","Acute intermittent porphyria","Epilepsy","Asthma","Gilbert syndrome without jaundice","They induce ALA synthase."]
 ]};
 FULL["antiep"]={n:[
 ["How they work",[
@@ -171,7 +171,7 @@ q:[
 ["Old man on a drug for trigeminal neuralgia, sodium 118. The drug is","Carbamazepine","Gabapentin","Baclofen","Lamotrigine","SIADH; oxcarbazepine more so."],
 ["Lamotrigine must be started at half dose with","Valproate","Phenytoin","Levetiracetam","Carbamazepine","Valproate blocks its glucuronidation."],
 ["Infantile spasms in a baby with tuberous sclerosis. First choice","Vigabatrin","ACTH","Phenobarbital","Clonazepam","Check visual fields later."],
-["Status not stopped by lorazepam. Next, any of","Levetiracetam, valproate, fosphenytoin","Ethosuximide","Carbamazepine IV","Topiramate","ESETT found them equal."],
+["Status not stopped by lorazepam. Next, any of","Levetiracetam, valproate, fosphenytoin","Ethosuximide","Carbamazepine, ethosuximide, topiramate","Topiramate","ESETT found them equal."],
 ["Drug that worsens myoclonic epilepsy","Carbamazepine","Valproate","Levetiracetam","Clonazepam","Also phenytoin, gabapentin."],
 ["Kidney stone and weight loss on a migraine preventer","Topiramate","Propranolol","Valproate","Amitriptyline","It blocks carbonic anhydrase."],
 ["Purple swollen hand after an IV drug for fits","Phenytoin","Valproate","Levetiracetam","Lacosamide","Fosphenytoin avoids this."]
@@ -266,7 +266,7 @@ q:[
 ["Milk from the breasts and no periods on treatment. Likely drug","Risperidone","Quetiapine","Clozapine","Aripiprazole","Highest prolactin of the newer drugs."],
 ["Fever 40, lead pipe stiffness, CK 9000 on day 10. First step","Stop the antipsychotic","Give cyproheptadine","Lumbar puncture only","Change to clozapine","Then cool, fluids, dantrolene or bromocriptine."],
 ["Commonest dangerous gut effect of clozapine","Severe constipation","Ulcer","Pancreatitis","Diarrhoea","Ileus can kill."],
-["First antipsychotic that does not block D2","Xanomeline with trospium","Cariprazine","Lurasidone","Brexpiprazole","It stimulates M1 and M4."],
+["First antipsychotic that does not block D2","Xanomeline with trospium","Cariprazine with lithium","Lurasidone","Brexpiprazole","It stimulates M1 and M4."],
 ["Chewing movements after 8 years of fluphenazine get worse with","Trihexyphenidyl","Valbenazine","Clozapine","Tetrabenazine","Anticholinergics aggravate tardive dyskinesia."],
 ["Man on clozapine stops smoking in the ward and becomes drowsy with fits because of","Less CYP1A2 activity","More CYP3A4","Less protein","Kidney failure","Smoke, not nicotine, induces it."]
 ]};

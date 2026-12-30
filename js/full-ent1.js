@@ -32,7 +32,7 @@ q:[
 ["Opens into the inferior meatus","Nasolacrimal duct","Maxillary sinus","Frontal sinus","Sphenoid sinus","Tears drip into the nose."],
 ["Sinus last to appear","Frontal","Maxillary","Ethmoid","Sphenoid","About 7 years."],
 ["Muscle that opens the Eustachian tube","Tensor veli palatini","Stapedius","Levator palati","Tensor tympani","Fails in cleft palate."],
-["High notes are heard at the","Base of the cochlea","Apex","Helicotrema","Saccule","Near the oval window."],
+["High notes are heard at the","Base of the cochlea","Apex of the cochlea","Helicotrema","Saccule","Near the oval window."],
 ["Narrowest part of a child's airway","Subglottis","Glottis","Trachea","Nose","Cricoid."],
 ["Coughing when wax is removed is through","Vagus","Facial","Glossopharyngeal","Trigeminal","Arnold nerve."],
 ["Only muscle that opens the vocal cords","Posterior cricoarytenoid","Lateral cricoarytenoid","Cricothyroid","Thyroarytenoid","Safety muscle."]
@@ -62,11 +62,11 @@ FULL["hearing"]={n:[
 {r:[["Ear canal: a crumb of wax, drum normal","Wax must be complete to cause deafness"],["Weber: goes to the RIGHT (good) ear","Not conductive"],["Rinne left: 'hears bone, not air'; mask the right: hears neither","FALSE negative Rinne"],["SUDDEN SENSORINEURAL LOSS: 30 dB in 3 pitches within 3 days","An emergency"],["Audiogram today; PREDNISOLONE 1 mg/kg (max 60) for 7 to 14 days","Best in 2 weeks; injection through the drum as rescue"],["MRI with contrast","Acoustic neuroma in about 1 to 3 of 100"],["No routine CT, no blood 'panel', no blood thinners or antivirals","The guideline says so"],["Day 30: 70% back","A third recover alone, a third partly"],["The fork cost 200 rupees","Saved three weeks"]]}]]],
 q:[
 ["Weber goes to the right, Rinne negative on the right","Right conductive loss","Right sensorineural","Left conductive","Normal","Weber to the bad ear."],
-["Weber to the left, Rinne negative on the right without masking","Dead right ear (false negative)","Right conductive","Left conductive","Both conductive","Mask."],
+["Weber to the left, Rinne negative on the right without masking","Dead right ear (false negative)","Right conductive loss (true negative)","Left conductive","Both conductive","Mask."],
 ["Dip at 4,000 Hz","Noise","Age","Meniere","Otosclerosis","Boiler-maker's notch."],
-["Flat type B tympanogram in a child","Fluid in the middle ear","Ossicles apart","Otosclerosis","Normal","Glue."],
+["Flat type B tympanogram in a child","Fluid in the middle ear","Ossicles pulled apart","Otosclerosis","Normal","Glue."],
 ["Newborn who spent 9 days in intensive care: screen with","BERA","Otoacoustic emission alone","Tuning fork","Whisper","Auditory neuropathy."],
-["Carhart notch is a dip in","Bone conduction at 2,000 Hz","Air at 4,000","Bone at 500","Air at 250","Goes after surgery."],
+["Carhart notch is a dip in","Bone conduction at 2,000 Hz","Air at 4,000","Air conduction at 4,000 Hz","Air at 250","Goes after surgery."],
 ["Hearing better in noise, As curve, normal drum","Otosclerosis","Glue ear","Noise loss","Neuroma","Paracusis Willisii."],
 ["Sudden inner-ear deafness 4 days ago. Give","Prednisolone","Wax drops","Antibiotic","Wait 3 weeks","Within 2 weeks."],
 ["Poor speech discrimination out of proportion to the audiogram","Acoustic neuroma","Otosclerosis","Wax","Noise","Behind the cochlea."],
@@ -93,15 +93,15 @@ FULL["otitis-en"]={n:[
 "A farm worker of 22 has had a smelly left ear since school. He uses a matchstick and mustard oil. For a week he sways when he presses the ear; this morning the left corner of his mouth droops.",
 {r:[["Smell + little pus + years","UNSAFE ear until shown otherwise"],["Clean under the microscope: white flakes in the ATTIC, a red polyp","CHOLESTEATOMA"],["Press the tragus: eyes swing, giddy","FISTULA of the lateral canal"],["Whole left face weak","Facial nerve eaten or pressed: operate in days"],["CT: tegmen thin, canal open, scutum blunt","Map"],["Ceftriaxone + metronidazole; drops","Then MODIFIED RADICAL mastoidectomy"],["Any headache, fever, drowsiness?","Brain abscess: contrast scan"],["6 months: dry cavity, face 90%","Hearing 45 dB: aid or later repair"],["For the village","'Every running ear is not the same: smell means go this week'"]]}]]],
 q:[
-["Central hole, stringy discharge without smell","Mucosal disease: tympanoplasty when dry","Cholesteatoma","TB","Malignant otitis","Safe type."],
-["Foul scanty discharge with an attic crust","Cholesteatoma: mastoid surgery","Tympanoplasty only","Drops for life","Grommet","Unsafe."],
-["Man of 70, diabetic, ear pain at night, granulation in the canal, face weak","Malignant otitis externa","Furuncle","Cholesteatoma","Bell palsy","Pseudomonas, 6 weeks+."],
-["First choice in acute otitis media","High-dose amoxicillin","Ciprofloxacin","Azithromycin","Cefixime","80 to 90 mg/kg."],
+["Central hole, stringy discharge without smell","Mucosal disease: tympanoplasty when dry","Squamous disease: mastoid surgery now","TB","Malignant otitis","Safe type."],
+["Foul scanty discharge with an attic crust","Cholesteatoma: mastoid surgery","Mucosal disease: tympanoplasty only","Drops for life","Grommet","Unsafe."],
+["Man of 70, diabetic, ear pain at night, granulation in the canal, face weak","Malignant otitis externa","Furuncle","Cholesteatoma with abscess","Bell palsy","Pseudomonas, 6 weeks+."],
+["First choice in acute otitis media","High-dose amoxicillin","Ciprofloxacin","Azithromycin for 3 days","Cefixime","80 to 90 mg/kg."],
 ["Best single sign of acute otitis media","Bulging drum","Red drum","Fever","Pulling the ear","Pus under pressure."],
 ["Child with glue ear for 4 weeks, mild loss","Watch to 3 months","Grommet now","Antibiotic","Steroid","Most clear."],
 ["Ear with several small holes, painless, pale granulations","Tuberculosis","Fungus","Cholesteatoma","Staph","Four drugs."],
 ["Black dots on a wet paper-like mass","Aspergillus niger","Candida","Wax","Cholesteatoma","Itches."],
-["Cholesteatoma left behind is best found by","Diffusion-weighted MRI","X-ray","Ultrasound","BERA","Shines."],
+["Cholesteatoma left behind is best found by","Diffusion-weighted MRI","Plain X-ray of the mastoid","Ultrasound","BERA","Shines."],
 ["Drops to avoid with a hole in the drum","Gentamicin","Ciprofloxacin","Ofloxacin","None","Harms the cochlea."]
 ]};
 FULL["compl-en"]={n:[
@@ -133,10 +133,10 @@ q:[
 ["Commonest lobe for an ear-born abscess","Temporal","Frontal","Occipital","Parietal","Through the tegmen."],
 ["Swinging fever with shaking, swelling at the back of the mastoid","Lateral sinus thrombosis","Malaria","Mastoiditis only","Labyrinthitis","Griesinger."],
 ["Abscess under the sternomastoid from the mastoid tip","Bezold","Luc","Citelli","Zygomatic","Pus tracks down."],
-["Boy of 14, frontal sinusitis, soft doughy forehead lump","Pott's puffy tumour: scan the brain","Haematoma","Lipoma","Boil","Bone infection."],
+["Boy of 14, frontal sinusitis, soft doughy forehead lump","Pott's puffy tumour: scan the brain","Scalp haematoma: cold pack and rest","Lipoma","Boil","Bone infection."],
 ["Teenager with a running ear becomes drowsy with a slow pulse. First test","Contrast CT","Lumbar puncture","Audiogram","EEG","Risk of coning."],
 ["Sinus from which orbital cellulitis usually comes","Ethmoid","Frontal","Sphenoid","Maxillary","Paper-thin wall."],
-["Giddy when the tragus is pressed in chronic ear disease","Fistula of the lateral canal","Meniere","BPPV","Neuroma","Fistula test."],
+["Giddy when the tragus is pressed in chronic ear disease","Fistula of the lateral canal","Meniere disease of that ear","BPPV","Neuroma","Fistula test."],
 ["Order in an ear-born brain abscess","Drain the brain, then clear the ear","Ear first, brain later","Drugs only","Shunt","Life first."]
 ]};
 FULL["deaf-en"]={n:[
@@ -164,10 +164,10 @@ FULL["deaf-en"]={n:[
 "A mother is proud that her son of 14 months 'never wakes at noise'. He says no words. He was born at 32 weeks, had jaundice to 24 mg/dL and gentamicin. He passed 'the ear test' (emissions) at birth.",
 {r:[["No words by 12 to 16 months","Test hearing FIRST, before 'boys talk late'"],["Emissions present; BERA flat","AUDITORY NEUROPATHY: hair cells work, nerve does not (bilirubin)"],["He should have had BERA: intensive care baby","The gap in the screen"],["ECG: QT normal","Look for long QT in every deaf child"],["MRI: nerve is there","An implant can work"],["Aid trial 3 to 4 months: little","Implant at 19 months; ADIP scheme"],["Vaccine first; therapy twice a week, mother as teacher","First word at 24 months"],["School at 5 with others","If found at 5 years: he would have had sound without language"]]}]]],
 q:[
-["Woman of 28, deafness worse in pregnancy, normal drum, gap","Otosclerosis: stapedotomy or aid","Meniere","Neuroma","Glue ear","Stapes fixed."],
-["One-sided nerve deafness and lost corneal reflex","Vestibular schwannoma: MRI","Otosclerosis","Noise","Bell palsy","Angle tumour."],
+["Woman of 28, deafness worse in pregnancy, normal drum, gap","Otosclerosis: stapedotomy or aid","Meniere disease: low salt, diuretic","Neuroma","Glue ear","Stapes fixed."],
+["One-sided nerve deafness and lost corneal reflex","Vestibular schwannoma: MRI","Otosclerosis: stapedotomy","Noise","Bell palsy","Angle tumour."],
 ["Commonest gene in non-syndromic deafness","Connexin 26","Otoferlin","Pendrin","COL4A5","GJB2."],
-["Deaf child who faints when running","Jervell Lange-Nielsen: long QT","Usher","Epilepsy","Pendred","ECG in all deaf children."],
+["Deaf child who faints when running","Jervell Lange-Nielsen: long QT","Usher syndrome: retinal exam","Epilepsy","Pendred","ECG in all deaf children."],
 ["Conductive loss at its most","60 dB","30","90","120","Then bone takes over."],
 ["Electrode of a cochlear implant lies in","Scala tympani","Scala vestibuli","Middle ear","Scala media","Via the round window."],
 ["Deaf after meningitis at 1 year. Implant should be","As early as possible","At 5 years","Never","After puberty","The cochlea ossifies."],
@@ -202,9 +202,9 @@ q:[
 ["Days of vertigo after a cold, hearing normal","Vestibular neuritis","Labyrinthitis","Meniere","BPPV","If deaf: labyrinthitis."],
 ["Best lasting treatment after neuritis","Balance exercises","Long prochlorperazine","Bed rest","Betahistine","Brain adapts."],
 ["Cold water in the right ear of a well person: fast beat to","Left","Right","Up","None","COWS."],
-["Tremor and slowness after years of cinnarizine","Drug-induced parkinsonism","Parkinson","Thyroid","Stroke","Stop it."],
-["Head movement makes the world bounce after gentamicin","Oscillopsia from two dead labyrinths","BPPV","Meniere","Anxiety","No spin."],
-["Vertigo with loud noise","Superior canal dehiscence","Otosclerosis","Neuritis","PPPD","Tullio."],
+["Tremor and slowness after years of cinnarizine","Drug-induced parkinsonism","Early Parkinson disease","Thyroid","Stroke","Stop it."],
+["Head movement makes the world bounce after gentamicin","Oscillopsia from two dead labyrinths","Crystals loose in the posterior canal","Meniere","Anxiety","No spin."],
+["Vertigo with loud noise","Superior canal dehiscence","Otosclerosis of the stapes","Neuritis","PPPD","Tullio."],
 ["Canal most often involved in BPPV","Posterior","Superior","Horizontal","Common crus","Lowest."]
 ]};
 FULL["facial-en"]={n:[
@@ -234,7 +234,7 @@ q:[
 ["Best treatment of Bell palsy at 24 hours","Prednisolone","Aciclovir alone","Surgery","Vitamins","Within 72 h."],
 ["Face palsy, ear blisters, vertigo","Ramsay Hunt","Bell","Cholesteatoma","Lyme","Zoster of the geniculate ganglion."],
 ["Palsy that develops over 6 weeks with twitching","Tumour","Bell","Stroke","Fracture","MRI."],
-["Loud sounds hurt, eye wet, taste lost: lesion","Between geniculate and stapedius nerve","Before the geniculate","Below chorda","Parotid","Tears kept."],
+["Loud sounds hurt, eye wet, taste lost: lesion","Between geniculate and stapedius nerve","Between chorda tympani and the parotid gland","Below chorda","Parotid","Tears kept."],
 ["Commonest salivary tumour","Pleomorphic adenoma","Warthin","Mucoepidermoid","Adenoid cystic","Parotid tail."],
 ["Sweats on the cheek on eating, after parotid surgery","Frey syndrome","Crocodile tears","Horner","Fistula","Auriculotemporal."],
 ["Weakness on both sides of the face, tingling feet, no reflexes","Guillain-Barre","Bell","Sarcoid","Stroke","Watch the breath."],

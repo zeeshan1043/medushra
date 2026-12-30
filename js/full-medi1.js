@@ -26,7 +26,7 @@ q:[
 ["Deep symmetrical T inversion all over the chest leads in a drowsy woman","Brain haemorrhage","Hyperkalaemia","Pericarditis","Digoxin","With long QT."],
 ["Widespread ST rise with PR depression","Pericarditis","Inferior infarct","Brugada","Aneurysm","aVR shows the opposite."],
 ["V1 rSR' and wide S in V6","Right bundle branch block","Left bundle branch block","WPW","RVH only","MaRRoW."],
-["ST down in 8 leads and up in aVR with pain and low pressure","Left main or three-vessel disease","Pericarditis","High K","Normal variant","Go to angiography now."],
+["ST down in 8 leads and up in aVR with pain and low pressure","Left main or three-vessel disease","Acute pericarditis with fluid","High K","Normal variant","Go to angiography now."],
 ["Commonest ECG finding in pulmonary embolism","Sinus tachycardia","S1Q3T3","Right bundle block","AF","S1Q3T3 is the famous one, not the common one."],
 ["Boy who faints on hearing an alarm clock","Long QT type 2","Long QT type 1","Brugada","WPW","HERG channel."]
 ]};
@@ -96,7 +96,7 @@ q:[
 ["Thick walls on echo, small voltage on ECG, carpal tunnel on both sides","Amyloid heart","Hypertensive heart","HCM","Fabry only","Bone scintigraphy, light chains."],
 ["Drug class with best proof in HFpEF","SGLT2 inhibitor","Beta blocker","Digoxin","ACE inhibitor","Fewer admissions."],
 ["BNP may be falsely low in","Obesity","AF","Renal failure","Old age","Use lower cut-offs."],
-["Wet and cold patient, BP 82/50, after an infarct. Best start","Noradrenaline and reopen the artery","Nitrate drip","Carvedilol","Two litres of saline","Cardiogenic shock."],
+["Wet and cold patient, BP 82/50, after an infarct. Best start","Noradrenaline and reopen the artery","Nitrate drip and high-dose frusemide","Carvedilol","Two litres of saline","Cardiogenic shock."],
 ["EF rose from 25 to 50% on treatment. Now","Continue all drugs","Stop all","Stop beta blocker","Keep diuretic only","Remission, not cure."],
 ["Diabetes tablet to stop in heart failure","Pioglitazone","Metformin","Dapagliflozin","Gliclazide","Holds salt and water."]
 ]};
@@ -126,10 +126,10 @@ FULL["htn-med"]={n:[
 q:[
 ["Best add-on in true resistant hypertension","Spironolactone","Clonidine","Atenolol","Prazosin","PATHWAY-2."],
 ["BP 214/126, no symptoms, fundus and creatinine normal","Oral drugs over days","IV nitroprusside","Nifedipine under the tongue","ICU","A fast fall can cause a stroke."],
-["Screening test for primary aldosteronism","Aldosterone to renin ratio","Serum K","CT adrenal","24-h cortisol","K is normal in most."],
+["Screening test for primary aldosteronism","Aldosterone to renin ratio","24-hour urine cortisol","CT adrenal","24-h cortisol","K is normal in most."],
 ["Dissection of the arch and ascending aorta. After esmolol","Emergency surgery","Watch in ICU","Stent graft to the descending aorta","Thrombolysis","Stanford A."],
 ["First drug in dissection is a beta blocker because","It cuts the force of each beat","It opens vessels","It is quicker than all","It lowers renin","A vasodilator alone brings reflex tachycardia."],
-["Woman of 27, bruit in the flank, renal artery like beads","Fibromuscular dysplasia","Atheroma","Takayasu","Coarctation","Balloon angioplasty."],
+["Woman of 27, bruit in the flank, renal artery like beads","Fibromuscular dysplasia","Atheroma","Takayasu arteritis","Coarctation","Balloon angioplasty."],
 ["Small cuff on a fat arm gives","A falsely high value","A falsely low value","The right value","No sound","Use a cuff that covers 80%."],
 ["Target in the first hour of a hypertensive emergency (not dissection)","Fall of up to 25%","Normal","Fall of 50%","No fall","Protect brain flow."],
 ["Rib notching and weak femoral pulse in a boy","Coarctation","Dissection","Takayasu","Phaeochromocytoma","Look for a bicuspid valve."]
@@ -162,7 +162,7 @@ FULL["valve-med"]={n:[
 {r:[["Hidden MITRAL STENOSIS","Blood volume up 40%, fast pulse: no time to fill"],["AF now","Lost kick, clot risk"],["METOPROLOL, FUROSEMIDE, bed","Slow the heart: more diastole"],["Unstable","DC SHOCK: safe in pregnancy"],["LMW HEPARIN","Not warfarin late, not DOAC"],["Still ill on drugs","BALLOON at 20 to 28 weeks, shield the belly"],["Birth","Epidural, help with forceps; the hour after birth is the worst: 500 mL returns"],["No ergometrine","Oxytocin slowly"]]},
 {x:"Risk of death so high that pregnancy is advised against (WHO 4): Eisenmenger or pulmonary arterial hypertension, EF under 30%, severe mitral or symptomatic aortic stenosis, aorta over 45 mm in Marfan."}]]],
 q:[
-["Murmur that grows louder on standing","Hypertrophic cardiomyopathy","Aortic stenosis","Mitral leak","VSD","Less blood, more obstruction."],
+["Murmur that grows louder on standing","Hypertrophic cardiomyopathy","Aortic stenosis","Mitral regurgitation","VSD","Less blood, more obstruction."],
 ["Best sign of how severe mitral stenosis is at the bedside","Short gap from S2 to snap","Loud S1","Loud murmur","Presystolic part","High left atrial pressure opens it early."],
 ["AF with rheumatic mitral stenosis. Anticoagulant","Warfarin","Apixaban","Aspirin","Rivaroxaban","INVICTUS."],
 ["Severe aortic stenosis, 78 years, breathless, three-cusp valve","TAVI","Balloon only","Drugs","Watch","From age 70 in ESC 2025."],
@@ -200,9 +200,9 @@ q:[
 ["Joint pain of rheumatic fever is known for","Moving and quick relief with aspirin","Lasting damage","Small joints of the hand","Morning stiffness for hours","It licks the joints and bites the heart."],
 ["Child with aimless movements, normal ASO, silent mitral leak on echo","Rheumatic fever","Wilson disease","Huntington","Lupus always","Chorea comes months later."],
 ["Healed carditis, last attack at 13. Stop penicillin at","25 years","18 years","15 years","40 years","10 years or age 25, the longer."],
-["Needle user with cough and round lung shadows","Tricuspid endocarditis","Lung TB","Aspiration","PCP","S. aureus, septic emboli."],
+["Needle user with cough and round lung shadows","Tricuspid endocarditis","Lung TB","Aspiration pneumonia","PCP","S. aureus, septic emboli."],
 ["Needs amoxicillin before a tooth is pulled","Metal valve","ASD","Coronary stent","Pacemaker","Highest risk group only."],
-["Culture-negative endocarditis in a goat keeper. Test","Coxiella phase I IgG","ASO","Widal","VDRL","1:800 or more is a major criterion."],
+["Culture-negative endocarditis in a goat keeper. Test","Coxiella phase I IgG","Blood culture for fungi","Widal","VDRL","1:800 or more is a major criterion."],
 ["Painless red spots on the palms","Janeway lesions","Osler nodes","Splinters","Gottron","Septic emboli."]
 ]};
 FULL["af-med"]={n:[
@@ -231,7 +231,7 @@ FULL["af-med"]={n:[
 {r:[["Score: age 1, hypertension 1, diabetes 1, sex 1","4 (VA: 3): ANTICOAGULATE"],["APIXABAN 5 mg x 2","Only one reduction point (weight): full dose. Half dose by mistake is common and harms"],["Rate","Bisoprolol 2.5, aim under 110, then 80"],["TSH, Hb, sleep, alcohol","Fix the cause"],["BP under 130/80","Fewer bleeds, less AF"],["Rhythm?","Offer: within a year of onset it cuts strokes; ablation or drug"],["'She may fall'","Would need nearly 300 falls a year for the harm to win: treat"]]},
 {x:"Digoxin slows AF at rest but not on effort. Its level should be under 0.9 ng/mL."}]]],
 q:[
-["Pulse exactly 150, regular, narrow. Think first of","Atrial flutter with 2:1 block","Sinus tachycardia","AF","VT","Vagal effort shows saw teeth."],
+["Pulse exactly 150, regular, narrow. Think first of","Atrial flutter with 2:1 block","Sinus tachycardia from fever","AF","VT","Vagal effort shows saw teeth."],
 ["AF with WPW, wide and very fast, stable","Procainamide","Verapamil","Adenosine","Digoxin","Blocking the node may cause VF."],
 ["AF of unknown length, stable; wish to cardiovert today","TOE first","Shock now","Aspirin, then shock","Heparin for 1 hour","Or 3 weeks of anticoagulant."],
 ["Anticoagulant in AF with a metal mitral valve","Warfarin","Dabigatran","Apixaban","Clopidogrel","DOACs fail here."],
@@ -271,7 +271,7 @@ q:[
 ["Sudden jump of end-tidal CO2 from 12 to 42 during CPR","Pulse has returned","Tube is in the gullet","Too few breaths","Machine fault","Check the pulse."],
 ["Temperature control after arrest should last at least","36 hours","6 hours","12 hours","7 days","At a set point from 32 to 37.5 °C."],
 ["Arrest at 30 weeks of pregnancy. Baby is delivered by","5 minutes","30 minutes","After pulse returns","Never","Relieves the vena cava too."],
-["Rate and depth of chest compression in adults","100 to 120, 5 to 6 cm","80, 4 cm","140, 7 cm","60, 5 cm","With full recoil."],
+["Rate and depth of chest compression in adults","100 to 120, 5 to 6 cm","80, 4 cm","140 to 160, 7 to 8 cm","60, 5 cm","With full recoil."],
 ["Newborn with heart rate 48 from birth, structurally normal heart. Mother has","Anti-Ro antibody","Anti-dsDNA","ANCA","Anti-Jo-1","Permanent block."],
 ["In a heart transplant with slow pulse this drug does not work","Atropine","Adrenaline","Isoprenaline","Dopamine","There is no vagus."],
 ["Choking adult who cannot speak or cough. First","5 back blows","Finger sweep","CPR","Water","Then 5 abdominal thrusts (AHA 2025)."]
@@ -300,11 +300,11 @@ FULL["pericard"]={n:[
 q:[
 ["Raises relapse of pericarditis","Prednisolone","Colchicine","Ibuprofen","Aspirin","Use a low dose only if you must."],
 ["Tamponade: jugular wave shows","Lost y descent","Deep y descent","Cannon a","Giant v","The RV cannot fill in early diastole."],
-["Neck veins that rise on breathing in","Constrictive pericarditis","Tamponade","Asthma","SVC block","Kussmaul sign; also RV infarct."],
+["Neck veins that rise on breathing in","Constrictive pericarditis","Tension pneumothorax","Asthma","SVC block","Kussmaul sign; also RV infarct."],
 ["Tamponade from a type A dissection. Best","Emergency surgery","Large needle drainage","Chest drain","Diuretic","Draining fully may restart the bleed."],
 ["Ascites: SAAG 1.5, protein 3.2","Cardiac cause","Cirrhosis","Peritoneal TB","Cancer","The sinusoids are healthy, so protein leaks."],
 ["New drug that blocks myosin in obstructive HCM","Mavacamten","Tafamidis","Vericiguat","Omecamtiv","Check EF by echo."],
-["Epsilon wave after QRS in V1","Arrhythmogenic RV cardiomyopathy","WPW","Brugada","Hypothermia","Fat replaces muscle."],
+["Epsilon wave after QRS in V1","Arrhythmogenic RV cardiomyopathy","Wolff-Parkinson-White syndrome","Brugada","Hypothermia","Fat replaces muscle."],
 ["Woman of 66, chest pain after her husband's funeral, apex balloons, coronaries clear","Takotsubo","Anterior infarct","Myocarditis","HCM","Heals in 4 to 8 weeks."],
 ["ST up in all leads, first drug pair","Ibuprofen + colchicine","Prednisolone + azathioprine","Heparin + aspirin","Paracetamol + rest","Colchicine for 3 months."]
 ]};

@@ -111,7 +111,7 @@ FULL["leg-an"]={n:[
 ["Which muscle unlocks the knee?","Popliteus","Sartorius","Gastrocnemius","Quadriceps","It turns the femur laterally on the fixed tibia."],
 ["After stripping of the great saphenous vein to the ankle, the medial leg is numb. Which nerve?","Saphenous","Sural","Deep fibular","Medial plantar","It runs beside the vein below the knee."],
 ["The skin of only the first web space of the foot is numb. Which nerve?","Deep fibular","Superficial fibular","Sural","Saphenous","It is also the nerve of the anterior compartment."],
-["Structures behind the medial malleolus: which lies between flexor digitorum longus and flexor hallucis longus?","Posterior tibial vessels and tibial nerve","Tibialis posterior","Fibularis longus","Saphenous nerve","Tom, Dick And Nervous Harry."],
+["Structures behind the medial malleolus: which lies between flexor digitorum longus and flexor hallucis longus?","Posterior tibial vessels and tibial nerve","Tibialis posterior tendon and its sheath","Fibularis longus","Saphenous nerve","Tom, Dick And Nervous Harry."],
 ["Which ligament supports the head of the talus?","Plantar calcaneonavicular","Deltoid","Long plantar","Anterior talofibular","Also called the spring ligament."],
 ["Pain in the calf on passive stretch after a tight plaster, with a normal pulse. What next?","Split the plaster fully and prepare for fasciotomy","Raise the leg high and wait","Wait until the pulse is lost","Give strong analgesia and review tomorrow","Pain on passive stretch is the early sign. Lost pulse is late. Keep the limb at heart level."]
 ]};
@@ -165,7 +165,7 @@ FULL["thorax-an"]={n:[
 {t:[["Valve","Lies behind","Heard at"],[["Pulmonary","3rd left costal cartilage","2nd left space"],["Aortic","3rd left space","2nd right space"],["Mitral","4th left cartilage","Apex, 5th left space"],["Tricuspid","4th right space, midline","Lower left sternal edge"]]]},
 {f:"rhd-ie",c:"The heart valves from above"}]]
 ],q:[
-["Which passes through the diaphragm at T10?","Oesophagus with the vagal trunks","Aorta","Inferior vena cava","Thoracic duct","Vena cava T8, oesophagus T10, aorta T12."],
+["Which passes through the diaphragm at T10?","Oesophagus with the vagal trunks","Aorta with the thoracic duct","Inferior vena cava","Thoracic duct","Vena cava T8, oesophagus T10, aorta T12."],
 ["What marks the border between two lung segments during surgery?","Pulmonary vein tributaries","Segmental bronchi","Pulmonary artery branches","Bronchial arteries","Bronchus and artery run in the centre of a segment; veins run between segments."],
 ["A patient lying on his back vomits and inhales. Which part of the lung is most likely affected?","Superior segment of the right lower lobe","Right middle lobe","Lingula","Anterior segment of the left upper lobe","Its bronchus points backwards, so fluid runs in when the patient is supine."],
 ["Which nerve is stretched by a very large left atrium, causing hoarseness?","Left recurrent laryngeal","Right recurrent laryngeal","Left phrenic","Superior laryngeal","This is Ortner syndrome. The right nerve turns at the subclavian artery, above the chest."],
@@ -212,7 +212,7 @@ FULL["coronary"]={n:[
 "Vagus supplies the nodes and atria richly and the ventricles little.",
 "The {inner (subendocardial)} layer is hurt first in ischaemia, as it is squeezed most and is furthest from the arteries."]]
 ],q:[
-["What decides coronary dominance?","Which artery gives the posterior interventricular branch","Which artery is wider","Which artery supplies the SA node","Which artery fills first","About 80 to 85% of people are right dominant."],
+["What decides coronary dominance?","Which artery gives the posterior interventricular branch","Which artery is wider","Which artery gives the branch to the SA node","Which artery fills first","About 80 to 85% of people are right dominant."],
 ["Inferior infarct with low blood pressure, clear lungs and raised neck veins. Which lead gives the answer?","V4R","V1","aVL","V6","This is right ventricular infarction. Avoid nitrates."],
 ["Which papillary muscle ruptures more often after an infarct, and why?","Posteromedial, single blood supply","Anterolateral, single blood supply","Posteromedial, double blood supply","Septal, no blood supply","It depends on the posterior interventricular artery alone."],
 ["The triangle of Koch is bounded by the tendon of Todaro, the septal tricuspid leaflet and what?","Opening of the coronary sinus","Crista terminalis","Fossa ovalis","Opening of the inferior vena cava","The AV node lies at its apex."],

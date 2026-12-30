@@ -33,9 +33,9 @@ q:[
 ["Best conduit for a below-knee bypass","Great saphenous vein","PTFE","Dacron","Radial artery","Vein lasts longest."],
 ["Smoker of 32, toe gangrene, vein clots that move, corkscrew vessels","Buerger disease","Atherosclerosis","Takayasu","Raynaud","Stop tobacco fully."],
 ["Commonest trouble of a popliteal aneurysm","Clot and embolus","Rupture","Infection","Nerve palsy","Repair at 2 cm."],
-["Earliest reliable sign of compartment syndrome","Pain on passive stretch","No pulse","Pallor","Paralysis","The pulse goes late."],
-["Commonest site of block in calf claudication","Superficial femoral artery","Common iliac","Anterior tibial","Profunda","At the adductor canal."],
-["TIA 4 days ago, 85% carotid narrowing on that side, fit","Endarterectomy within 2 weeks","In 3 months","Aspirin only","Warfarin","Gain falls with delay."]
+["Earliest reliable sign of compartment syndrome","Pain on passive stretch","No pulse","Pale and cold toes","Paralysis","The pulse goes late."],
+["Commonest site of block in calf claudication","Superficial femoral artery","Common iliac artery","Anterior tibial","Profunda","At the adductor canal."],
+["TIA 4 days ago, 85% carotid narrowing on that side, fit","Endarterectomy within 2 weeks","Stent or surgery in 3 months","Aspirin only","Warfarin","Gain falls with delay."]
 ]};
 FULL["aorta-sx"]={n:[
 ["Aneurysm: when the wall gives",[
@@ -68,10 +68,10 @@ q:[
 ["Commonest endoleak","Type 2","Type 1","Type 3","Type 4","Back-flow from lumbar vessels."],
 ["Type 1 endoleak on follow-up","Repair now","Watch","Scan yearly","Antiplatelet","Sac is under full pressure."],
 ["Bloody stool 36 h after open aneurysm repair","Sigmoidoscopy","Antibiotics only","Barium","Wait","IMA tied: ischaemic colon."],
-["Vomits blood 6 years after an aortic graft","Aorto-enteric fistula","Ulcer","Varices","Mallory-Weiss","Third part of duodenum."],
+["Vomits blood 6 years after an aortic graft","Aorto-enteric fistula","Ulcer","Oesophageal varices","Mallory-Weiss","Third part of duodenum."],
 ["Strongest risk factor that can be changed","Smoking","Diabetes","Cholesterol","Alcohol","Diabetes is linked to less."],
 ["Dissection with inferior infarct. Vessel hit","Right coronary","Left anterior descending","Circumflex","Left main","So no thrombolysis."],
-["Unstable, dissection likely, cannot go to CT","Transoesophageal echo","MRI","Angiogram","D-dimer","At the bedside."]
+["Unstable, dissection likely, cannot go to CT","Transoesophageal echo","MRI","Catheter angiogram","D-dimer","At the bedside."]
 ]};
 FULL["vein-sx"]={n:[
 ["Varicose veins",[
@@ -97,13 +97,13 @@ FULL["vein-sx"]={n:[
 "Traffic policeman, 54. Ulcer above the medial ankle for 9 years, many ointments, 14 courses of antibiotic. Skin brown, leg like an upturned bottle. Lower edge now heaped and bleeds.",
 {r:[["Site, colour, shape","VENOUS"],["ABI 1.02","Safe to compress"],["Heaped edge, 9 years","BIOPSY from the edge, 3 places: benign this time"],["No fever, no spreading red","No antibiotic; swabs grow colonisers only"],["Duplex: great saphenous reflux 2.1 s, deep veins open","Laser early"],["FOUR-LAYER bandage weekly, leg up, calf work","Half the area in 6 weeks; healed at 15"],["Stockings 30 to 40 mmHg for life","Half return without"],["Dressing type","Hardly matters: the pressure heals"]]}]]],
 q:[
-["Before compression bandage, always do","Ankle-brachial index","D-dimer","Wound swab","CT","Arterial disease makes it harmful."],
+["Before compression bandage, always do","Ankle-brachial index","D-dimer","Swab from the wound","CT","Arterial disease makes it harmful."],
 ["Nerve at risk on stripping below the knee","Saphenous","Sural","Common peroneal","Tibial","Great saphenous vein."],
 ["First choice for great saphenous reflux with symptoms","Endovenous heat","High tie and strip","Stockings","Foam","NICE."],
 ["Varicose veins, Perthes positive. Do not","Strip them","Elevate","Scan","Compress","Deep veins are blocked."],
 ["Ulcer painful, on the toe, better hanging down","Arterial","Venous","Neuropathic","Marjolin","Punched-out."],
 ["DVT at 24 weeks of pregnancy","LMWH","Warfarin","Rivaroxaban","Aspirin","Does not cross."],
-["Heaped edge on a burn scar ulcer. Think","Squamous cell carcinoma","Basal cell","Melanoma","TB","Marjolin."],
+["Heaped edge on a burn scar ulcer. Think","Squamous cell carcinoma","Basal cell carcinoma","Melanoma","TB","Marjolin."],
 ["Left iliac clot in a girl of 22: which vessel presses","Right common iliac artery","Left iliac artery","Aorta","Inferior mesenteric","May-Thurner."],
 ["Triple-positive antiphospholipid with DVT","Warfarin","Rivaroxaban","Aspirin","Apixaban","Direct drugs fail more."],
 ["Cannot pinch the skin of the second toe","Lymphoedema","Heart failure","DVT","Lipoedema","Stemmer sign."]
@@ -129,14 +129,14 @@ FULL["stone-sx"]={n:[
 {r:[["Stone + fever + block","INFECTED OBSTRUCTED KIDNEY"],["Cultures, meropenem or pip-tazo, fluid 30 mL/kg","Within the hour"],["Antibiotic does not enter a blocked kidney","DRAIN within 6 hours"],["Shocked, under 30 min job","NEPHROSTOMY under local, or stent: equal; take what is fastest"],["Pus out: culture it","Often differs from bladder urine"],["No laser today","2 weeks later, sterile urine: scope and laser"],["Gas in the kidney on CT?","Emphysematous: drain; may need removal"],["Stone: struvite","Clear every bit; scan at 6 weeks"]]}]]],
 q:[
 ["Stone not seen on X-ray, seen on CT, urine pH 5","Uric acid","Struvite","Oxalate","Phosphate","Dissolves with citrate."],
-["Fever, chills, blocked kidney with 6 mm stone","Drain now, stone later","Laser now","Shock wave","Tamsulosin","Stent or nephrostomy."],
+["Fever, chills, blocked kidney with 6 mm stone","Drain now, stone later","Laser the stone now, then drain","Shock wave","Tamsulosin","Stent or nephrostomy."],
 ["2.8 cm stone in the renal pelvis","PCNL","Shock wave","Ureteroscopy","Citrate","Over 2 cm."],
 ["First drug for colic with normal kidneys","Diclofenac","Morphine","Hyoscine","Paracetamol","NSAID."],
 ["Shock wave is barred in","Pregnancy","Diabetes","Gout","Age 70","And bleeding disorder."],
 ["Hexagon crystals, stones since 14","Cystinuria","Hyperoxaluria","Gout","Tubular acidosis","COLA."],
-["Best diet advice for calcium oxalate stones","Normal calcium, less salt","No milk","High protein","Spinach","Low calcium raises oxalate."],
-["Scan that proves a true block at the pelvi-ureteric junction","MAG3 with furosemide","DMSA","Plain CT","Ultrasound","Washout curve."],
-["Narrowest part of the ureter","Vesico-ureteric junction","Pelvi-ureteric","Pelvic brim","Mid ureter","Most stones stick there."],
+["Best diet advice for calcium oxalate stones","Normal calcium, less salt","No milk, more spinach","High protein","Spinach","Low calcium raises oxalate."],
+["Scan that proves a true block at the pelvi-ureteric junction","MAG3 with furosemide","DMSA scan at 4 hours","Plain CT","Ultrasound","Washout curve."],
+["Narrowest part of the ureter","Vesico-ureteric junction","Pelvi-ureteric junction","Pelvic brim","Mid ureter","Most stones stick there."],
 ["Column of stone bits in the ureter after shock wave","Steinstrasse","Staghorn","Randall","Nephrocalcinosis","Drain if fever."]
 ]};
 FULL["prostate-sx"]={n:[
@@ -166,8 +166,8 @@ q:[
 ["Gleason 3+3, PSA 5, T1c, age 62","Active surveillance","Prostatectomy now","ADT","Chemo","ProtecT: same deaths at 15 years."],
 ["PSA 9, first test before biopsy","MRI","Bone scan","CT","PSMA PET","Then aim the needle."],
 ["Cord compression, prostate cancer. Avoid giving alone","Leuprolide","Degarelix","Dexamethasone","Radiation","Testosterone flare."],
-["Prostate 130 mL, retention twice. Operation","Holmium laser enucleation","TUIP","Lift clips","TURP in 2 hours","Any size."],
-["Commonest lasting effect of TURP","Backward ejaculation","Impotence","Incontinence","Stricture","Warn before."],
+["Prostate 130 mL, retention twice. Operation","Holmium laser enucleation","Bladder neck incision (TUIP)","Lift clips","TURP in 2 hours","Any size."],
+["Commonest lasting effect of TURP","Backward ejaculation","Loss of erection","Incontinence","Stricture","Warn before."],
 ["Cataract listed: which drug must be told","Tamsulosin","Finasteride","Tadalafil","Mirabegron","Floppy iris."],
 ["Painless full bladder 1.6 L, creatinine 6","Catheter and watch the diuresis","Trial without catheter in 2 days","TURP tomorrow","Tamsulosin only","High-pressure chronic retention."]
 ]};
@@ -195,14 +195,14 @@ FULL["kidca-sx"]={n:[
 {r:[["Painless, comes and goes","Cancer bleeds on and off: the drug did nothing"],["CT urogram: 3.5 cm growth, right wall, right ureter wide","A wide ureter suggests MUSCLE"],["TURBT: high grade, muscle invaded: T2","14 months may have cost the bladder"],["CT chest, creatinine clearance 72, hearing good","Fit for CISPLATIN"],["Gemcitabine + cisplatin + durvalumab x 4","Then operate within 12 weeks"],["Cystectomy, prostate, nodes; NEW BLADDER from ileum or conduit","Needs good kidneys, hands that can pass a catheter"],["Then durvalumab 8 months","NIAGARA"],["Tobacco stopped","Lung, upper tract at risk: scan"]]},
 {x:"Visible blood in the urine over 45 without proven infection needs a cystoscope, even if it has stopped."}]]],
 q:[
-["Small 3 cm solid renal mass, fit. Best","Partial nephrectomy","Radical","Chemo","Radiation","Save nephrons."],
+["Small 3 cm solid renal mass, fit. Best","Partial nephrectomy","Radical nephrectomy","Chemo","Radiation","Save nephrons."],
 ["Kidney mass with fat on CT","Angiomyolipoma","Clear cell","Oncocytoma","Wilms","Tuberous sclerosis."],
 ["Carcinoma in situ of the bladder","BCG into the bladder","TURBT only","Radiation","Mitomycin once","High risk."],
-["Muscle-invasive, cannot take cisplatin. Now before and after surgery","Enfortumab vedotin + pembrolizumab","Carboplatin alone","BCG","Nothing","KEYNOTE-905."],
+["Muscle-invasive, cannot take cisplatin. Now before and after surgery","Enfortumab vedotin + pembrolizumab","Carboplatin and BCG for a year","BCG","Nothing","KEYNOTE-905."],
 ["Biopsy has T1 high grade, no muscle seen. Next","Repeat TURBT","BCG now","Cystectomy","Watch","May be under-staged."],
 ["Liver tests raised, no spread, kidney cancer","Stauffer syndrome","Hepatitis","Budd-Chiari","Stone","Goes after nephrectomy."],
 ["Child, 18 months, ill, lump crosses the middle, calcium","Neuroblastoma","Wilms","Hepatoblastoma","Teratoma","Urine VMA."],
-["Metabolic change in an ileal conduit","High-chloride acidosis","Alkalosis","High K","High Na","Bowel takes up chloride, ammonium."],
+["Metabolic change in an ileal conduit","High-chloride acidosis","Low-chloride alkalosis","High K","High Na","Bowel takes up chloride, ammonium."],
 ["New left varicocele at 61, does not empty lying down","CT kidneys","Reassure","Tie the veins","Semen test","Tumour in the left renal vein."],
 ["Schistosomiasis leads to which bladder cancer","Squamous","Urothelial","Adeno","Small cell","Long irritation."]
 ]};
@@ -230,7 +230,7 @@ FULL["testis-sx"]={n:[
 {r:[["Lower belly pain in every boy","LOOK at the scrotum"],["Right one high, lies across, no cremasteric reflex","TORSION: TWIST 6"],["Ultrasound man is 40 min away","Do NOT wait"],["Consent: may need removal; both will be fixed","Tell him and his parents"],["Turn it outwards as theatre opens: pain eases","Still operate"],["03:35: 540° twist, dusky; warm pack 10 min: pink","Saved: 4 hours"],["Fix BOTH, 3 points, non-dissolving","The other has the same bell clapper"],["Had it been black","Remove: a dead one may harm the other"]]}]]],
 q:[
 ["Boy of 15, sudden pain 3 h, high testis, no reflex","Explore now","Doppler tomorrow","Antibiotic","CT","Time is testis."],
-["At surgery for torsion always","Fix the other side too","Biopsy","Remove","Drain","Bell clapper on both."],
+["At surgery for torsion always","Fix the other side too","Biopsy","Remove the other testis","Drain","Bell clapper on both."],
 ["Hard painless testis, AFP 900","Non-seminoma","Seminoma","Lymphoma","Leydig","Seminoma never makes AFP."],
 ["Route for removing a testis tumour","Inguinal","Scrotal","Perineal","Needle first","Keeps lymph paths clean."],
 ["Left testis tumour spreads first to","Para-aortic nodes","Inguinal","External iliac","Virchow","Follows its artery."],
@@ -267,13 +267,13 @@ FULL["urethra-sx"]={n:[
 q:[
 ["Pelvic fracture, blood at the meatus","Retrograde urethrogram first","Foley now","Cystoscopy","Suprapubic pressure","Do not worsen a tear."],
 ["Urine under Colles fascia does not enter the","Thigh","Scrotum","Penis","Lower belly wall","Fused to fascia lata."],
-["Hit on a full bladder, belly pain, no urine, creatinine up","Intraperitoneal rupture: repair","Catheter 2 weeks","Observe","Nephrostomy","Dome."],
-["Newborn boy: poor stream, both kidneys swollen, keyhole bladder","Posterior urethral valves","Hypospadias","Reflux","Prune belly","Catheter first."],
+["Hit on a full bladder, belly pain, no urine, creatinine up","Intraperitoneal rupture: repair","Catheter 2 weeks","Extraperitoneal leak: catheter","Nephrostomy","Dome."],
+["Newborn boy: poor stream, both kidneys swollen, keyhole bladder","Posterior urethral valves","Hypospadias","Vesico-ureteric reflux","Prune belly","Catheter first."],
 ["Boy with hypospadias; parents ask for circumcision","Refuse until repair","Do now","Do at 5","Only if infected","Foreskin builds the urethra."],
-["Painful erection 7 h, sickle cell, dark blood gas","Aspirate and phenylephrine","Wait","Embolise","Sildenafil","Low flow."],
+["Painful erection 7 h, sickle cell, dark blood gas","Aspirate and phenylephrine","Embolise the pudendal artery","Embolise","Sildenafil","Low flow."],
 ["Snap, pain, swelling during sex","Repair tonight","Ice and rest","Antibiotic","MRI next week","Penile fracture."],
 ["Bulbar stricture 1.2 cm, returned after two internal cuts","Urethroplasty","Third cut","Dilate weekly","Suprapubic for life","Excise and join."],
-["Paraplegic at T4: BP 230, headache, sweats. First","Sit up, unblock the catheter","Labetalol","CT head","Morphine","Autonomic dysreflexia."],
+["Paraplegic at T4: BP 230, headache, sweats. First","Sit up, unblock the catheter","Labetalol drip, lie flat","CT head","Morphine","Autonomic dysreflexia."],
 ["Best graft for a long urethral stricture","Buccal mucosa","Thigh skin","Vein","Ileum","Wet, hairless, tough."]
 ]};
 FULL["newborn-sx"]={n:[
@@ -299,14 +299,14 @@ FULL["newborn-sx"]={n:[
 {r:[["GREEN once is enough","Stay. Call the surgeon"],["Soft flat belly, normal film","Do not exclude volvulus in its first hours"],["UPPER GI contrast now","Bend right of the spine; CORKSCREW"],["Ultrasound","Vein on the LEFT of the artery, WHIRL"],["Fluid 20 mL/kg, tube, cross-match, antibiotics","While theatre opens: 40 minutes"],["LADD: untwist ANTI-clockwise, cut bands, widen the root, appendix out, small gut right, colon left","'Turn back the clock'"],["Bowel dusky: warm, wait; look again at 24 h","Do not cut metres: short gut"],["6 hours later","He might have lost all of it"]]}]]],
 q:[
 ["Green vomiting, day 6, well before. Test","Upper GI contrast","Barium enema first","Endoscopy","Wait","Malrotation."],
-["Vomits milk in jets, 5 weeks, Cl 82. First","Saline with potassium","Ramstedt now","Barium","Atropine","Alkalosis stops breathing after anaesthesia."],
+["Vomits milk in jets, 5 weeks, Cl 82. First","Saline with potassium","Pyloromyotomy at once","Barium","Atropine","Alkalosis stops breathing after anaesthesia."],
 ["Hollow belly, blue, heart sounds on the right. First","Intubate","Mask bag","Chest drain","Surgery","Diaphragmatic hernia."],
 ["Jaundice at 5 weeks, white stool. Surgery best before","60 days","6 months","1 year","120 days","Kasai."],
 ["Double bubble with no gas beyond goes with","Down syndrome","Turner","Edwards","Marfan","Duodenal atresia."],
 ["Bowel out, no sac, right of the cord, mother 19","Gastroschisis","Omphalocele","Exstrophy","Umbilical hernia","Few other faults."],
 ["Meconium in the urine of a boy, no anus","Colostomy","Anoplasty","Dilate","Wait 6 months","High: recto-urethral."],
 ["8 months, crying in bouts, target sign, stable","Air enema","Laparotomy","Antibiotics","Antispasmodic","85% success."],
-["Commonest oesophageal atresia","Blind upper pouch, lower fistula","No fistula","H type","Upper fistula","Gross C."],
+["Commonest oesophageal atresia","Blind upper pouch, lower fistula","No fistula","H type","Upper fistula, blind lower pouch","Gross C."],
 ["Child of 6 with intussusception, returned twice. Seek","Lead point","Rotavirus","Constipation","Worms","Meckel, lymphoma."]
 ]};
 FULL["braintum-sx"]={n:[
@@ -335,11 +335,11 @@ q:[
 ["Ring lesion bright on diffusion, fever","Abscess","Glioblastoma","Metastasis","Lymphoma","Pus holds water still."],
 ["Child, cerebellar cyst with a bright knob, Rosenthal fibres","Pilocytic astrocytoma","Medulloblastoma","Ependymoma","Haemangioblastoma","Cured by surgery."],
 ["Marker for better reply to temozolomide","MGMT promoter methylation","EGFR amplification","p53 loss","Ki-67","Repair enzyme silent."],
-["One-sided deafness, corneal reflex lost","Vestibular schwannoma","Meniere","Otosclerosis","Labyrinthitis","MRI with dye."],
+["One-sided deafness, corneal reflex lost","Vestibular schwannoma","Meniere","Otosclerosis, late stage","Labyrinthitis","MRI with dye."],
 ["Tumour with 1p/19q loss","Oligodendroglioma","Glioblastoma","Meningioma","Ependymoma","Good outlook."],
 ["Suspected primary CNS lymphoma: hold before biopsy","Steroid","Levetiracetam","Mannitol","Contrast","It melts and hides it."],
-["Fever, headache 4 weeks after a VP shunt. Germ","Staphylococcus epidermidis","E. coli","Meningococcus","Pneumococcus","Remove the shunt."],
-["Unsteady, incontinent, forgetful, wide ventricles. Next","Tap 30 to 50 mL and watch the walk","Levodopa","Donepezil","Angiogram","Normal pressure hydrocephalus."],
+["Fever, headache 4 weeks after a VP shunt. Germ","Staphylococcus epidermidis","Streptococcus pneumoniae","Meningococcus","Pneumococcus","Remove the shunt."],
+["Unsteady, incontinent, forgetful, wide ventricles. Next","Tap 30 to 50 mL and watch the walk","Levodopa for three months","Donepezil","Angiogram","Normal pressure hydrocephalus."],
 ["Cannot look up, headache, boy of 14","Pineal germ cell tumour","Craniopharyngioma","Pontine glioma","Optic glioma","AFP, hCG."]
 ]};
 FULL["transpl-sx"]={n:[

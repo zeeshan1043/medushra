@@ -223,7 +223,7 @@ FULL["heartel-ph"]={n:[
 q:[
 ["Where in the heart is conduction slowest?","AV node","Purkinje fibres","Atrial muscle","Bundle of His","It has small cells and few gap junctions. The delay gives time for ventricular filling."],
 ["The upstroke of the SA node action potential is due to","Calcium entry","Fast sodium entry","Potassium exit","Chloride entry","Nodal cells rest too high for fast sodium channels, so L-type calcium channels do the job."],
-["The plateau of the ventricular action potential is kept by","Calcium entry balancing potassium exit","Sodium entry alone","Chloride exit","The Na/K pump","The balance holds the membrane near zero for about 200 ms."],
+["The plateau of the ventricular action potential is kept by","Calcium entry balancing potassium exit","Sodium entry balancing chloride exit","Chloride exit","The Na/K pump","The balance holds the membrane near zero for about 200 ms."],
 ["An ECG has 4 large squares between R waves. The heart rate is","75 a minute","60 a minute","100 a minute","150 a minute","300 divided by 4 is 75."],
 ["A patient on dialysis missed two sessions. The first ECG change expected is","Tall peaked T waves","Prominent U waves","Long QT interval","Delta waves","Raised potassium speeds repolarisation. Wide QRS and sine wave come later."],
 ["Lead I is negative and aVF is positive. What is the axis?","Right axis deviation","Normal axis","Left axis deviation","Extreme axis","The vector points down and to the right."],

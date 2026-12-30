@@ -28,7 +28,7 @@ q:[
 ["Elective hernia, drug-eluting stent 2 months ago","Postpone","Stop both drugs","Bridge with heparin","Go ahead under spinal","Stent clot."],
 ["Non-smoking woman, past sickness, will need opioids: drugs to prevent vomiting","Two or three","None","One","After she vomits","Apfel 4."],
 ["Milky tea counts as","6 hours","2 hours","4 hours","8 hours","Light meal."],
-["Best time for prophylactic cefazolin","Within 60 minutes before the cut","The night before","After the cut","At skin closure","Repeat at 4 h."],
+["Best time for prophylactic cefazolin","Within 60 minutes before the cut","The night before","After the cut","At the end, while the skin is being closed","Repeat at 4 h."],
 ["Child with fever, green phlegm, wheeze; circumcision today","Postpone 2 to 6 weeks","Go ahead","Give steroid and go","Spinal","Irritable airway."]
 ]};
 FULL["machine-as"]={n:[
@@ -59,8 +59,8 @@ q:[
 ["CO2 trace no longer returns to zero","Exhausted soda lime","Leak","Embolism","Bronchospasm","Rebreathing."],
 ["N2O cylinder gauge begins to fall when","The liquid is finished","It is half full","It is opened","Room is cold","Weigh to know."],
 ["Blue cylinder","Nitrous oxide","Oxygen","Air","Helium","3, 5."],
-["Suspected crossed pipeline: do","Open cylinder and disconnect the pipe","Raise the flow","Change the tube","Wait for the engineer","Both steps."],
-["Safest bellows","Standing (ascending)","Hanging","Piston only","None","Leak is seen."],
+["Suspected crossed pipeline: do","Open cylinder and disconnect the pipe","Raise the flow","Change the tube","Raise the oxygen flow and call the engineer","Both steps."],
+["Safest bellows","Standing (ascending)","Hanging (descending) bellows","Piston only","None","Leak is seen."],
 ["Vapour that needs a heated vaporiser","Desflurane","Sevoflurane","Isoflurane","Halothane","Boils at 23 °C."]
 ]};
 FULL["airway-as"]={n:[
@@ -88,13 +88,13 @@ FULL["airway-as"]={n:[
 "Woman of 34, 104 kg, gall bladder. Mallampati 3, neck 42 cm: noted, 'should be OK'. After propofol and rocuronium: grade 4 view. Third try. The registrar asks for a longer blade. SpO2 84. A nurse stands at the door holding a scalpel tray.",
 {r:[["Oxygen, not the tube, keeps her alive","STOP: plan B"],["I-GEL 4: chest rises, CO2 square","SpO2 97 in a minute"],["Stop and think: wake, go on with I-gel, scope through it?","Not urgent: SUGAMMADEX 16 mg/kg, wake"],["Suppose the I-gel had failed, mask failed","Say aloud: 'CANNOT INTUBATE, CANNOT OXYGENATE': SCALPEL"],["Cut across the cricothyroid membrane, bougie, 6.0 tube: 40 seconds","The nurse was ready before the doctors"],["Tell her tomorrow; letter, bracelet: 'difficult airway'","And her family doctor"],["Next week: awake, sitting, sprayed, video + scope","8 minutes, calm"],["What went wrong was at 8 a.m.","Two signs seen, no plan written"]]}]]],
 q:[
-["Surest sign that the tube is in the trachea","Sustained CO2 waveform","Breath sounds","Mist","Chest rise","Six breaths."],
+["Surest sign that the tube is in the trachea","Sustained CO2 waveform","Breath sounds heard on both sides","Mist","Chest rise","Six breaths."],
 ["Only the epiglottis is seen: Cormack-Lehane","3","1","2","4","Use a bougie."],
 ["Tube without cuff for a child of 4","5.0","4.0","6.0","3.5","4/4 + 4."],
 ["Cannot intubate, cannot oxygenate","Scalpel cricothyrotomy","Fourth try","Tracheostomy by a surgeon later","Nasal tube","Plan D."],
 ["Tip of the Macintosh blade sits in","Vallecula","Piriform fossa","Under the epiglottis","Oesophagus","Lifts indirectly."],
 ["Laryngeal mask is not for","Full stomach","Cystoscopy","Day surgery","Difficult airway rescue","No seal against vomit."],
-["Silent chest pull after taking the tube out in a child","Laryngospasm: oxygen with pressure","Asthma","Embolism","Pain","Larson's point, propofol."],
+["Silent chest pull after taking the tube out in a child","Laryngospasm: oxygen with pressure","Asthma attack: salbutamol by inhaler","Embolism","Pain","Larson's point, propofol."],
 ["Longest safe time without breath after preoxygenation is in","Healthy adult","Obese","Pregnant","Infant","About 8 minutes."],
 ["Known impossible airway, stomach full","Awake intubation","Rapid sequence","Gas induction in all","LMA","Keep him breathing."],
 ["Mallampati 4 shows","Hard palate only","Uvula","Pillars","Epiglottis","Likely difficult."]
@@ -126,7 +126,7 @@ q:[
 ["Gas for a mask induction in a child","Sevoflurane","Desflurane","Isoflurane","Nitrous oxide alone","Sweet."],
 ["Relaxant broken down without liver or kidney","Cisatracurium","Vecuronium","Pancuronium","Rocuronium","Hofmann."],
 ["Nitrous oxide is avoided in","Pneumothorax","Asthma","Diabetes","Hypertension","Expands air."],
-["Reversal of deep rocuronium at once","Sugammadex 16 mg/kg","Neostigmine","Atropine","Wait","Wraps the drug."],
+["Reversal of deep rocuronium at once","Sugammadex 16 mg/kg","Neostigmine with glycopyrrolate","Atropine","Wait","Wraps the drug."],
 ["MAC is lowest in","A pregnant woman of 30","Infant of 6 months","Man of 25","Child with fever","About 30% less."],
 ["Induction drug that switches the adrenal off","Etomidate","Propofol","Ketamine","Thiopentone","11-beta hydroxylase."],
 ["Oxygen for 10 minutes at the end prevents","Diffusion hypoxia","Awareness","Shivering","Embolism","N2O floods out."]
@@ -151,15 +151,15 @@ FULL["mh"]={n:[
 "A boy of 6, never ill. Mask with sevoflurane; succinylcholine for a tight jaw, which grew tighter. CO2 38, 52, 71 though you doubled the breaths. Pulse 168. Temperature 37.1. The surgeon asks, 'May I start?'",
 {r:[["CO2 climbs + jaw + pulse; temperature normal","MH. Do not wait for fever"],["'No. Malignant hyperthermia. We stop.'","10.42"],["Sevoflurane off, oxygen 15 L, propofol, bag by hand","-"],["22 kg: 55 mg dantrolene = 3 vials of 20 mg; four people shake","10.49 in. Stock needed: 36 vials: hospital has 12: police van brings 24 from the medical college"],["10.55: CO2 60; K 6.4: calcium; T 38.9: ice","Second dose"],["11.10: CO2 41, jaw soft","-"],["Urine cola: saline; CK 18,000","PICU 36 h; one return at 9 h: dose"],["Aunt 'died of fever' during an appendix operation in 1998","That was the warning, never asked"],["27 relatives given letters","Map on the theatre wall: nearest dantrolene, phone, minutes"]]}]]],
 q:[
-["Earliest sign of malignant hyperthermia","Rising end-tidal CO2","Fever","Dark urine","Low pressure","Despite more ventilation."],
+["Earliest sign of malignant hyperthermia","Rising end-tidal CO2","Rise of temperature above 40 °C","Dark urine","Low pressure","Despite more ventilation."],
 ["Drug of choice","Dantrolene 2.5 mg/kg","Bromocriptine","Verapamil","Paracetamol","Repeat."],
 ["Safe in a person with MH","Nitrous oxide","Sevoflurane","Succinylcholine","Isoflurane","Not a trigger."],
 ["Boy of 5 arrests after succinylcholine. Give","Calcium","Adrenaline only","Dantrolene only","Naloxone","Hyperkalaemia, hidden Duchenne."],
-["Not breathing 50 minutes after one dose of succinylcholine","Abnormal cholinesterase: ventilate","Opioid","Stroke","Neostigmine now","Dibucaine number."],
+["Not breathing 50 minutes after one dose of succinylcholine","Abnormal cholinesterase: ventilate","Opioid","Stroke","Relaxant left over: neostigmine now","Dibucaine number."],
 ["Gene in most families with MH","RYR1","CACNA1A","SCN5A","DMD","Chromosome 19."],
 ["Never combine with dantrolene","Verapamil","Insulin","Saline","Amiodarone","Potassium, arrest."],
 ["Burn patient of day 10: avoid","Succinylcholine","Rocuronium","Ketamine","Fentanyl","Potassium surge."],
-["Muscle ache the day after a short operation","Fasciculation from succinylcholine","MH","Propofol","Infection","Common in the young."],
+["Muscle ache the day after a short operation","Fasciculation from succinylcholine","MH","Propofol","Early infection of the muscle","Common in the young."],
 ["Fade on train of four after many doses of succinylcholine","Phase II block","Phase I","Normal","Recovery","Behaves non-depolarising."]
 ]};
 FULL["neuraxial"]={n:[
@@ -188,7 +188,7 @@ q:[
 ["First thing to fail as a spinal works","Sympathetic tone","Motor power","Touch","Position","Pressure drops."],
 ["Young woman, headache on sitting, 2 days after a spinal; tablets fail","Epidural blood patch","CT and discharge","Morphine","Antibiotic","90%."],
 ["Height for a caesarean","T4","T10","L1","T8","Nipples."],
-["Pressure 70/40, pulse 88 after spinal for caesarean","Phenylephrine and fluid","Atropine","Wait","Frusemide","Ephedrine if slow."],
+["Pressure 70/40, pulse 88 after spinal for caesarean","Phenylephrine and fluid","Atropine and head-up tilt","Wait","Frusemide","Ephedrine if slow."],
 ["Back pain, new leg weakness after a catheter was pulled on heparin","MRI at once","Physiotherapy","Lower the drip","Review tomorrow","Haematoma."],
 ["Wait after enoxaparin 40 mg before a spinal","12 hours","2 hours","24 hours","No wait","Treatment dose 24."],
 ["Absolute bar to spinal","Patient refuses","Aspirin","Diabetes","Old back surgery","Also bad clotting."],

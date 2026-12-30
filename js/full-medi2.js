@@ -28,7 +28,7 @@ q:[
 ["Cavities 5 days after influenza","Staphylococcus aureus","Mycoplasma","Legionella","Klebsiella always","PVL."],
 ["Shortest course now accepted if stable and not severe","3 days","1 day","7 days","10 days","ATS 2025, minimum of 3."],
 ["Alcoholic, thick red sputum, bulging fissure","Klebsiella","Pneumococcus","H. influenzae","Mycoplasma","Upper lobe."],
-["Ventilated 6 days, new shadow, Gram-negative coccobacilli, only colistin sensitive","Acinetobacter baumannii","H. influenzae","E. coli","Moraxella","OXA carbapenemase."],
+["Ventilated 6 days, new shadow, Gram-negative coccobacilli, only colistin sensitive","Acinetobacter baumannii","Haemophilus influenzae","E. coli","Moraxella","OXA carbapenemase."],
 ["Aspiration pneumonia, no abscess. Metronidazole is","Not needed","Always needed","Better than ceftriaxone","Given for 3 weeks","Usual drugs cover enough."]
 ]};
 FULL["pe-med"]={n:[
@@ -65,7 +65,7 @@ q:[
 ["Normal BP with raised lactate in PE is AHA/ACC class","D","A","B","C1","Failure about to come."],
 ["Best anticoagulant in triple-positive antiphospholipid syndrome","Warfarin","Rivaroxaban","Dabigatran","Aspirin","TRAPS: more strokes with rivaroxaban."],
 ["RV free wall still, apex moves","McConnell sign","Hampton hump","Westermark sign","Kussmaul sign","Echo."],
-["Breathless 5 months after PE; V/Q still shows gaps. Best cure","Pulmonary endarterectomy","Longer aspirin","Thrombolysis","Filter","CTEPH."],
+["Breathless 5 months after PE; V/Q still shows gaps. Best cure","Pulmonary endarterectomy","Longer course of aspirin","Thrombolysis","Filter","CTEPH."],
 ["Left leg clots again and again in a woman of 26; iliac vein squeezed","May-Thurner syndrome","Trousseau","Budd-Chiari","Paget-Schroetter","By the right iliac artery."]
 ]};
 FULL["pleura"]={n:[
@@ -95,11 +95,11 @@ q:[
 ["Lymphocytic fluid, ADA 78, straw coloured, man of 24","Tuberculosis","Empyema","Heart failure","RA","Biopsy gives the best yield."],
 ["Which exudate has glucose below 30 most often, with high RF?","Rheumatoid","Lupus","Pancreatitis","Heart failure","Glucose cannot get in."],
 ["Milky fluid with triglyceride 210","Chylothorax","Pseudochylothorax","Empyema","Haemothorax","Thoracic duct."],
-["Shock, silent right chest, trachea to the left, after a line was put in","Needle decompression","Chest X-ray","CT","ECG","Tension: do not wait."],
+["Shock, silent right chest, trachea to the left, after a line was put in","Needle decompression","Urgent chest X-ray","CT","ECG","Tension: do not wait."],
 ["Effusion in heart failure on furosemide meets Light's rule. Check","Albumin gap","ADA","Cytology","Amylase","Over 1.2 g/dL: transudate."],
-["Fluid behind pneumonia: pH 7.1, pockets. Best","Drain, with alteplase and DNase if it stays","Oral antibiotic","Repeat scan in 2 weeks","Diuretic","MIST-2."],
+["Fluid behind pneumonia: pH 7.1, pockets. Best","Drain, with alteplase and DNase if it stays","Change to a second antibiotic by mouth for 2 weeks","Repeat scan in 2 weeks","Diuretic","MIST-2."],
 ["Pain after hard vomiting, crackle in the neck, left effusion with amylase","Oesophageal rupture","Pancreatitis","Lung clot","Infarct","Boerhaave."],
-["After drainage of 3 L in an hour he coughs froth","Re-expansion oedema","Infection","Clot","Bleeding","Stop at 1.5 L."],
+["After drainage of 3 L in an hour he coughs froth","Re-expansion oedema","Infection","New clot in the lung","Bleeding","Stop at 1.5 L."],
 ["Chest drain is placed","Just above a rib","Just below a rib","Through the breast","At the 9th space behind","The nerve and vessels lie under each rib."]
 ]};
 FULL["copd-med"]={n:[
@@ -128,7 +128,7 @@ FULL["copd-med"]={n:[
 {r:[["Too much oxygen","Do not pull it off: SpO2 will crash. Change to Venturi 24 to 28%, aim 88 to 92"],["HCO3 36","He lives with high CO2"],["pH 7.22","BiPAP now: 12/5, go up to 20/5"],["Salbutamol + ipratropium, prednisolone","Antibiotic: pus"],["Gas at 1 hour: pH 7.29, awake","Going well; 4 hours next"],["If pH falls or he sleeps","Tube: ask what he wanted beforehand"],["Before home","Alert card, inhaler technique, quit help, rehab in 4 weeks, home oxygen test after 6 to 8 weeks"]]},
 {x:"BiPAP has no place in: arrest, vomiting, face injury, no airway reflex (except CO2 coma under close watch), pneumothorax without a drain."}]]],
 q:[
-["Which treatment lengthens life in COPD with PaO2 50?","Oxygen over 15 hours a day","Tiotropium","Theophylline","Mucolytic","And stopping smoking."],
+["Which treatment lengthens life in COPD with PaO2 50?","Oxygen over 15 hours a day","Tiotropium twice a day","Theophylline","Mucolytic","And stopping smoking."],
 ["COPD flare: pH 7.27, PaCO2 71, awake. Next","BiPAP","Intubate","15 L oxygen","Aminophylline","Fewer deaths and tubes."],
 ["COPD, two flares last year, eosinophils 420","LABA + LAMA + ICS","ICS alone","LAMA alone","Theophylline","Triple therapy."],
 ["SpO2 target in a flare of COPD","88 to 92%","94 to 98%","100%","80 to 85%","By Venturi mask."],
@@ -136,7 +136,7 @@ q:[
 ["Coughs 400 mL of blood, CT shows bronchiectasis on the left. Lie him","Left side down","Right side down","Sitting only","Flat","Protect the good lung."],
 ["Asthma attack: normal PaCO2 means","Tiring: danger","Getting well","Mild attack","Lab error","It should be low."],
 ["Steroid course for a COPD flare","5 days","14 days with taper","6 weeks","One dose","REDUCE trial."],
-["Man of 38, never smoked, basal emphysema, cirrhosis in his brother","Alpha-1 antitrypsin deficiency","CF","Kartagener","Sarcoid","PiZZ."]
+["Man of 38, never smoked, basal emphysema, cirrhosis in his brother","Alpha-1 antitrypsin deficiency","CF","Primary ciliary dyskinesia","Sarcoid","PiZZ."]
 ]};
 FULL["ards"]={n:[
 ["Two ways to fail",[
@@ -194,16 +194,16 @@ FULL["ild-med"]={n:[
 {r:[["Squeaks + mosaic","Small airways: HYPERSENSITIVITY, commonest ILD in India's registry"],["Ask again","Pigeons on the window ledge, air cooler, feather pillow, mould"],["Precipitating IgG to pigeon","Proves contact, not disease"],["Lavage: lymphocytes 48%","Fits"],["Clean: professional, birds away, or MOVE house","The real treatment"],["Prednisolone 0.5 mg/kg, taper; mycophenolate","Ground glass part"],["FVC falls by 10% in a year","NINTEDANIB"],["Vaccines, TB test, oxygen on walking","And rehab"]]},
 {x:"Clubbing in lung disease: cancer, bronchiectasis, abscess, fibrosis, empyema. Not in plain COPD or asthma: if a man with COPD has clubbing, look for cancer."}]]],
 q:[
-["CT: basal honeycombing in a man of 70, no cause found","Idiopathic pulmonary fibrosis","Sarcoid","Silicosis","NSIP","No biopsy needed."],
-["Treatment now known to harm in IPF","Prednisolone + azathioprine","Nintedanib","Pirfenidone","Oxygen","PANTHER-IPF."],
+["CT: basal honeycombing in a man of 70, no cause found","Idiopathic pulmonary fibrosis","Chronic sarcoidosis stage 4","Silicosis","NSIP","No biopsy needed."],
+["Treatment now known to harm in IPF","Prednisolone + azathioprine","Nintedanib + oxygen at night","Pirfenidone","Oxygen","PANTHER-IPF."],
 ["Red shin lumps, hilar nodes, sore ankles in a woman of 28","Lofgren syndrome","TB always","Lymphoma","Behcet","90% clear without drugs."],
 ["Eggshell calcium in hilar nodes; more TB","Silicosis","Asbestosis","Berylliosis","Siderosis","Stone cutters."],
-["Lung cysts and chylothorax in a woman of 33","Lymphangioleiomyomatosis","Langerhans","Emphysema","PCP","Sirolimus."],
-["Crazy paving, milky lavage","Pulmonary alveolar proteinosis","COP","Sarcoid","Lipoid cancer","Antibody to GM-CSF."],
-["High calcium in sarcoid comes from","Calcitriol made by macrophages","PTHrP","Bone deposits","PTH","1-alpha-hydroxylase."],
+["Lung cysts and chylothorax in a woman of 33","Lymphangioleiomyomatosis","Langerhans cell histiocytosis","Emphysema","PCP","Sirolimus."],
+["Crazy paving, milky lavage","Pulmonary alveolar proteinosis","Cryptogenic organising pneumonia","Sarcoid","Lipoid cancer","Antibody to GM-CSF."],
+["High calcium in sarcoid comes from","Calcitriol made by macrophages","PTH-related protein of tumours","Bone deposits","PTH","1-alpha-hydroxylase."],
 ["AHI 34 with daytime sleep. Best treatment","CPAP","Modafinil alone","Oxygen at night","Sleeping pill","Severe obstructive sleep apnoea."],
 ["Pneumonia treated 3 times, patches move, reversed halo. Give","Prednisolone","Ceftriaxone again","Antifungal","Isoniazid","Cryptogenic organising pneumonia."],
-["Smoker of 25, upper zone cysts, passes 8 L of urine","Langerhans cell histiocytosis","LAM","CF","Sarcoid","Pituitary stalk."]
+["Smoker of 25, upper zone cysts, passes 8 L of urine","Langerhans cell histiocytosis","Lymphangioleiomyomatosis","CF","Sarcoid","Pituitary stalk."]
 ]};
 FULL["tb-med"]={n:[
 ["Faces of lung TB",[
@@ -229,10 +229,10 @@ q:[
 ["Six weeks of fever and weight loss, X-ray: nodules 1 to 2 mm all over both lungs, sputum nil","Miliary TB","Sarcoid only","Silicosis always","Pneumonia","Haematogenous; look at the fundus."],
 ["Smear still positive at 5 months. Name it","Treatment failure","Relapse","Lost to follow-up","Normal","Test resistance."],
 ["Lymph node grows at week 4 of treatment, he feels well","Go on: paradoxical reaction","Stop drugs","Add streptomycin","Change to second line","Immune recovery."],
-["Isoniazid-resistant, rifampicin-sensitive TB. Regimen","Levofloxacin + R + E + Z, 6 months","HRZE as usual","BPaLM","HRE 9 months","Test the quinolone first."],
+["Isoniazid-resistant, rifampicin-sensitive TB. Regimen","Levofloxacin + R + E + Z, 6 months","HRZE as usual for 6 months","BPaLM","HRE 9 months","Test the quinolone first."],
 ["Steroid is clearly useful in TB of the","Meninges","Lymph node","Lung","Pleura","Fewer deaths."],
 ["CSF: 220 lymphocytes, sugar 28, protein 340; sixth nerve palsy","TB meningitis","Viral","Pneumococcal","SAH","Treat before proof."],
-["Child of 3, well, father has smear-positive TB. After ruling out disease","Preventive treatment","BCG again","Nothing","Full HRZE","6H, 3HP (over 2 years) or 3RH."],
+["Child of 3, well, father has smear-positive TB. After ruling out disease","Preventive treatment","BCG again","Nothing","Full four-drug treatment","6H, 3HP (over 2 years) or 3RH."],
 ["Sterile pus cells in urine, small thick bladder","Renal TB","Gonorrhoea","Stone only","Cystitis","Three early morning samples."],
 ["Doughy belly, SAAG 0.8, ADA 62","Peritoneal TB","Cirrhosis","Heart failure","Budd-Chiari","Low gradient."]
 ]};

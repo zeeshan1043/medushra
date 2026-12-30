@@ -20,15 +20,15 @@ FULL["delirium"]={n:[
 "A retired judge of 81, day 3 after hip surgery, pulls his drip and says there are goats in the room. Orders written at midnight: tie hands; haloperidol 5 mg; promethazine 25 mg; catheter.",
 {r:[["Son: 'He argued politics with me yesterday'","SUDDEN: delirium, not dementia"],["Cross out the midnight orders","Each one would worsen it"],["Belly: tense to the navel: bladder 900 mL","One in-out catheter: calmer in 20 min"],["Pain 8 of 10 on turning: only 'as needed' paracetamol","Regular paracetamol + block"],["Night drugs: oxybutynin, zolpidem","Stopped"],["Sodium 127 (thiazide); Hb 7.4; stool none 4 days; hearing aid in the drawer","Five causes, five fixes"],["Son sleeps in the chair, morning paper, sits out at 8","Goats gone by day 5"],["Son is told: 'It may come and go for weeks. He is not mad.'","And a memory check at 3 months"],["He asks what he said. 'You sentenced a goat.'","He laughs"]]}]]],
 q:[
-["Best feature that separates delirium from dementia","Sudden change in attention that fluctuates","Poor memory","Old age","Wandering","Hours to days."],
-["First thing to do for a newly confused old man after surgery","Look for causes: oxygen, bladder, pain, drugs","Haloperidol 5 mg","Tie him","CT for all","Many causes at once."],
+["Best feature that separates delirium from dementia","Sudden change in attention that fluctuates","Slow loss of memory over many years","Old age","Wandering","Hours to days."],
+["First thing to do for a newly confused old man after surgery","Look for causes: oxygen, bladder, pain, drugs","Haloperidol 5 mg and wrist restraints at once","Tie him","CT for all","Many causes at once."],
 ["Drug that commonly causes delirium","Promethazine","Paracetamol","Metformin","Amoxicillin","Anticholinergic."],
 ["Quiet, sleepy, eats little since yesterday. Family says 'not himself'","Hypoactive delirium","Good patient","Depression surely","Normal ageing","Missed half the time."],
 ["Bedside score of 6 on 4AT","Delirium likely","Normal","Mild dementia","Depression","4 or more."],
 ["Sees children in the room, stiff, varies by day","Lewy body dementia","Alzheimer","Vascular","Prion","Avoid haloperidol."],
-["Wet, wobbly, forgetful, large ventricles","Normal pressure hydrocephalus","Alzheimer","Subdural","Parkinson","Tap test, shunt."],
+["Wet, wobbly, forgetful, large ventricles","Normal pressure hydrocephalus","Alzheimer disease, late stage","Subdural","Parkinson","Tap test, shunt."],
 ["Shaking, sees insects on day 3 without alcohol","Lorazepam + thiamine","Haloperidol alone","Quetiapine","Dextrose first","Thiamine before glucose."],
-["Best non-drug step on the ward","Family, glasses, daylight, walking, sleep","Side rails","Single dark room","Mittens","Prevents 40%."],
+["Best non-drug step on the ward","Family, glasses, daylight, walking, sleep","Side rails, mittens and a single dark room","Single dark room","Mittens","Prevents 40%."],
 ["Drug group to avoid in most delirium","Benzodiazepines","Fluids","Oxygen","Analgesics","Except alcohol, fits."]
 ]};
 FULL["nms"]={n:[
@@ -50,14 +50,14 @@ FULL["nms"]={n:[
 "Man, 28, mania, day 4: haloperidol 10 mg injections three times a day, tied in a hot room, drinking little. 39.8 °C, wet with sweat, arms like pipes, pulse 138, BP 170/60 then 100/50, does not speak. The junior writes: 'EPS: trihexyphenidyl; fever: viral'.",
 {r:[["Fever + stiff + clouded + unstable on day 4","NMS"],["Tap ankles: slow, no clonus; gut quiet; pupils mid","Not serotonin"],["Stop haloperidol AND trihexyphenidyl (stops sweat)","Untie"],["CK 28,000; K 5.9; creatinine 2.2; WBC 19; iron low; CSF clean","ICU"],["Ice, fans, saline 6 L, calcium + insulin for K","Urine tea to straw"],["Lorazepam 2 mg x 4; BROMOCRIPTINE by tube; heparin","Day 3: 37.9, elbow bends"],["Mania is still there on day 9: ECT treats BOTH","Six sessions"],["Week 5: lithium; quetiapine low, slow","Card: 'NMS to haloperidol: also no METOCLOPRAMIDE'"],["Ward rule","Rigid + hot = temperature, CK, senior: in 15 minutes"]]}]]],
 q:[
-["Stiff as a pipe, 40 °C, CK 20,000, day 5 of haloperidol","Neuroleptic malignant syndrome","Serotonin syndrome","Meningitis","Dystonia","Stop, cool, fluids."],
+["Stiff as a pipe, 40 °C, CK 20,000, day 5 of haloperidol","Neuroleptic malignant syndrome","Acute dystonia of the whole body","Meningitis","Dystonia","Stop, cool, fluids."],
 ["On sertraline, given tramadol: clonus, wide pupils, loose stools, 8 h","Serotonin syndrome","NMS","Anticholinergic","Cholera","Cyproheptadine."],
 ["Best single sign for serotonin syndrome","Clonus","Fever","Fast pulse","Sweat","Hunter."],
 ["Antibiotic that reacts with SSRIs","Linezolid","Amoxicillin","Doxycycline","Ceftriaxone","Weak MAOI."],
 ["Anti-sickness drug that can cause NMS","Metoclopramide","Ondansetron","Cyclizine","Dexamethasone","Blocks D2."],
-["Parkinson patient: levodopa stopped for surgery, now hot and rigid","Restart dopamine drug: NMS-like","Serotonin syndrome","Sepsis only","Stroke","Never stop suddenly."],
+["Parkinson patient: levodopa stopped for surgery, now hot and rigid","Restart dopamine drug: NMS-like","Serotonin syndrome","Sepsis: antibiotics and paracetamol","Stroke","Never stop suddenly."],
 ["Mute, holds any posture you give him","Lorazepam 1 to 2 mg","Haloperidol","Trihexyphenidyl","Wait","Catatonia."],
-["Earliest safe time to retry an antipsychotic after NMS","2 weeks after recovery","Next day","Never","6 months","Low and slow."],
+["Earliest safe time to retry an antipsychotic after NMS","2 weeks after recovery","The day after the fever falls","Never","6 months","Low and slow."],
 ["Hot, dry, wide pupils, limp, silent belly after antihistamines","Anticholinergic","Serotonin","NMS","MH","No rigidity."],
 ["Gap needed between fluoxetine and an MAOI","5 weeks","2 days","1 week","None","Long half-life."]
 ]};
@@ -86,12 +86,12 @@ q:[
 ["Does asking about suicide raise the risk?","No, it brings relief","Yes","Only in the young","Only in depression","Ask plainly."],
 ["Strongest single risk factor for suicide","A past attempt","Age","Low income","Poor sleep","Also access and plan."],
 ["Most effective step at home","Remove or lock away means","Hide the news","Watch television","Sleeping pills","Restricting access works."],
-["Best contact after leaving hospital","Within 48 to 72 hours","1 month","Only if worse","3 months","First week is the riskiest."],
-["Law in India on a person who has attempted suicide","Presumed under severe stress; not to be punished","One year in jail","Fine","Police custody","MHCA 2017, section 115."],
-["Shouting man in casualty, sweating, unsteady. First","Sugar, oxygen, vital signs with calm talk","Haloperidol","Police","Tie him","Think ill first."],
+["Best contact after leaving hospital","Within 48 to 72 hours","One month later in the clinic","Only if worse","3 months","First week is the riskiest."],
+["Law in India on a person who has attempted suicide","Presumed under severe stress; not to be punished","Up to one year in jail, or a fine, or both","Fine","Police custody","MHCA 2017, section 115."],
+["Shouting man in casualty, sweating, unsteady. First","Sugar, oxygen, vital signs with calm talk","Haloperidol injection and wrist ties","Police","Tie him","Think ill first."],
 ["Indian-tested injection for severe agitation","Haloperidol + promethazine","Olanzapine + lorazepam IM","Diazepam IM","Chlorpromazine IV","Less dystonia."],
-["No-suicide contract is","Of no proven use; write a safety plan","Standard","Legally needed","Better than follow-up","Plan with the person."],
-["Risk score says 'low' in a man with a plan","Act on the plan, not the score","Send home","Repeat in a week","Ignore","Half of deaths were 'low'."],
+["No-suicide contract is","Of no proven use; write a safety plan","Standard","Needed by law before any discharge","Better than follow-up","Plan with the person."],
+["Risk score says 'low' in a man with a plan","Act on the plan, not the score","Send him home with a leaflet","Repeat in a week","Ignore","Half of deaths were 'low'."],
 ["Tele-MANAS number","14416","108","1098","181","Free, day and night."]
 ]};
 FULL["subst-ps"]={n:[
@@ -116,13 +116,13 @@ FULL["subst-ps"]={n:[
 "An orthopaedic surgeon of 45 has used pentazocine from the theatre stock for a year. The night nurse saw him. His junior asks you quietly, 'Should we just warn him?'",
 {r:[["Patients at risk, he at risk (injects alone)","Not a private favour: tell the medical director today, with facts only"],["He is met by two seniors, privately, not in the corridor","'We are worried about you. You are off lists from now. We have a bed.'"],["Right after such a talk risk is highest: never let him go home alone","His brother comes; asked about suicide"],["Skin of thighs hard, ulcers; HIV, B, C: hepatitis C +","Treat: 12 weeks"],["BUPRENORPHINE-naloxone; therapy; peer doctors' group","-"],["Stock: double lock, two signatures","The system fed it too"],["Return at month 6: contract, urine tests, no drug keys, mentor","Doctors do well: 75 to 80% at 5 years"],["His first list back","The junior assists. Nothing is said; the count is signed by two"]]}]]],
 q:[
-["Best lasting treatment of heroin dependence","Buprenorphine or methadone","Detox alone","Haloperidol","Willpower","Halves deaths."],
+["Best lasting treatment of heroin dependence","Buprenorphine or methadone","Detoxification for 7 days","Haloperidol","Willpower","Halves deaths."],
 ["Benzodiazepine for alcohol withdrawal in bad liver disease","Lorazepam","Diazepam","Chlordiazepoxide","Alprazolam","No active metabolites."],
 ["Give before any glucose in a drinker","Thiamine","Folate","Naloxone","Potassium","Wernicke."],
 ["Best single drug to stop smoking","Varenicline","Bupropion","Clonidine","Diazepam","Or two forms of nicotine."],
 ["Drug to avoid in a drinker who also takes tramadol","Naltrexone","Acamprosate","Thiamine","Topiramate","Precipitates withdrawal."],
-["First dose of buprenorphine is given","When withdrawal signs are present","Right after heroin","Asleep","After naltrexone","Else precipitated."],
-["Withdrawal that can kill by fits","Alcohol and benzodiazepine","Heroin","Cannabis","Nicotine","Taper."],
+["First dose of buprenorphine is given","When withdrawal signs are present","Right after the last heroin dose","Asleep","After naltrexone","Else precipitated."],
+["Withdrawal that can kill by fits","Alcohol and benzodiazepine","Heroin and other opioids","Cannabis","Nicotine","Taper."],
 ["'I know it harms me, but it relaxes me.' Stage","Contemplation","Action","Pre-contemplation","Maintenance","Two-sided."],
 ["Man sober 3 days hears abusive voices, fully oriented","Alcoholic hallucinosis","Delirium tremens","Schizophrenia","Korsakoff","Clear mind."],
 ["Stopping smoking raises the level of","Clozapine","Lithium","Valproate","Sertraline","CYP1A2."]
@@ -146,13 +146,13 @@ FULL["child-ps"]={n:[
 "Boy, 7: leaves his seat, loses books, hit a classmate; the school wants him out. Father beats him. He cannot read 'cat' but builds a crane from wire and tells you how it works. He falls asleep in the car; snores.",
 {r:[["Before the label: eyes 6/6, ears 25 dB both, big tonsils, snores, stops","SLEEP APNOEA + glue ear"],["Ferritin 9","Iron"],["Tonsils and adenoids out; 3 months later","Calmer by half; still cannot sit or finish"],["Teacher and parent forms both high; since age 4","ADHD as well"],["Reading 2 years behind, sums and mind bright","DYSLEXIA as well"],["To father, alone: 'He is not bad. Hitting adds fear, and fear adds noise'","He was the same boy; he weeps"],["Parent sessions; METHYLPHENIDATE morning; phonics 4 a week; a job in class: carry the register","-"],["School kept by law (RPwD Act): extra time","-"],["Class 5: slow reader, fast thinker, fixes the fans","The crane is on the principal's desk"]]}]]],
 q:[
-["Child of 2 with no words and no pointing. First two steps","Hearing test and start therapy","Wait till 3","Risperidone","MRI only","Do not wait."],
-["ADHD needs signs in","Two or more settings","School only","Home only","Clinic","Before 12 years."],
+["Child of 2 with no words and no pointing. First two steps","Hearing test and start therapy","Wait until 3 years, then an MRI","Risperidone","MRI only","Do not wait."],
+["ADHD needs signs in","Two or more settings","School only","Home only","The doctor's room only","Before 12 years."],
 ["First-line drug in ADHD at 8","Methylphenidate","Haloperidol","Diazepam","Fluoxetine","Watch growth."],
 ["Best lasting cure for bed-wetting","Alarm","Desmopressin","Imipramine","Punishment","8 to 12 weeks."],
 ["Girl, normal to 12 months, loses hand use, wrings hands","Rett syndrome","Autism only","Cerebral palsy","Deafness","MECP2."],
 ["Bright boy of 9, reads like 6","Dyslexia","Low IQ","ADHD only","Laziness","Phonics."],
-["IQ 60, runs a tea stall with help on accounts","Mild intellectual disability","Moderate","Severe","Borderline","50 to 69."],
+["IQ 60, runs a tea stall with help on accounts","Mild intellectual disability","Moderate","Severe intellectual disability","Borderline","50 to 69."],
 ["Antidepressant with best proof under 18","Fluoxetine","Paroxetine","Amitriptyline","Venlafaxine","Close watch."],
 ["Blinks, sniffs and shouts for 2 years, worse when excited","Tourette","Allergy","Conduct disorder","Chorea","Explain first."],
 ["Belly aches only on school days","Separation anxiety or bullying","Appendix","Worms","Malingering: ignore","Return in steps."]
@@ -178,15 +178,15 @@ FULL["treat-ps"]={n:[
 {r:[["Nihilistic delusion, not eating, dry, sodium 151","Psychotic depression: life at risk in DAYS"],["Fluids, thiamine, heparin, refeeding bloods","Buy time"],["Sit with the son: ask what he has seen; let him speak first","Films: awake, tied, punished"],["'She will be asleep. Her toes may twitch. Some memory of these weeks may blur. Without it I fear we lose her.'","Show the room; a woman who had it talks with him"],["Can she decide? No, today; named person: son; board informed","He signs, hands shaking"],["ECG, echo fair, dentures out; right-sided, brief pulse","Fit 38 s"],["After the 3rd: 'Is there tea?'","He goes out to weep"],["9 in all; nortriptyline + lithium for a year","Relapse half without"],["She lost the memory of a cousin's wedding","'I did not like him.' He now speaks to other sons"]]}]]],
 q:[
 ["Quickest treatment for psychotic depression with refusal of food","ECT","SSRI","CBT","Lithium alone","70 to 90%."],
-["Highest-risk condition for ECT","Raised intracranial pressure","Pregnancy","Pacemaker","Old age","No absolute bar."],
+["Highest-risk condition for ECT","Raised intracranial pressure","Pregnancy","Pacemaker","Old age with a pacemaker","No absolute bar."],
 ["Electrode placing with least memory loss","Right unilateral","Bitemporal","Bifrontal","Left unilateral","Non-dominant."],
 ["ECT without a muscle relaxant in India is","Banned","Allowed in emergencies","Allowed with consent","Preferred","MHCA section 95."],
 ["Therapy built for borderline personality","DBT","Exposure","IPT","Hypnosis","Linehan."],
 ["Therapy that tests 'I always fail' against facts","CBT","Analysis","Supportive","EMDR","Beck."],
 ["Drug whose dose must be halved if valproate is added","Lamotrigine","Lithium","Olanzapine","Sertraline","Rash."],
 ["Test needed in the first month of clozapine besides counts","Troponin and CRP","TSH","Amylase","EEG for all","Myocarditis."],
-["Capacity to decide is judged","For this decision, at this time","Once for life","By diagnosis","By the family","Presumed present."],
-["Pill hidden in a son's tea by his family. Advice","Stop: talk, offer choice, long injection","Continue","Double it","Tell no one","Trust and law."]
+["Capacity to decide is judged","For this decision, at this time","Once, and it holds for life","By diagnosis","By the family","Presumed present."],
+["Pill hidden in a son's tea by his family. Advice","Stop: talk, offer choice, long injection","Continue, as it is for his own good","Double it","Tell no one","Trust and law."]
 ]};
 FULL["learn-ps"]={n:[
 ["Learning by link and by result",[
@@ -211,13 +211,13 @@ FULL["learn-ps"]={n:[
 "A crane driver of 41, unafraid at 60 metres, has diabetes and refuses insulin. At 7 he was held down for injections. He sweats at the smell of spirit. Last month he fainted at a blood test and now avoids the clinic; each missed visit 'feels like relief'.",
 {r:[["Pain + spirit smell, age 7","CLASSICAL: smell now means fear"],["Avoids, feels relief","NEGATIVE reinforcement: keeps the fear alive"],["He FAINTS (other phobias do not)","Blood-injury type: pressure drops"],["Teach APPLIED TENSION: squeeze arms, legs 15 s until the face is warm","Not relaxation"],["Ladder with him: photo, cap, pen without needle, saline on an orange, on you, on himself","He sets the steps"],["Stay on each step until fear halves","EXTINCTION; leaving early feeds it"],["No spirit smell: use a wash","Drop one signal"],["Praise, chart on the fridge; his son gives him a star","POSITIVE reinforcement"],["Session 5: injects himself, 4 mm needle, lying down","'Is that all?'"],["He now sits with a newly diagnosed driver","MODELLING"]]}]]],
 q:[
-["Vomits on seeing the chemotherapy ward","Classical conditioning","Operant","Modelling","Shaping","Ward = conditioned stimulus."],
+["Vomits on seeing the chemotherapy ward","Classical conditioning","Operant","Modelling from others","Shaping","Ward = conditioned stimulus."],
 ["Hand washing lowers dread, so it goes on. This is","Negative reinforcement","Punishment","Positive reinforcement","Extinction","Unpleasant thing removed."],
 ["Reward plan behind gambling","Variable ratio","Fixed ratio","Fixed interval","Continuous","Hardest to extinguish."],
 ["Child of 5 says the taller glass has more water","Pre-operational","Concrete","Formal","Sensorimotor","No conservation."],
-["Relaxation with a ladder of feared scenes","Systematic desensitisation","Flooding","Aversion","Token economy","Wolpe."],
-["Erikson stage of a 15-year-old","Identity against role confusion","Industry","Trust","Intimacy","Teens."],
-["Part of the brain for riding a cycle","Basal ganglia and cerebellum","Hippocampus","Amygdala","Occipital","Procedural."],
+["Relaxation with a ladder of feared scenes","Systematic desensitisation","Flooding with the worst scene","Aversion","Token economy","Wolpe."],
+["Erikson stage of a 15-year-old","Identity against role confusion","Industry","Trust","Intimacy against isolation","Teens."],
+["Part of the brain for riding a cycle","Basal ganglia and cerebellum","Hippocampus and temporal lobe","Amygdala","Occipital","Procedural."],
 ["Mental age 8, real age 10: IQ","80","125","100","70","8/10 x 100."],
 ["Rewarding each step nearer to the goal","Shaping","Chaining","Modelling","Priming","Skinner."],
 ["Best way to beat the forgetting curve","Spaced recall","Re-reading once","Underlining","One long night","Test yourself."]

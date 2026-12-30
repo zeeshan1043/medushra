@@ -27,8 +27,8 @@ q:[
 ["Breast cancer on tamoxifen, flushes. Choose","Venlafaxine","Paroxetine","Oestrogen","Tibolone","Paroxetine blocks CYP2D6."],
 ["Fezolinetant: watch","Liver tests","Kidney","ECG","Platelets","NK3 blocker."],
 ["Main oestrogen after menopause","Oestrone","Oestradiol","Oestriol","Oestetrol","Fat aromatase."],
-["Most eggs are present at","20 weeks in the womb","Birth","Puberty","25 years","6 to 7 million."],
-["Spots of blood at 58, lining 3 mm on scan, once only","Likely atrophy; look again if it returns","Hysterectomy","Chemo","Ignore for ever","4 mm or less: cancer under 1%."],
+["Most eggs are present at","20 weeks in the womb","Birth","The time of the first period","25 years","6 to 7 million."],
+["Spots of blood at 58, lining 3 mm on scan, once only","Likely atrophy; look again if it returns","Hysterectomy with removal of both ovaries now","Chemo","Ignore for ever","4 mm or less: cancer under 1%."],
 ["Ovaries out at 38, no cancer. Give","Hormones to about 50","Nothing","Raloxifene","Alendronate only","Heart, bone, brain."]
 ]};
 FULL["infert-og"]={n:[
@@ -52,14 +52,14 @@ FULL["infert-og"]={n:[
 {r:[["Semen test FIRST, before any scope","No sperm, twice; volume 2.6 mL"],["Ask about the gym","TESTOSTERONE and nandrolone 16 months"],["Testes 9 mL soft; FSH 0.2, LH 0.1, testosterone very high","Brain switched off"],["Not Klinefelter: FSH would be high",""],["STOP shots; low mood will come: warn","hCG 2,000 units x 3 a week ± clomifene or FSH"],["Month 5: 6 million; month 9: 28 million","Most recover in 6 to 12 months (some need 24)"],["She: AMH fine, tubes open","Pregnant at month 11 with no treatment"],["Three years and a scope","For want of a cheap test"]]}]]],
 q:[
 ["Couple, 14 months. First test for him","Semen analysis","FSH","Karyotype","Testis biopsy","Before hers are invasive."],
-["Proof of ovulation","Mid-luteal progesterone","LH strip","Day 3 FSH","AMH","Over 3 ng/mL."],
+["Proof of ovulation","Mid-luteal progesterone","LH strip","Day 3 FSH and oestradiol","AMH","Over 3 ng/mL."],
 ["No sperm, small firm testes, FSH 38, tall","Klinefelter","Blocked vas","Kallmann","Varicocele","47,XXY."],
-["Hydrosalpinx before IVF","Remove or clip the tube","Drain on day 1","Leave","Antibiotic","Fluid poisons the lining."],
+["Hydrosalpinx before IVF","Remove or clip the tube","Drain it on the first day","Leave","Antibiotic","Fluid poisons the lining."],
 ["Day 6 after eggs taken: tense belly, Hct 49, breathless","OHSS","Ectopic","Torsion","Pelvic infection","Heparin, fluid."],
-["Best trigger if 30 follicles","GnRH agonist, freeze all","hCG 10,000","None","Progesterone","OHSS is avoided."],
+["Best trigger if 30 follicles","GnRH agonist, freeze all","hCG 10,000 and fresh transfer","None","Progesterone","OHSS is avoided."],
 ["Bodybuilder, no sperm, LH nil","Stop androgens","Micro-TESE","Donor","Vitamin E","Feedback."],
 ["Most telling factor for IVF success","Woman's age","BMI","Sperm count","Stress","Egg quality."],
-["In India a surrogate may be paid","Only medical cost and insurance","By contract","Any sum","Never even care","Altruistic."],
+["In India a surrogate may be paid","Only medical cost and insurance","A fee fixed by private contract","Any sum","Never even care","Altruistic."],
 ["Lowest normal sperm count (WHO 2021)","16 million per mL","40","60","5","39 million in all."]
 ]};
 FULL["contra-og"]={n:[
@@ -87,12 +87,12 @@ FULL["contra-og"]={n:[
 q:[
 ["Migraine with aura. Never","Combined pill","Copper coil","Implant","Progestin pill","Stroke."],
 ["Best emergency method, day 4","Copper coil","Levonorgestrel","Combined pills","Mifepristone 600","Then goes on for years."],
-["Chhaya is","A SERM, taken twice then once weekly","A combined pill","Copper","An injection","Centchroman."],
+["Chhaya is","A SERM, taken twice then once weekly","A combined pill, one tablet every day","Copper","An injection","Centchroman."],
 ["Slowest return of fertility after","DMPA","Pill","Coil","Condom","7 to 10 months."],
-["Pills lower the risk of","Ovarian and endometrial cancer","Breast","Cervix","Liver","Long after stopping."],
+["Pills lower the risk of","Ovarian and endometrial cancer","Breast and cervical cancer","Cervix","Liver","Long after stopping."],
 ["On rifampicin. Choose","Copper coil or DMPA","Combined pill","Implant","Progestin pill","Liver enzymes."],
 ["Threads not seen, 6 weeks, test negative. Next","Ultrasound","Laparoscopy","Curettage","Fit another","Then X-ray if not in the uterus."],
-["After vasectomy she is safe when","Semen test shows no sperm","At once","1 week","Stitches fall","About 3 months."],
+["After vasectomy she is safe when","Semen test shows no sperm","At once","One week has passed since the operation","Stitches fall","About 3 months."],
 ["Mother feeding a 3-week baby, wants a pill","Progestin only","Combined","Ulipristal daily","None works","Less clot, milk kept."],
 ["Missed two pills in week 3","Go on, skip the gap","Stop 7 days","Double for a week","Start again after a period","Plus condom 7 days."]
 ]};
@@ -118,12 +118,12 @@ FULL["pid-og"]={n:[
 q:[
 ["Fishy, pH 5.2, clue cells","Metronidazole","Fluconazole","Azithromycin","Penicillin","Bacterial vaginosis."],
 ["Partner must be treated in","Trichomoniasis","Candida","Lichen","Atrophy","Also chlamydia, gonorrhoea."],
-["Least needed to treat for PID","Pelvic pain with a tender cervix, uterus or tubes","Fever","Pus on scope","High CRP","Better too many."],
+["Least needed to treat for PID","Pelvic pain with a tender cervix, uterus or tubes","Fever","Pus seen on laparoscopy with fever over 38","High CRP","Better too many."],
 ["PID on coil, day 3, better","Leave the coil","Remove at once","Surgery","Change it","Only if no better."],
 ["Kit for lower belly pain in India","Kit 6 (yellow)","Kit 1","Kit 2","Kit 4","Cefixime, metronidazole, doxycycline."],
 ["First site of genital TB","Fallopian tube","Endometrium","Cervix","Ovary","Ampulla."],
 ["Painless hard sore, clean base","Syphilis","Chancroid","Herpes","LGV","Dark field, serology."],
-["White thin itchy vulva, 60 years","Clobetasol after biopsy if doubtful","Oestrogen only","Antifungal","Surgery","Lichen sclerosus."],
+["White thin itchy vulva, 60 years","Clobetasol after biopsy if doubtful","Oestrogen cream every night for life","Antifungal","Surgery","Lichen sclerosus."],
 ["Tubo-ovarian abscess bursts, BP 80","Surgery now","Change antibiotic","Needle drain","Wait 24 h","Deadly."],
 ["Pregnant, chlamydia","Azithromycin 1 g","Doxycycline","Ofloxacin","Metronidazole","Test of cure at 4 weeks."]
 ]};
@@ -148,10 +148,10 @@ FULL["prolapse-og"]={n:[
 "42, hysterectomy for fibroids 12 days ago. Since yesterday always wet, yet passes urine as before. A pad test says 'stress leak'; told to do exercises. Dull left loin ache.",
 {r:[["Always wet + after pelvic surgery","FISTULA, not stress"],["Passes good amounts too","Other ureter fills the bladder: think URETER"],["Three swabs, blue in bladder: top swab wet, clear","URETEROVAGINAL"],["Phenazopyridine by mouth: top swab orange","Shown"],["CT urogram: left kidney swollen, leak 3 cm above bladder","Where uterine artery was tied"],["Try a STENT: passes in half: leave 6 to 8 weeks","Nephrostomy if not"],["Fails: RE-IMPLANT ureter, psoas hitch","95% cured"],["Tell her clearly what happened","And that loin ache deserved a scan on day 2"]]}]]],
 q:[
-["Main support of the uterus","Uterosacral and cardinal ligaments","Round","Broad","Ovarian","Level 1."],
+["Main support of the uterus","Uterosacral and cardinal ligaments","Round and broad ligaments","Broad","Ovarian","Level 1."],
 ["Vault prolapse, fit, 55. Most lasting","Sacrocolpopexy","Le Fort","Pessary","Front repair","Through the belly, mesh."],
 ["82, heart failure, stage 4, no sex, pessary falls out","Colpocleisis","Sacrocolpopexy","Fothergill","Vaginal hysterectomy","Short, local."],
-["Leaks on cough. First","Pelvic floor training","Sling","Mirabegron","Botox","3 months."],
+["Leaks on cough. First","Pelvic floor training","Sling","Mirabegron tablets","Botox","3 months."],
 ["Drug for urge leak in a woman of 80 with poor memory","Mirabegron","Oxybutynin","Solifenacin","Tolterodine","Watch BP."],
 ["Commonest cause of fistula in rural India","Obstructed labour","Hysterectomy","Cancer","TB","Pressure death."],
 ["Three swabs: top one wet, not blue","Ureterovaginal","Vesicovaginal","Urethral","Stress leak","Second dye by mouth."],
@@ -187,8 +187,8 @@ q:[
 ["HPV E7 blocks","Rb","p53","BRCA","PTEN","E6: p53."],
 ["1B2, 3 cm, fit, no child wanted","Open radical hysterectomy","Keyhole radical","Cone","Simple hysterectomy","LACC trial."],
 ["Drug given weekly with radiation","Cisplatin","5FU","Paclitaxel","Doxorubicin","40 mg per m2."],
-["VIA positive means","Sharp white area at the junction after acetic acid","Yellow after iodine","Red spot","Any discharge","Within 1 minute."],
-["Commonest cause of death","Kidney failure from blocked ureters","Bleeding","Liver spread","Clot","Uraemia."],
+["VIA positive means","Sharp white area at the junction after acetic acid","Yellow colour of the cervix after Lugol's iodine","Red spot","Any discharge","Within 1 minute."],
+["Commonest cause of death","Kidney failure from blocked ureters","Bleeding","Spread to the liver and the lungs","Clot","Uraemia."],
 ["HSIL, colposcope: junction not seen. Do","Cone (or LEEP cone)","Watch","Freeze","Hysterectomy","Canal may hide cancer."]
 ]};
 FULL["endoca-og"]={n:[
@@ -218,9 +218,9 @@ q:[
 ["Thin lady of 74, lining 3 mm, bleeds again. Fear","Serous cancer","Atrophy only","Polyp","Fibroid","Thin lining does not clear type 2."],
 ["Cancer 60% through the wall, grade 1. Stage","1B","1A","2","3A","Half or more."],
 ["Woman of 41, MSH2 lost, uncle colon cancer","Lynch syndrome","BRCA","Cowden","Li-Fraumeni","Colon scope yearly."],
-["Wants a child, grade 1, lining only, 30 years","Progestin with biopsies","Hysterectomy","Radiation","Chemo","60 to 75% reply."],
+["Wants a child, grade 1, lining only, 30 years","Progestin with biopsies","Hysterectomy without ovaries","Radiation","Chemo","60 to 75% reply."],
 ["Hysterectomy route in early disease","Keyhole","Open is a must","Vaginal only","None","Unlike cervix."],
-["Advanced, MMR lost: add to chemotherapy","Dostarlimab or pembrolizumab","Bevacizumab","Olaparib","Trastuzumab","Great gain."],
+["Advanced, MMR lost: add to chemotherapy","Dostarlimab or pembrolizumab","Bevacizumab with olaparib","Olaparib","Trastuzumab","Great gain."],
 ["Commonest gene lost in type 1","PTEN","p53","BRCA1","Rb","Early."]
 ]};
 FULL["ovaryca-og"]={n:[
@@ -246,12 +246,12 @@ FULL["ovaryca-og"]={n:[
 {r:[["24 is young for ovary cancer; fever","TB until shown not"],["Tap: straw, lymphocytes, ADA 78, gap (SAAG) 0.7","TB, or cancer: both low gap"],["AFP, hCG, LDH, inhibin normal","Germ cell out"],["Film: old scar; CBNAAT of fluid: negative","Poor yield: does not clear"],["KEYHOLE LOOK + biopsy, frozen section","White dots all over: granulomas"],["Womb and ovaries stay","Drugs 6 months; CA-125 falls to 20"],["If it had been cancer at 24","Still: one side, save the rest, then plan"],["Never remove what you have not proved","Not on a CA-125"]]}]]],
 q:[
 ["Sudden pain, vomiting, 8 cm dermoid, black ovary at surgery","Untwist and keep","Remove","Biopsy","Close","Most recover."],
-["Girl of 9, breasts, bleeding, solid ovary lump","Granulosa cell tumour","Dermoid","Dysgerminoma","Fibroma","Oestrogen."],
+["Girl of 9, breasts, bleeding, solid ovary lump","Granulosa cell tumour","Mature cystic teratoma","Dysgerminoma","Fibroma","Oestrogen."],
 ["AFP 4,000, 17 years, lump","Yolk sac tumour","Dysgerminoma","Chorio","Serous","Schiller-Duval."],
 ["High-grade serous cancer starts mostly in the","Fallopian tube end","Ovary surface","Peritoneum","Uterus","STIC."],
 ["Ascites, right chest fluid, solid ovary, all goes after surgery","Meigs syndrome","Stage 4 cancer","TB","Heart failure","Fibroma."],
 ["After chemo for stage 3 with BRCA1","Olaparib","Tamoxifen","Letrozole","Watch","Doubles time free."],
-["Woman of 38 with BRCA1, two children","Remove tubes and ovaries","CA-125 yearly","Pill","Scan yearly","35 to 40."],
+["Woman of 38 with BRCA1, two children","Remove tubes and ovaries","CA-125 and scan every year","Pill","Scan yearly","35 to 40."],
 ["Both ovaries, signet cells. Look at the","Stomach","Breast only","Lung","Kidney","Krukenberg."],
 ["Simple 4 cm cyst, 27 years, no pain","Nothing more","Surgery","CA-125","Needle","Physiological."],
 ["Best single guide to survival in advanced disease that surgery controls","No disease left","Nodes taken","Speed","Hot chemo","R0."]

@@ -27,10 +27,10 @@ q:[
 ["Believes his wife has been replaced by a double","Capgras","Fregoli","Othello","Cotard","Misidentification."],
 ["Seeing small animals, clouded, sweating","Organic state","Schizophrenia","Hysteria","OCD","Visual = organic."],
 ["Same answer to three different questions","Perseveration","Echolalia","Verbigeration","Blocking","Frontal, organic."],
-["Smell of burning rubber for a minute, blank stare","Temporal lobe epilepsy","Schizophrenia","Migraine only","Cocaine","Uncinate fit."],
+["Smell of burning rubber for a minute, blank stare","Temporal lobe epilepsy","Schizophrenia","Migraine without headache","Cocaine","Uncinate fit."],
 ["Angry at the boss, shouts at his son","Displacement","Projection","Sublimation","Denial","Safer target."],
 ["Thought that is his own, unwanted and resisted","Obsession","Delusion","Thought insertion","Overvalued idea","OCD."],
-["Young woman, new psychosis, mouth movements, fit","Anti-NMDA encephalitis","Schizophrenia","Mania","Conversion","Look for an ovarian teratoma."],
+["Young woman, new psychosis, mouth movements, fit","Anti-NMDA encephalitis","First-episode schizophrenia","Mania","Conversion","Look for an ovarian teratoma."],
 ["Highest grade of insight","Emotional insight that changes behaviour","Denial","Blames others","Knows he is ill, does nothing","Grade 6."]
 ]};
 FULL["schiz-ps"]={n:[
@@ -59,11 +59,11 @@ FULL["schiz-ps"]={n:[
 {r:[["Quiet year, then voices that comment","Prodrome + 2 months: first episode psychosis"],["Body tests, urine: cannabis +; scan normal","Cannabis can start or stoke it: stop; do not blame all on it"],["Ask him: 'Do the voices tell you to hurt yourself or others?'","'Sometimes, to harm myself. I do not want to.' Sister stays with him; crisis plan; means made safe"],["ARIPIPRAZOLE 5 up to 10 to 15 mg; lorazepam nights, 1 week","Weight 61 kg, sugar, lipids noted"],["Week 3: voices softer; restless legs","AKATHISIA: propranolol: not 'worse illness'"],["Mother: 'Nothing you did caused this. What you do now helps most'","6 family meetings: calm, short sentences"],["College: letter with his consent: a term off, then half load","Not 'leave engineering'"],["Month 9: stopped it alone; voices back","No scolding; he chooses a monthly injection"],["Year 2: degree","The healer was also given a phone number"]]}]]],
 q:[
 ["Voices talk to each other about him and comment on his acts","Schizophrenia","Depression","Mania","Delirium","First rank."],
-["Illness of 3 months with voices and broken speech (DSM-5)","Schizophreniform disorder","Schizophrenia","Brief psychotic","Delusional","1 to 6 months."],
-["Neck twists and eyes roll up 6 hours after haloperidol","Promethazine or benztropine injection","Propranolol","Stop for ever","Diazepam only","Acute dystonia."],
+["Illness of 3 months with voices and broken speech (DSM-5)","Schizophreniform disorder","Schizophrenia","Brief psychotic disorder","Delusional","1 to 6 months."],
+["Neck twists and eyes roll up 6 hours after haloperidol","Promethazine or benztropine injection","Propranolol and a lower dose for a week","Stop for ever","Diazepam only","Acute dystonia."],
 ["Cannot sit still on aripiprazole","Propranolol","More aripiprazole","Trihexyphenidyl first","ECT","Akathisia."],
 ["Two adequate drug trials have failed","Clozapine","Two drugs together","Higher haloperidol","Lithium alone","Resistant illness."],
-["Common deadly effect of clozapine besides low white cells","Bowel obstruction from constipation","Deafness","Hair loss","Rash","Ask at each visit."],
+["Common deadly effect of clozapine besides low white cells","Bowel obstruction from constipation","Deafness from damage to the cochlea","Hair loss","Rash","Ask at each visit."],
 ["Dopamine path behind raised prolactin","Tubero-infundibular","Mesolimbic","Mesocortical","Nigrostriatal","Risperidone."],
 ["Works well at the bank, firmly believes that a film star loves her","Delusional disorder","Schizophrenia","Mania","OCD","De Clerambault."],
 ["Illness with the worst outlook","Slow onset, negative signs, young man","Sudden, after stress, woman","Late, paranoid","With mood signs","Insidious."],
@@ -91,15 +91,15 @@ FULL["mood-ps"]={n:[
 "A shop owner of 34 has slept 2 hours a night for 9 days and 'never felt better'. He sold his scooter, ordered 400 fans, and is quick to anger. A month ago a clinic gave escitalopram for 'low mood since Diwali'.",
 {r:[["9 days + spending + no sleep","MANIA, on an antidepressant: BIPOLAR I"],["Stop escitalopram","-"],["Did anyone ask in October about past highs?","At 22: 'ten days like a god'"],["OLANZAPINE 15 mg + lorazepam nights; quiet room; phone and cards with his brother, by agreement","Kidney, TSH, ECG: LITHIUM 900 mg; level 0.8 on day 6"],["His wife: 'He says he will not take it'","Supported admission, section 89: two examiners; she is his nominated person"],["Week 3: sleeps, ashamed","'Your illness did the shopping, not you.' Fans returned"],["Salt steady; no ibuprofen for his knee: paracetamol","NSAID would push lithium up"],["Warning sign card","'Two nights under 4 hours = call'"],["Advance directive written while well","Next time HE has already chosen"]]}]]],
 q:[
-["Low mood, wakes at 4, no joy, guilt, 5 kg lost over 6 weeks","Melancholic depression","Grief","Dysthymia","Atypical","SSRI + therapy; ask suicide."],
-["Depressed man, once needed 3 hours' sleep for 10 days and overspent","Bipolar: not an antidepressant alone","Add fluoxetine","Dysthymia","OCD","Quetiapine, lithium."],
+["Low mood, wakes at 4, no joy, guilt, 5 kg lost over 6 weeks","Melancholic depression","Normal grief reaction","Dysthymia","Atypical","SSRI + therapy; ask suicide."],
+["Depressed man, once needed 3 hours' sleep for 10 days and overspent","Bipolar: not an antidepressant alone","Depression only: add fluoxetine","Dysthymia","OCD","Quetiapine, lithium."],
 ["Psychotic depression, refuses food. Best","ECT","Counselling","Bupropion","Wait 4 weeks","Fast."],
 ["Drug that lowers suicide in bipolar illness","Lithium","Valproate","Carbamazepine","Lamotrigine","Best proof."],
-["On lithium, given ibuprofen: coarse tremor, vomits, sways","Level now, saline, dialysis if high","Propranolol","Stop food","Metoclopramide only","Toxicity."],
+["On lithium, given ibuprofen: coarse tremor, vomits, sways","Level now, saline, dialysis if high","Propranolol for the tremor, same dose","Stop food","Metoclopramide only","Toxicity."],
 ["Woman of 25, mania: avoid long term","Valproate","Quetiapine","Olanzapine","Lithium absolutely","Fetal harm."],
 ["Weepy on day 4 after birth, sleeps, loves the baby","Reassure: blues","Sertraline","ECT","Admit","Gone in 2 weeks."],
-["Day 8 after birth: confused, says the baby is evil","Admit now, never leave alone with the baby","Blues","SSRI at home","Counsel next week","Postpartum psychosis."],
-["Old man on sertraline: drowsy, sodium 118","SIADH from the SSRI","Stroke","Dementia","Low sugar","Stop, correct slowly."],
+["Day 8 after birth: confused, says the baby is evil","Admit now, never leave alone with the baby","Blues","Start an SSRI at home, review in 2 weeks","Counsel next week","Postpartum psychosis."],
+["Old man on sertraline: drowsy, sodium 118","SIADH from the SSRI","Stroke in the brain stem","Dementia","Low sugar","Stop, correct slowly."],
 ["Least harm to weight and sex","Bupropion","Mirtazapine","Paroxetine","Amitriptyline","Avoid with fits."]
 ]};
 FULL["anx-ps"]={n:[
@@ -125,13 +125,13 @@ FULL["anx-ps"]={n:[
 q:[
 ["Sudden terror that peaks in 10 minutes, fear of the next","Panic disorder","GAD","Phobia","PTSD","SSRI + CBT."],
 ["Treatment of a fear of dogs","Graded exposure","SSRI","Alprazolam","Propranolol daily","Behaviour therapy."],
-["Best therapy in OCD","Exposure and response prevention","Analysis","Relaxation only","Hypnosis","+ high-dose SSRI."],
+["Best therapy in OCD","Exposure and response prevention","Analysis","Relaxation and deep breathing","Hypnosis","+ high-dose SSRI."],
 ["Flashbacks 5 months after an accident","PTSD","Acute stress","Adjustment","Grief","Over 1 month."],
 ["Drug not advised in PTSD","Benzodiazepine","Sertraline","Prazosin","Venlafaxine","Worse outcome."],
 ["Phobia in which people faint","Blood and needle","Height","Snake","Crowd","Applied tension."],
 ["Wants a third nose operation for a flaw no one sees","Body dysmorphic disorder","OCD hand washing","Vanity","Delusional jealousy","No surgery."],
 ["Stage fright before one speech","Propranolol","Diazepam daily","SSRI for a year","Haloperidol","Test it earlier."],
-["Alprazolam for 2 years, stopped yesterday: shaking","Risk of fits: restart and taper with diazepam","Watch","Haloperidol","Propranolol only","Slow taper."],
+["Alprazolam for 2 years, stopped yesterday: shaking","Risk of fits: restart and taper with diazepam","No risk: watch for a week without drugs","Haloperidol","Propranolol only","Slow taper."],
 ["Worry about everything for a year, tense, tired. First test","Thyroid","EEG","CT","Cortisol","Exclude hyperthyroid."]
 ]};
 FULL["soma-ps"]={n:[
@@ -157,11 +157,11 @@ FULL["soma-ps"]={n:[
 "A nurse of 23 cannot move her left leg since her exam results. MRI twice normal. The ward calls her 'drama'. A consultant says loudly, 'Nothing wrong; discharge.' She weeps; her leg is still weak.",
 {r:[["Read the notes: normal reflexes, down-going toes, tone","No upper or lower nerve pattern"],["Ask her to lift the RIGHT leg against you: the left heel presses hard","HOOVER +: positive sign, not 'nothing found'"],["Show HER: 'See? The power is there; the path is blocked'","She stares, then half laughs"],["Name on the paper: FUNCTIONAL WEAKNESS; website; 'common, real, treatable'","-"],["Physio: walk while counting, look ahead","Day 4: a frame; day 12: a stick"],["Alone: exams, and an uncle's visits she will not talk about yet","Door left open; safe number; social worker"],["Depression: sertraline, therapy","-"],["Ward meeting","The word 'drama' is struck out"],["Six weeks: on duty. She looks after a man with 'nothing wrong'","And believes him"]]}]]],
 q:[
-["Weak leg pushes down when the other is raised","Functional weakness (Hoover)","Stroke","Cord lesion","Malingering","Shows intact power."],
+["Weak leg pushes down when the other is raised","Functional weakness (Hoover)","Small stroke in the capsule","Cord lesion","Malingering","Shows intact power."],
 ["Doctor's wife injects herself with insulin to be admitted; no other gain","Factitious disorder","Malingering","Conversion","Somatic symptom","Wants the patient's role."],
 ["'Back pain' that lasts until the insurance is paid","Malingering","Factitious","Conversion","Chronic pain","External gain."],
 ["Shaking for 12 minutes, eyes shut, head side to side, pink","Dissociative seizure","Status epilepticus","Syncope","NMS","Video EEG."],
-["Best plan in somatic symptom disorder","One doctor, regular planned visits","Test each new pain","Discharge","Opioids","Few tests."],
+["Best plan in somatic symptom disorder","One doctor, regular planned visits","A full set of tests for each new pain","Discharge","Opioids","Few tests."],
 ["Swollen parotids, low potassium, normal weight","Bulimia nervosa","Anorexia","Sjogren","Bartter","Vomiting."],
 ["Fluoxetine helps most in","Bulimia nervosa","Anorexia at low weight","ARFID","None","High dose."],
 ["Day 3 of feeding after starvation: weak, breathless, phosphate 0.3","Refeeding syndrome","Sepsis","Embolism","Panic","Replace, slow down."],
@@ -192,7 +192,7 @@ q:[
 ["First treatment of long insomnia","CBT for insomnia","Zolpidem nightly","Alprazolam","Quetiapine","Lasts."],
 ["Knees buckle when she laughs, sleeps in class","Narcolepsy","Epilepsy","Sleep apnoea","Conversion","Orexin loss."],
 ["Urge to move legs at night: first blood test","Ferritin","TSH","Calcium","Vitamin D","Iron helps."],
-["Man of 65 punches in his dreams: later risk","Parkinson, Lewy body disease","Schizophrenia","Epilepsy","Depression","Synuclein."],
+["Man of 65 punches in his dreams: later risk","Parkinson, Lewy body disease","Late-onset schizophrenia","Epilepsy","Depression","Synuclein."],
 ["Sildenafil must not be taken with","Nitrates","Metformin","Aspirin","Statin","Pressure crashes."],
 ["New erection trouble at 48 with normal desire. Also check","Heart and sugar","Prostate only","EEG","Hearing","Early vessel disease."],
 ["Stop-start method is for","Early ejaculation","Erection failure","Vaginismus","Low desire","Semans."],

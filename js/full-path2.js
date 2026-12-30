@@ -67,10 +67,10 @@ q:[
 ["MCV 62, red cell count 6.1 million, Hb 10.8, RDW normal. Most likely","Thalassaemia trait","Iron deficiency","Anaemia of chronic disease","Lead poisoning","Mentzer index is about 10. Check HbA2."],
 ["Low iron, low TIBC, high ferritin suggests","Anaemia of chronic disease","Iron deficiency","Sideroblastic anaemia","Haemochromatosis","Hepcidin locks iron in macrophages."],
 ["The hormone that lowers iron absorption by destroying ferroportin is","Hepcidin","Erythropoietin","Transferrin","Erythroferrone","It is made in the liver and driven by IL-6."],
-["After starting iron the first blood response is","Rise in reticulocytes at 5 to 10 days","Rise in Hb in 2 days","Fall in platelets","Rise in MCV at 1 day","It proves the diagnosis."],
+["After starting iron the first blood response is","Rise in reticulocytes at 5 to 10 days","Rise in haemoglobin within 2 days","Fall in platelets","Rise in MCV at 1 day","It proves the diagnosis."],
 ["A man of 62 has iron deficiency. After iron, the key step is","Endoscopy and colonoscopy","Bone marrow","Haemoglobin electrophoresis","Repeat test in one year","Bleeding from bowel cancer must be excluded."],
 ["Ring sideroblasts hold iron in the","Mitochondria","Lysosome","Nucleus","Golgi","Haem making fails there."],
-["Difficulty swallowing solids, iron lack and a web behind the cricoid is","Plummer-Vinson syndrome","Achalasia","Zenker pouch","Schatzki ring","Iron and dilation; follow for cancer."]
+["Difficulty swallowing solids, iron lack and a web behind the cricoid is","Plummer-Vinson syndrome","Achalasia","Zenker pharyngeal pouch","Schatzki ring","Iron and dilation; follow for cancer."]
 ]};
 FULL["megalo"]={n:[
 ["Why the cells are big",[
@@ -103,9 +103,9 @@ FULL["megalo"]={n:[
 q:[
 ["The earliest change on the blood smear in megaloblastic anaemia is","Hypersegmented neutrophils","Macro-ovalocytes","Howell-Jolly bodies","Low platelets","They may appear before anaemia."],
 ["Most specific antibody in pernicious anaemia is against","Intrinsic factor","Parietal cell","tTG","Mitochondria","Parietal cell antibody is more sensitive but less specific."],
-["A child with short stature, absent thumbs and pancytopenia needs which test?","Chromosome breakage with DEB","Ham test","Osmotic fragility","Sweat chloride","Fanconi anaemia."],
+["A child with short stature, absent thumbs and pancytopenia needs which test?","Chromosome breakage with DEB","Ham test","Osmotic fragility at 24 hours","Sweat chloride","Fanconi anaemia."],
 ["Pancytopenia with a fatty marrow and a normal-sized spleen is","Aplastic anaemia","Kala-azar","Hairy cell leukaemia","Myelofibrosis","A big spleen would argue against it."],
-["A man of 30 with severe aplastic anaemia has a matched sister. Best treatment is","Stem cell transplant","Steroid","ATG only","Androgen","ATG with ciclosporin and eltrombopag is for those with no donor or older age."],
+["A man of 30 with severe aplastic anaemia has a matched sister. Best treatment is","Stem cell transplant","Steroid","ATG with ciclosporin","Androgen","ATG with ciclosporin and eltrombopag is for those with no donor or older age."],
 ["In the first days of B12 treatment watch","Potassium","Calcium","Sodium","Magnesium only","New cells take up potassium."],
 ["Low reticulocytes and giant proerythroblasts in a child with spherocytosis are due to","Parvovirus B19","EBV","CMV","Hepatitis B","It enters by the P antigen of red cell precursors."],
 ["Big round red cells without hypersegmented neutrophils in a drinker mean","Alcohol effect","Folate lack for certain","Pernicious anaemia","Aplastic anaemia","MCV falls after 2 to 4 months without alcohol."]
@@ -140,11 +140,11 @@ FULL["haemolytic"]={n:[
 {t:[["Cell on smear","Think of"],[["Spherocyte","Spherocytosis, warm antibody, burns"],["Schistocyte","TTP, HUS, DIC, valve"],["Bite, blister","G6PD"],["Target","Thalassaemia, HbC, liver, no spleen"],["Tear drop","Myelofibrosis"],["Burr","Kidney failure, pyruvate kinase"],["Spur (acanthocyte)","Liver failure, abetalipoproteinaemia"],["Stomatocyte","Alcohol"],["Rouleaux","Myeloma"]]]}]]],
 q:[
 ["Most sensitive single blood test for haemolysis is a low","Haptoglobin","LDH","Haemoglobin","Ferritin","It binds free haemoglobin and is cleared."],
-["Spherocytes with a negative Coombs test and family history. Best test now is","EMA binding by flow cytometry","Ham test","Hb electrophoresis","G6PD level","It shows loss of band 3 complex."],
+["Spherocytes with a negative Coombs test and family history. Best test now is","EMA binding by flow cytometry","Haemoglobin electrophoresis at two pH levels","Hb electrophoresis","G6PD level","It shows loss of band 3 complex."],
 ["Dark morning urine, low counts and a clot in the liver veins. The mutated gene is","PIGA","JAK2","ANK1","ADAMTS13","PNH; flow cytometry shows loss of CD59."],
 ["Coombs positive for C3 only, blood clumps in the cold, recent Mycoplasma pneumonia. Antibody is","IgM anti-I","IgG anti-Rh","IgG anti-P","IgM anti-A","Cold agglutinin disease."],
 ["Woman of 35: fever, confusion, platelets 12,000, schistocytes, normal PT. Do first","Plasma exchange","Platelet transfusion","Heparin","Antibiotics only","TTP kills in 90% without it."],
-["A child with bloody diarrhoea has low urine, anaemia, and low platelets. Avoid","Antibiotics and loperamide","Fluids","Dialysis","Transfusion","They may raise toxin release."],
+["A child with bloody diarrhoea has low urine, anaemia, and low platelets. Avoid","Antibiotics and loperamide","Fluids","Fluids and careful transfusion","Transfusion","They may raise toxin release."],
 ["MCHC of 37.5 g/dL is typical of","Hereditary spherocytosis","Iron deficiency","Thalassaemia","Megaloblastic anaemia","Cells have lost membrane and are packed. Cold agglutinins raise it falsely."],
 ["Warm antibody haemolysis is first treated with","Prednisolone","Rituximab first always","Splenectomy","Plasma exchange","About 80% respond."],
 ["Before eculizumab the patient needs a vaccine against","Meningococcus","Hepatitis B","Zoster","Influenza only","Blocking C5 removes the defence against Neisseria."]
@@ -178,7 +178,7 @@ FULL["thal-sickle"]={n:[
 "{HbE}: north-east India. HbE/beta thalassaemia may behave like major."]]],
 q:[
 ["In beta thalassaemia red cell precursors die because of","Extra alpha chains","Extra beta chains","Lack of iron","Sickling","They clump and damage the membrane."],
-["Main cause of death in transfused thalassaemia major is","Heart failure from iron","Liver cancer","Infection only","Stroke","Deferiprone is best at clearing heart iron."],
+["Main cause of death in transfused thalassaemia major is","Heart failure from iron","Cancer of the liver","Infection only","Stroke","Deferiprone is best at clearing heart iron."],
 ["Both parents have small red cells and HbA2 of 5%. The risk of a child with thalassaemia major is","25%","50%","100%","12.5%","Both are carriers of a recessive disease. Offer chorionic villus sampling."],
 ["A child with sickle cell disease is pale with Hb 3.5 and reticulocytes 0.2%. This is","Aplastic crisis","Sequestration crisis","Haemolytic crisis","Painful crisis","Parvovirus B19. In sequestration the reticulocytes are high and the spleen is large."],
 ["Hydroxyurea helps sickle cell disease mainly by","Raising HbF","Chelating iron","Raising HbA2","Killing parvovirus","HbF does not enter the sickle fibre."],
@@ -215,7 +215,7 @@ FULL["acute-leuk"]={n:[
 q:[
 ["Auer rods are found in","AML","ALL","CLL","Lymphoma","They are fused granules with myeloperoxidase."],
 ["A woman of 28 has gum bleeding, low fibrinogen, and blasts with many Auer rods. Start at once","All-trans retinoic acid","Cytarabine alone","Heparin","Imatinib","Waiting for the PML-RARA result risks a fatal brain bleed."],
-["Strongest predictor of outcome in childhood ALL is","Minimal residual disease after induction","Sex","Haemoglobin","LDH","It measures how the leukaemia responds."],
+["Strongest predictor of outcome in childhood ALL is","Minimal residual disease after induction","Sex","Haemoglobin level at diagnosis","LDH","It measures how the leukaemia responds."],
 ["Boy of 12 with a chest mass, count 180,000, TdT and CD7 positive blasts. It is","T-ALL","B-ALL","AML M5","Hodgkin lymphoma","The thymus is the source."],
 ["Good outlook in childhood ALL goes with","t(12;21)","t(9;22)","t(4;11)","Hypodiploidy","ETV6-RUNX1; cure over 90%."],
 ["Gum swelling is most typical of AML","M4 and M5","M2","M3","M7","Monocytes move into tissue."],

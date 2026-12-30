@@ -65,7 +65,7 @@ q:[
 ["Praevia with two past caesareans: fear","Placenta accreta","Rupture","Abruption","Vasa praevia","40%."],
 ["Best scan for a low placenta","Transvaginal","Transabdominal","MRI","Doppler only","Safe and exact."],
 ["Waters break, small bleed, baby's heart crashes","Vasa praevia","Praevia","Show","Abruption","Fetal blood."],
-["Surest treatment of placenta percreta","Caesarean hysterectomy, placenta in place","Manual removal","Curettage","Methotrexate alone","Do not pull."],
+["Surest treatment of placenta percreta","Caesarean hysterectomy, placenta in place","Manual removal, then curettage of the bed","Curettage","Methotrexate alone","Do not pull."],
 ["Strongest link with abruption","Hypertension","Diabetes","Twins","Fibroids","Past abruption raises it most of all."],
 ["Low placenta at 20 weeks, no bleeding","Repeat scan at 32 weeks","Bed rest","Caesarean booked","Cerclage","Most move up."],
 ["Blue uterus full of blood at caesarean, now contracting","Leave it","Remove it","Pack","Embolise","Couvelaire."],
@@ -94,7 +94,7 @@ FULL["pregdx-og"]={n:[
 "Woman of 24, sure she is 9 months. Last period 'around Holi', cycles 45 days, no early scan. Height 33 cm, head high. Sent for induction as '41 weeks'.",
 {r:[["45-day cycle","Ovulates near day 31: true age 17 days LESS"],["Seek the earliest proof","Urine test at 5 weeks, first scan, first kick"],["An old slip: crown-rump 24 mm on 20 April = 9 weeks","Gives 37 weeks today"],["Scan today says 36 ± 3 weeks","Fits; late scans cannot date"],["Do not induce","She would have had an early baby"],["Height 33 at 37","Low: check growth and water"],["Plan","Growth scan in 2 to 3 weeks; date fixed in red on the card"]]}]]],
 q:[
-["Most exact date comes from","Crown-rump length at 9 weeks","Femur at 30 weeks","Fundal height","Last period","5 to 7 days."],
+["Most exact date comes from","Crown-rump length at 9 weeks","Femur length at 30 weeks","Fundal height","Last period","5 to 7 days."],
 ["First sure sign on scan that a pregnancy is in the uterus","Yolk sac","Sac","Thick lining","Fluid","A pseudosac has none."],
 ["Normal in pregnancy","pCO2 30","pCO2 40","Creatinine 1.1","Diastolic murmur","Mild alkalosis by breathing."],
 ["Factor that falls","Protein S","Factor 7","Fibrinogen","Factor 8","Clot risk."],
@@ -102,7 +102,7 @@ q:[
 ["Hyperemesis with confusion, eye palsy. Give first","Thiamine","Glucose","Ondansetron","Steroid","Wernicke."],
 ["Last period 1 June, 28-day cycle. Due","8 March","1 March","8 February","15 March","Plus 7 days, plus 9 months."],
 ["hCG peaks at","8 to 10 weeks","4 weeks","20 weeks","36 weeks","Then the placenta takes over."],
-["Hb falls because","Plasma rises more than red cells","Iron is lost","Cells break","Marrow slows","Physiological."],
+["Hb falls because","Plasma rises more than red cells","Iron is lost through the placenta","Cells break","Marrow slows","Physiological."],
 ["BP is lowest at","20 to 24 weeks","8 weeks","36 weeks","Labour","So 'normal' BP may hide hypertension."]
 ]};
 FULL["anc-og"]={n:[
@@ -135,8 +135,8 @@ q:[
 ["Best weeks for the anomaly scan","18 to 20","11 to 13","24 to 26","30","Heart can be seen."],
 ["Hb 8.6, 32 weeks, one month of good iron use, no rise. Next","IV iron and search","Double tablets","Blood","Wait","After checking trait and B12."],
 ["Vaccine never given in pregnancy","MMR","Td","Influenza","Hepatitis B","Live."],
-["Hb 4.8, breathless at rest, 37 weeks","Packed cells slowly with furosemide","IV iron","Oral iron","Erythropoietin","Heart is failing."],
-["Third Leopold (Pawlik) grip finds","The part over the brim","The back","The fundus","The depth","And if it moves."],
+["Hb 4.8, breathless at rest, 37 weeks","Packed cells slowly with furosemide","IV iron in a single large dose","Oral iron","Erythropoietin","Heart is failing."],
+["Third Leopold (Pawlik) grip finds","The part over the brim","The back of the baby","The fundus","The depth","And if it moves."],
 ["Anti-D 300 mcg neutralises whole fetal blood of","30 mL","15 mL","100 mL","5 mL","15 mL of cells."],
 ["Antibody that causes anaemia by shutting the marrow","Anti-Kell","Anti-D","Anti-c","Anti-A","Low bilirubin, bad anaemia."]
 ]};
@@ -169,10 +169,10 @@ q:[
 ["Dip starts with each pain, mirrors it","Early: head pressed","Late: placenta","Variable: cord","Sinusoidal","Harmless."],
 ["Sharp V-shaped dips not tied to pains","Cord pressed","Placenta failing","Head pressed","Fever","Variable."],
 ["Sine-wave trace","Fetal anaemia","Sleep","Cord","Magnesium","Rh, vasa praevia."],
-["Head spared, belly small","Placental insufficiency","Trisomy 18","Rubella","Normal small","Brain sparing."],
+["Head spared, belly small","Placental insufficiency","Trisomy 18 with a small head","Rubella","Normal small","Brain sparing."],
 ["Biophysical score 4 at 36 weeks","Deliver","Repeat in a week","Home","Kick chart","4 or less."],
 ["No fluid from 17 weeks, no kidneys seen: baby dies of","Small lungs","Infection","Heart fault","Bleeding","Potter."],
-["First sign to go when oxygen falls","Heart rate reactivity","Tone","Movement","Breathing","Tone is last."],
+["First sign to go when oxygen falls","Heart rate reactivity","Tone","Movements of the limbs","Breathing","Tone is last."],
 ["Excess fluid + double bubble","Duodenal atresia","Renal agenesis","Valves","Cystic kidney","Cannot swallow."],
 ["Drug that crosses the placenta","Warfarin","Heparin","Insulin","LMWH","So heparin in pregnancy."]
 ]};
@@ -199,7 +199,7 @@ FULL["prenat-og"]={n:[
 q:[
 ["15 weeks: AFP low, oestriol low, hCG high, inhibin high","Down syndrome","Edwards","Open spine","Turner","HI is high."],
 ["All of AFP, oestriol, hCG low","Edwards syndrome","Down","Patau","Normal","18."],
-["NIPT positive. Next","Amniocentesis or villi","Abortion","Repeat NIPT","Nothing","Confirm."],
+["NIPT positive. Next","Amniocentesis or villi","Abortion","Repeat NIPT","Nothing: it is already proof","Confirm."],
 ["Commonest cause of high AFP","Wrong dates","Spina bifida","Twins","Gastroschisis","Scan first."],
 ["Villus sampling at 8 weeks risks","Limb defects","Club foot","Deafness","Cataract","Wait to 10."],
 ["Best screening rate for trisomy 21","Cell-free DNA","Quadruple","Combined","Nuchal alone","Over 99%."],

@@ -29,7 +29,7 @@ FULL["refr-op"]={n:[
 {r:[["Far is poor, near is good, pinhole restores it","Refractive error, most likely myopia"],["Refraction under cyclopentolate","-2.75 in the right, -3.00 in the left"],["Squint test, red reflex, dilated fundus","Normal: no other disease"],["Glasses for full-time use","He sees leaves on trees for the first time"],["The parents ask 'will glasses weaken his eyes?'","No. Not wearing them does the harm"],["Father is a high myope, power will grow","Two hours outdoors daily, breaks from near work, talk about low-dose atropine; measure length and power every 6 months"],["Father's own eyes","Dilated check yearly: lattice, tears"]]}]]],
 q:[
 ["One millimetre increase in the length of the eyeball gives about","3 dioptres of myopia","1 dioptre of myopia","6 dioptres of myopia","3 dioptres of hypermetropia","One mm of curvature gives 6."],
-["Best optical correction in keratoconus of moderate degree","Rigid gas-permeable contact lens","Spherical glasses","Soft lens","Bifocals","Tears fill the irregular surface."],
+["Best optical correction in keratoconus of moderate degree","Rigid gas-permeable contact lens","Spherical glasses for full-time wear","Soft lens","Bifocals","Tears fill the irregular surface."],
 ["Retinoscopy at 1 m: no movement of the reflex means","Myopia of 1 dioptre","Normal eye","Hypermetropia of 1","Astigmatism","Neutral at the working distance."],
 ["Drug of choice for refraction in a child of 3 with a squint","Atropine 1% ointment","Tropicamide","Phenylephrine","Pilocarpine","Full paralysis of focusing."],
 ["Dark raised spot at the macula in high myopia","Fuchs spot","Roth spot","Bitot spot","Elschnig spot","Bleeding from new vessels."],
@@ -68,12 +68,12 @@ q:[
 ["Pus pours from a newborn's eyes on day 3","Gonococcus: ceftriaxone","Chlamydia: drops","Chemical: nothing","Herpes: aciclovir","Can perforate."],
 ["Treatment of chlamydial eye infection in a newborn","Oral macrolide","Tetracycline ointment only","Silver nitrate","Topical steroid","Prevents pneumonia as well."],
 ["Five follicles on the upper lid in a village child","TF","TI","TS","TT","WHO simple grading."],
-["Boy of 9, itching each summer, giant papillae under the upper lid","Vernal conjunctivitis","Trachoma","Adenovirus","Phlycten","Cobblestones."],
-["Operation with the lowest recurrence for pterygium","Excision with conjunctival autograft","Bare sclera","Simple excision","Beta radiation alone","Bare sclera recurs most."],
+["Boy of 9, itching each summer, giant papillae under the upper lid","Vernal conjunctivitis","Follicular trachoma","Adenovirus","Phlycten","Cobblestones."],
+["Operation with the lowest recurrence for pterygium","Excision with conjunctival autograft","Bare sclera excision with cautery","Simple excision","Beta radiation alone","Bare sclera recurs most."],
 ["Organism that can pass through an intact corneal surface","Gonococcus","Staphylococcus aureus","Pseudomonas","Candida","Also diphtheria, haemophilus aegyptius, listeria."],
-["Grade X3B in vitamin A deficiency","Keratomalacia of a third or more","Bitot spot","Night blindness","Scar","Give vitamin A today."],
+["Grade X3B in vitamin A deficiency","Keratomalacia of a third or more","Bitot spot with night blindness","Night blindness","Scar","Give vitamin A today."],
 ["Pits at the limbus are typical of","Trachoma","Vernal","Leprosy","Syphilis","Herbert pits."],
-["Swollen node in front of the ear with watery red eye","Viral conjunctivitis","Allergy","Dry eye","Glaucoma","Adenovirus."]
+["Swollen node in front of the ear with watery red eye","Viral conjunctivitis","Allergic conjunctivitis","Dry eye","Glaucoma","Adenovirus."]
 ]};
 FULL["cornea-op"]={n:[
 ["Layers, and why it is clear",[
@@ -105,11 +105,11 @@ q:[
 ["Branching ulcer with knobs. Contraindicated","Topical steroid","Aciclovir","Lubricant","Atropine","Becomes geographic."],
 ["Layer that keeps the cornea dehydrated","Endothelium","Bowman","Epithelium","Descemet","Pump."],
 ["Congo red positive deposits in the cornea","Lattice dystrophy","Granular","Macular","Fuchs","Amyloid."],
-["Treatment that stops keratoconus from progressing","Collagen cross-linking","Glasses","LASIK","Atropine","Riboflavin + UV-A."],
+["Treatment that stops keratoconus from progressing","Collagen cross-linking","New glasses every six months","LASIK","Atropine","Riboflavin + UV-A."],
 ["Blister on the tip of the nose with forehead rash","The eye is likely to be involved","The ear is","Face palsy will follow","No meaning","Nasociliary nerve."],
 ["Endothelial failure with a healthy stroma. Best graft","DMEK or DSEK","Penetrating","DALK","Limbal","Replace only what failed."],
 ["Eyes for donation should be removed within","6 hours of death","24 hours","1 hour","72 hours","Then stored."],
-["Vision worse on waking, guttata in the cornea","Fuchs endothelial dystrophy","Keratoconus","Dry eye","Arcus","Lids shut at night, less drying."]
+["Vision worse on waking, guttata in the cornea","Fuchs endothelial dystrophy","Meibomian dry eye","Dry eye","Arcus","Lids shut at night, less drying."]
 ]};
 FULL["lens-op"]={n:[
 ["The lens",[
@@ -136,15 +136,15 @@ FULL["lens-op"]={n:[
 "Man, 66, had cataract surgery 4 days ago in a camp. He saw well on day 1. Since last night: throbbing pain, sight falling to counting fingers, red, 1.5 mm of pus in the front chamber, no view of the fundus.",
 {r:[["Pain and falling sight after an eye operation","ENDOPHTHALMITIS until proved otherwise. Not 'normal redness'"],["B-scan: vitreous full of echoes, retina flat","Confirm fast; do not wait for tests"],["Vitreous tap for culture + VANCOMYCIN 1 mg + CEFTAZIDIME 2.25 mg into the eye","Within the hour, at the nearest centre"],["Vision is better than light perception","Injection equals vitrectomy in the old trial; many now operate early"],["Drops hourly, atropine; steroid after 24 h if not fungal",""],["Day 3 no better","Vitrectomy, inject again by culture"],["Call the camp: trace ALL who had surgery that day","A cluster means a shared source: fluid, tubing, theatre: stop and report"],["At 6 weeks: 6/24","Pain on day 4 must be on every discharge card"]]}]]],
 q:[
-["Cataract that hampers most in bright light","Posterior subcapsular","Cortical","Nuclear","Blue dot","Small pupil, central plaque."],
+["Cataract that hampers most in bright light","Posterior subcapsular","Anterior cortical spokes","Nuclear","Blue dot","Small pupil, central plaque."],
 ["Near vision improves without glasses at 65","Nuclear sclerosis","Cortical cataract","Presbyopia cured","Diabetes only","Index myopia."],
-["Commonest late complication of cataract surgery","Posterior capsule opacity","Detachment","Endophthalmitis","Glaucoma","YAG laser."],
-["Best proven step to prevent endophthalmitis","Povidone iodine in the conjunctival sac","Oral antibiotic","Cutting lashes","Steroid","5% for 3 minutes."],
+["Commonest late complication of cataract surgery","Posterior capsule opacity","Detachment of the retina","Endophthalmitis","Glaucoma","YAG laser."],
+["Best proven step to prevent endophthalmitis","Povidone iodine in the conjunctival sac","Oral antibiotic for five days before","Cutting lashes","Steroid","5% for 3 minutes."],
 ["Dense cataract in one eye of a newborn: operate by","6 weeks","6 months","1 year","5 years","Lazy eye."],
 ["Lens moved up and out in a tall man","Marfan syndrome","Homocystinuria","Trauma","Weill-Marchesani","Down and in is homocystinuria."],
 ["Christmas tree cataract","Myotonic dystrophy","Wilson","Diabetes","Galactosaemia","Coloured needles."],
 ["Drug that causes floppy iris in surgery","Tamsulosin","Atenolol","Metformin","Aspirin","Tell the surgeon."],
-["Milky lens with a brown nucleus sunk below","Morgagnian cataract","Rosette","Nuclear","Pearly","Hypermature."],
+["Milky lens with a brown nucleus sunk below","Morgagnian cataract","Rosette","Nuclear","Pearly congenital cataract","Hypermature."],
 ["Sudden pain, hypopyon on day 4 after surgery. Antibiotics go","Into the vitreous","By mouth","Drops only","By vein only","Vancomycin + ceftazidime."]
 ]};
 FULL["glaucoma"]={n:[
@@ -177,7 +177,7 @@ q:[
 ["Other eye after acute angle closure","Laser iridotomy","Observe","Trabeculectomy","Timolol for life","Half close in 5 years."],
 ["Earliest useful sign on the disc","Thin inferior rim","Pallor of the whole disc","Swelling","New vessels","ISNT rule."],
 ["Baby of 5 months, watering, big hazy corneas","Congenital glaucoma: goniotomy","Blocked duct: massage","Conjunctivitis","Megalocornea","Do not miss it."],
-["High pressure with new vessels on the iris in a diabetic","Anti-VEGF and pan-retinal laser","Iridotomy","Pilocarpine","Atropine only","Ischaemic retina."],
+["High pressure with new vessels on the iris in a diabetic","Anti-VEGF and pan-retinal laser","Laser iridotomy in both eyes","Pilocarpine","Atropine only","Ischaemic retina."],
 ["Pilocarpine fails at a pressure of 60 because","The iris sphincter is ischaemic","It is not absorbed","The pupil is small","Receptors are absent","Lower first."],
 ["A thin cornea makes the measured pressure","Falsely low","Falsely high","Unchanged","Unreadable","Under-treats."]
 ]};
@@ -204,12 +204,12 @@ FULL["uvea-op"]={n:[
 {r:[["Few joints, girl, under 7, ANA positive","The HIGHEST risk of silent uveitis"],["Slit lamp: cells 2+, early synechiae on the left, a fine white band on the cornea","She never said it hurt: children may not"],["Steroid drops hourly, cyclopentolate at night","See in 1 week"],["Cannot come off drops by 3 months","METHOTREXATE weekly + folic acid; then ADALIMUMAB (trial proven)"],["Pressure 27","Steroid response: fewer drops, sooner methotrexate"],["Knee is well at age 7","The eyes still need checks: joint and eye do not run together"],["Vision 6/9 both","Found by a rule, not by a symptom"]]}]]],
 q:[
 ["Commonest cause of posterior uveitis","Toxoplasmosis","CMV","Sarcoid","Syphilis","Active patch by an old scar."],
-["Child with one swollen knee, ANA positive: eye check is needed","Every 3 months though the eyes are white","Only if red","Once","At 12 years","Silent uveitis."],
-["Purpose of atropine in iritis","Prevents and breaks synechiae, relieves spasm","Kills germs","Lowers pressure","Shrinks vessels only","Comfort and form."],
+["Child with one swollen knee, ANA positive: eye check is needed","Every 3 months though the eyes are white","Only when the eye becomes red or sore","Once","At 12 years","Silent uveitis."],
+["Purpose of atropine in iritis","Prevents and breaks synechiae, relieves spasm","Kills germs","Lowers pressure by opening the drain","Shrinks vessels only","Comfort and form."],
 ["Red eye blanches with phenylephrine","Episcleritis","Scleritis","Iritis","Glaucoma","Superficial vessels."],
-["Pizza-pie fundus, CD4 30","CMV: valganciclovir","Toxoplasma","Candida","TB","Start HIV drugs with timing."],
+["Pizza-pie fundus, CD4 30","CMV: valganciclovir","Toxoplasma: cotrimoxazole","Candida","TB","Start HIV drugs with timing."],
 ["Weeks after a penetrating injury the other eye becomes inflamed","Sympathetic ophthalmia","Endophthalmitis","Behcet","VKH","T cells against uveal antigen."],
-["Headache, tinnitus, both retinas detached, later white eyelashes","Vogt-Koyanagi-Harada","Sarcoid","Behcet","Lupus","Against melanocytes."],
+["Headache, tinnitus, both retinas detached, later white eyelashes","Vogt-Koyanagi-Harada","Sarcoid","Behcet disease of the eye","Lupus","Against melanocytes."],
 ["Mutton-fat deposits mean","Granulomatous uveitis","Glaucoma","HLA-B27 disease","Fungal ulcer","TB, sarcoid, syphilis, VKH."],
 ["Blind, painful, pus-filled eye with orbital swelling. Operation","Evisceration","Enucleation","Exenteration","Vitrectomy","Contents only."],
 ["Uveitis with positive syphilis serology is treated as","Neurosyphilis","Early syphilis, one dose","Steroid alone","Doxycycline 7 days","Penicillin IV 14 days."]
@@ -239,7 +239,7 @@ FULL["retina-op"]={n:[
 {r:[["Sees 6/6 for years","Diabetic eye disease is silent till late: a normal chart proves nothing"],["Fundus right: bleeds in 4 quadrants, beading in 2","SEVERE non-proliferative"],["Left: new vessels on the disc, small vitreous bleed","PROLIFERATIVE, high risk"],["Why now?","Fast sugar control can worsen it for a while: it is still right to control"],["Left: anti-VEGF and pan-retinal laser over 2 weeks","Warn: field and night sight fall a little"],["Right: he misses visits","Laser here too"],["OCT macula: dry","Good"],["Kidney: albumin 420 mg/g; BP 158/94","Eye and kidney go together: ACE inhibitor, SGLT2 inhibitor"],["Before the next strict plan","Look at the eyes FIRST"]]}]]],
 q:[
 ["First visible sign of diabetic retinopathy","Microaneurysm","Cotton wool spot","New vessels","Hard exudate","Pericyte loss."],
-["Sudden painless loss, pale retina, red spot at the fovea","Central retinal artery occlusion","Vein occlusion","Detachment","Vitreous bleed","A stroke of the eye."],
+["Sudden painless loss, pale retina, red spot at the fovea","Central retinal artery occlusion","Central retinal vein occlusion","Detachment","Vitreous bleed","A stroke of the eye."],
 ["First eye check in type 2 diabetes","At diagnosis","After 5 years","After 10","When sight falls","Already years old."],
 ["Flashes, floaters, a curtain from below","Retinal detachment","Migraine","Cataract","Optic neuritis","Same day."],
 ["Straight lines look bent, new blood at the macula, aged 72","Anti-VEGF injections","Laser to the whole retina","Vitamins only","Cataract surgery","Wet macular degeneration."],

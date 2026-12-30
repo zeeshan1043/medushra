@@ -102,7 +102,7 @@ FULL["glycolysis"]={n:[
 q:[
 ["The rate-limiting enzyme of glycolysis is","Phosphofructokinase-1","Hexokinase","Pyruvate kinase","Aldolase","It is the first step that commits sugar to glycolysis."],
 ["Fluoride in a blood glucose tube blocks","Enolase","Hexokinase","Pyruvate kinase","Phosphofructokinase-1","It stops blood cells from using up the glucose before the test."],
-["The strongest activator of liver PFK-1 is","Fructose 2,6-bisphosphate","ATP","Citrate","Glucagon","Its level rises with insulin."],
+["The strongest activator of liver PFK-1 is","Fructose 2,6-bisphosphate","Citrate with ATP","Citrate","Glucagon","Its level rises with insulin."],
 ["Net ATP from one glucose by glycolysis without oxygen is","2","4","7","1","4 are made, 2 are spent."],
 ["A boy given primaquine passes dark urine and has Heinz bodies. His red cells lack","NADPH to renew glutathione","ATP from pyruvate kinase","2,3-BPG","Spectrin","G6PD lack leaves haemoglobin open to oxidation."],
 ["A baby becomes jaundiced on milk, with cataract and E. coli sepsis. The missing enzyme is","GALT","Galactokinase","Aldolase B","Lactase","Stop breast milk and use lactose-free (soy) feeds."],
@@ -183,7 +183,7 @@ q:[
 ["Which cannot be a source of new glucose?","Palmitic acid","Lactate","Glycerol","Alanine","Even-chain fatty acids give only acetyl-CoA."],
 ["Alcohol after a day without food lowers glucose because it","Raises NADH, so pyruvate becomes lactate","Raises insulin","Blocks glycogen phosphorylase","Stops glucose uptake by the gut","Oxaloacetate is also turned to malate, so the raw material is missing."],
 ["Glycogen phosphorylase needs which vitamin?","B6","B1","B12","Biotin","Most of the body's pyridoxal phosphate is bound to it in muscle."],
-["Which tissue needs insulin to take up glucose?","Skeletal muscle at rest","Brain","Red cell","Liver","GLUT4 is moved by insulin. Exercise moves it as well."],
+["Which tissue needs insulin to take up glucose?","Skeletal muscle at rest","Brain cells while fasting","Red cell","Liver","GLUT4 is moved by insulin. Exercise moves it as well."],
 ["HbA1c reads falsely low in","Haemolytic anaemia","Iron deficiency","Splenectomy","Chronic kidney disease on no treatment","Red cells live for less time, so less glucose is attached."]
 ]};
 FULL["gsd"]={n:[
@@ -216,7 +216,7 @@ q:[
 ["Second wind in exercise is typical of","McArdle disease","Tarui disease","CPT II lack","Myasthenia gravis","Blood glucose and fatty acids step in after about ten minutes. In Tarui glucose does not help."],
 ["Which feature separates type Ib from Ia?","Low neutrophils","High uric acid","Big liver","Low glucose","The transporter is also needed by neutrophils, so infections and bowel ulcers occur."],
 ["Uncooked cornstarch is used in type I disease as it","Releases glucose slowly","Contains no glucose","Blocks lactate","Replaces the enzyme","One dose keeps glucose up for hours, also at night."],
-["Which has a small liver with ketotic low glucose?","Glycogen synthase lack","Von Gierke","Cori","Andersen","There is no glycogen to store."],
+["Which has a small liver with ketotic low glucose?","Glycogen synthase lack","Von Gierke disease","Cori","Andersen","There is no glycogen to store."],
 ["In the forearm exercise test of McArdle disease","Lactate stays flat and ammonia rises","Both rise","Lactate rises and ammonia is flat","Both stay flat","Without phosphorylase there is no fuel for lactate. Flat ammonia suggests AMP deaminase lack or poor effort."],
 ["Liver cirrhosis in infancy with abnormal long-branched glycogen is due to lack of","Branching enzyme","Debranching enzyme","Liver phosphorylase","Glucose 6-phosphatase","Andersen disease. The glycogen looks like amylopectin and is scarring."]
 ]};
@@ -250,7 +250,7 @@ q:[
 ["A 1-year-old with gastroenteritis has a fit. Glucose is 30, ketones nearly absent. Most likely","MCAD deficiency","Von Gierke disease","Ketotic hypoglycaemia","Growth hormone lack","Fat cannot be burnt, so ketones do not appear. Avoid fasting."],
 ["Methylmalonic acid is high in lack of","Vitamin B12","Folate","Biotin","Vitamin B6","Methylmalonyl-CoA mutase needs B12, which tells it apart from folate lack."],
 ["Which tissue makes ketones but cannot use them?","Liver","Heart","Brain","Skeletal muscle","It lacks thiophorase."],
-["The routine urine ketone strip does not find","Beta-hydroxybutyrate","Acetoacetate","Acetone","All ketones","It is the main ketone in ketoacidosis, so blood beta-hydroxybutyrate is a better test."],
+["The routine urine ketone strip does not find","Beta-hydroxybutyrate","Acetoacetate and acetone","Acetone","All ketones","It is the main ketone in ketoacidosis, so blood beta-hydroxybutyrate is a better test."],
 ["Very long chain fatty acids pile up because of a fault in the","Peroxisome","Lysosome","Mitochondria","Golgi","Zellweger syndrome and adrenoleukodystrophy."],
 ["Hormone-sensitive lipase is switched off by","Insulin","Glucagon","Adrenaline","ACTH","This is why ketoacidosis needs insulin, not only fluid."],
 ["Which keeps the ductus arteriosus open?","PGE1 or PGE2","Thromboxane A2","Leukotriene D4","Indometacin","Alprostadil is given in duct-dependent heart disease. Indometacin closes the duct."]

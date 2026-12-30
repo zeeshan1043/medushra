@@ -108,7 +108,7 @@ FULL["design-cm"]={n:[
 q:[
 ["Best design for a rare disease","Case-control","Cohort","Cross-sectional","RCT","Starts from cases."],
 ["Incidence can be found from a","Cohort study","Case-control study","Cross-sectional survey","Case series","Follows healthy people."],
-["The must among Bradford Hill's points","Temporal association","Strength","Specificity","Coherence","Cause before effect."],
+["The must among Bradford Hill's points","Temporal association","Strength","Specificity of effect","Coherence","Cause before effect."],
 ["Controls unknown confounders","Randomisation","Matching","Stratification","Regression","Equal by chance."],
 ["80 of 200 on placebo and 60 of 200 on drug die. NNT","10","4","20","100","40% - 30% = 10%."],
 ["Hospital controls who differ in chance of admission","Berkson bias","Recall bias","Lead time bias","Neyman bias","Admission rate bias."],
@@ -230,7 +230,7 @@ q:[
 ["Time gained by finding disease before signs","Lead time","Serial interval","Incubation","Generation time","Not all gain is life."],
 ["Point nearest perfect on an ROC curve","Top left corner","Bottom right","Middle","Top right","Sens 1, 1 - spec 0."],
 ["Always reads 5 mmHg too high, steadily","Reliable, not valid","Valid, not reliable","Both","Neither","Systematic error."],
-["Checking BP of every patient who comes for any reason","Opportunistic screening","Mass screening","Multiphasic","Diagnostic","Case finding."]
+["Checking BP of every patient who comes for any reason","Opportunistic screening","Mass screening","Multiphasic screening","Diagnostic","Case finding."]
 ]};
 FULL["inc-prev"]={n:[
 ["Rate, ratio, proportion",[
@@ -264,7 +264,7 @@ q:[
 ["Prevalence 6%, incidence 2% a year, steady. Mean duration","3 years","12 years","1/3 year","4 years","P = I x D."],
 ["Best to show the effect of a prevention drive","Incidence","Prevalence","Case fatality","Crude death rate","New cases."],
 ["Drug lengthens life without cure. Prevalence","Rises","Falls","Same","Zero","The drain narrows."],
-["40 of 1,000 at risk fall ill in 500 person-years. Incidence density","80 per 1,000 person-years","40 per 1,000","20 per 1,000","8 per 1,000","40/500."],
+["40 of 1,000 at risk fall ill in 500 person-years. Incidence density","80 per 1,000 person-years","40 per 1,000 person-years","20 per 1,000","8 per 1,000","40/500."],
 ["Killing power of a disease","Case fatality rate","Cause-specific death rate","Proportional mortality","Incidence","Deaths per 100 cases."],
 ["Fair comparison of two towns with different ages","Age-standardised death rates","Crude rates","Case fatality","Proportional mortality","Remove age."],
 ["Observed 60 deaths, expected 40. SMR","150","67","120","24","60/40 x 100."],
@@ -300,11 +300,11 @@ q:[
 ["Site and way for BCG","Left upper arm, in the skin","Right arm, under the skin","Left thigh, IM","Right arm, in the skin","0.05 mL at birth."],
 ["Child comes at 5 months after one penta at 6 weeks. Now","Give the second dose, go on","Start again","Wait to 9 months","Give two together","Never restart."],
 ["Vaccines at 10 weeks","OPV-2, penta-2, rotavirus-2","OPV-2, PCV-2, fIPV-2","Penta-2, fIPV-2","MR, JE","PCV and fIPV skip week 10."],
-["Bar to pertussis vaccine","Encephalopathy within 7 days of the last dose","Low fever after it","Stable epilepsy","Prematurity","Use DT / Td."],
+["Bar to pertussis vaccine","Encephalopathy within 7 days of the last dose","Low fever after it","Stable epilepsy on treatment for a year","Prematurity","Use DT / Td."],
 ["Efficacy if attack rate is 30% in unvaccinated and 6% in vaccinated","80%","24%","20%","60%","24/30."],
 ["Two live vaccines not given the same day need a gap of","4 weeks","2 weeks","1 week","3 months","Interferon blocks."],
-["Toxic shock hours after MR vaccine means","Vial used beyond 4 hours or stored open","Vaccine reaction","Anxiety","Chance","Programme error."],
-["Pentavalent has","Diphtheria, pertussis, tetanus, hepatitis B, Hib","DPT, IPV, Hib","DPT, HBV, IPV","DPT, Hib, PCV","Five."],
+["Toxic shock hours after MR vaccine means","Vial used beyond 4 hours or stored open","Vaccine reaction","Anxiety attack in a group of children","Chance","Programme error."],
+["Pentavalent has","Diphtheria, pertussis, tetanus, hepatitis B, Hib","Diphtheria, pertussis, tetanus, polio, measles","DPT, HBV, IPV","DPT, Hib, PCV","Five."],
 ["Third fractional IPV dose is given at","9 months","10 weeks","14 weeks","18 months","Added in 2023."],
 ["Live vaccine","Rotavirus","Hepatitis B","Rabies","PCV","Mouth."]
 ]};
@@ -341,7 +341,7 @@ q:[
 ["Shake test finds","Freezing","Heat","Expiry","Contamination","Compare with a frozen control."],
 ["Opened MR vial is thrown after","4 hours","24 hours","4 weeks","8 hours","No preservative."],
 ["Open vial that may be used next week","Pentavalent","BCG","MR","JE","Open vial policy, 28 days."],
-["Conditioned ice packs are used to prevent","Freezing of vaccines","Heat","Light","Breakage","Wait till they rattle."],
+["Conditioned ice packs are used to prevent","Freezing of vaccines","Heating of the vaccines","Light","Breakage","Wait till they rattle."],
 ["Ice packs in a standard vaccine carrier","4","2","6","8","One per side."],
 ["Deep freezer at a PHC is used for","Making ice packs","OPV","All vaccines","Diluent","Not vaccines at this level."]
 ]};
@@ -373,12 +373,12 @@ FULL["resp-cm"]={n:[
 q:[
 ["Sodium in low-osmolar ORS","75 mmol/L","90","60","45","Total 245."],
 ["Child of 9 months, breath 54, no indrawing, drinks","Amoxicillin at home","Refer","No drug","IV ceftriaxone","Fast at 50+."],
-["Vitamin A for measles at 10 months","1 lakh units, 2 days","2 lakh once","50,000 once","None","By age."],
-["Stools needed in acute flaccid paralysis","Two, 24 h apart, within 14 days","One within 60 days","Three in 3 days","None if walks","At 2 to 8 °C or colder."],
+["Vitamin A for measles at 10 months","1 lakh units, 2 days","2 lakh once","50,000 units, 1 day","None","By age."],
+["Stools needed in acute flaccid paralysis","Two, 24 h apart, within 14 days","One within 60 days","Three, one a week, within 60 days","None if walks","At 2 to 8 °C or colder."],
 ["Some dehydration, 10 kg. ORS in 4 hours","750 mL","1,000 mL","500 mL","300 mL","75 mL/kg."],
 ["Pertussis spreads most in the stage","Catarrhal","Paroxysmal","Convalescent","Incubation","Looks like a cold."],
 ["Pathognomonic in measles","Koplik spots","Rash","Red eyes","Fever","Before the rash."],
-["Influenza pandemic follows","Antigenic shift in type A","Drift","Type B shift","Type C","New H or N."],
+["Influenza pandemic follows","Antigenic shift in type A","Antigenic drift in type B","Type B shift","Type C","New H or N."],
 ["Bivalent OPV holds types","1 and 3","1 and 2","2 and 3","1 only","Since 2016."],
 ["Measles contact, 8 months, seen on day 2. Best","Vaccine now, again at 9 months","Immunoglobulin only","Wait","Vitamin A only","Within 72 h."]
 ]};
@@ -408,11 +408,11 @@ q:[
 ["Mosquito that breeds in coolers and bites by day","Aedes","Anopheles","Culex","Mansonia","Tiger mosquito."],
 ["Containers with larvae per 100 houses","Breteau index","House index","Container index","Pupal index","Best single one."],
 ["Best sign of recent malaria transmission","Infant parasite rate","Spleen rate","API","Slide positivity","Fresh infection."],
-["Falciparum in Assam. Drug","Artemether-lumefantrine + one dose primaquine","Chloroquine","Artesunate-SP","Quinine tablets","SP resistance."],
+["Falciparum in Assam. Drug","Artemether-lumefantrine + one dose primaquine","Chloroquine","Artesunate-SP + three days of primaquine","Quinine tablets","SP resistance."],
 ["Amplifier of Japanese encephalitis","Pig","Cattle","Man","Dog","Man is dead end."],
-["Vector of kala-azar","Phlebotomus argentipes","Culex","Anopheles","Tick","Sandfly."],
+["Vector of kala-azar","Phlebotomus argentipes","Culex quinquefasciatus","Anopheles","Tick","Sandfly."],
 ["Eschar, fever, forest scrub. Drug","Doxycycline","Penicillin","Chloroquine","Ceftriaxone","Scrub typhus."],
 ["Night blood for microfilaria is taken","8 p.m. to midnight","At noon","4 to 6 a.m.","Any time","Nocturnal."],
-["Elimination line for kala-azar in India","Under 1 case per 10,000 in a block","Under 1 per 1,000","Zero","Under 1 per lakh","Block level."],
+["Elimination line for kala-azar in India","Under 1 case per 10,000 in a block","Under 1 case per 1,000 in a district","Zero","Under 1 per lakh","Block level."],
 ["Spleen rate is examined in children aged","2 to 9 years","Under 1","10 to 15","All ages","Endemicity."]
 ]};

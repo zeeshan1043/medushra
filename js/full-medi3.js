@@ -29,7 +29,7 @@ q:[
 ["Blue toes, livedo, rising creatinine 2 weeks after coronary angiogram","Cholesterol emboli","Dye injury","Vasculitis only","Thrombosis","Eosinophils, low C3."],
 ["Low platelets 9,000, confusion, schistocytes, creatinine 1.4. Start","Plasma exchange","Platelets","Dialysis","Eculizumab","TTP: ADAMTS13."],
 ["Not a reason for urgent dialysis","Creatinine 7 alone","Pericarditis","K 7.2 on treatment","Lung oedema with no urine","Symptoms and salts decide."],
-["PPI for 6 weeks, creatinine 3, white cell casts","Acute interstitial nephritis","ATN","Diabetic kidney","HUS","Stop the drug; steroid early."],
+["PPI for 6 weeks, creatinine 3, white cell casts","Acute interstitial nephritis","Acute tubular necrosis","Diabetic kidney","HUS","Stop the drug; steroid early."],
 ["Low calcium in rhabdomyolysis without signs","Leave it","Give calcium gluconate","Give calcitriol","Give magnesium","It returns later and overshoots."],
 ["First scan in every AKI without a clear cause","Ultrasound","CT with dye","MRI","DMSA","To exclude a block."]
 ]};
@@ -58,7 +58,7 @@ FULL["ckd-med"]={n:[
 {r:[["Class G3b A3","Very high risk"],["TELMISARTAN 40 to 80","K and creatinine in 2 weeks"],["DAPAGLIFLOZIN 10","Now, not later"],["FINERENONE 10","K under 4.8; recheck in 4 weeks"],["Metformin","Half dose under 45; stop at 30"],["SEMAGLUTIDE in place of glimepiride","If she can pay: heart, kidney, weight"],["ATORVASTATIN","All"],["Month 1: creatinine up 18%, K 5.1","Accept; diet; recheck"],["Hb 9.8, ferritin 60","IRON before EPO"],["Hepatitis B vaccine, fundus, foot","And talk early about transplant"]]},
 {x:"A diabetic kidney without retinopathy in type 1, or with red cell casts, fast fall or low complement, is something else until biopsy."}]]],
 q:[
-["GFR 52 and albumin 20 mg/g for 6 weeks only. Call it CKD?","No, repeat after 3 months","Yes, G3a","Yes, G2","AKI stage 3","Needs 3 months."],
+["GFR 52 and albumin 20 mg/g for 6 weeks only. Call it CKD?","No, repeat after 3 months","Yes, stage G3a, start treatment","Yes, G2","AKI stage 3","Needs 3 months."],
 ["On erythropoietin the haemoglobin should be kept","Under 11.5 g/dL","13 to 14 g/dL","Over 14 g/dL","Under 7 g/dL","Higher brings strokes and clots (KDIGO 2026)."],
 ["Creatinine rises by 22% two weeks after starting ramipril","Continue","Stop for ever","Biopsy","Dialyse","Up to 30% is accepted."],
 ["First hormone to rise in kidney bone disease","FGF23","PTH","Calcitriol","Calcitonin","From osteocytes."],
@@ -96,8 +96,8 @@ q:[
 ["Red cell casts, creatinine 1.1 to 4.6 in 3 weeks, bleeding lungs, linear IgG","Anti-GBM disease","IgA","Lupus","Post-strep","Exchange plasma at once."],
 ["Dark urine one day after a sore throat, C3 normal","IgA nephropathy","Post-streptococcal","Alport","Lupus","Synpharyngitic."],
 ["Low C3 in post-strep nephritis should be normal by","8 weeks","1 week","6 months","2 years","If not: C3 glomerulopathy."],
-["Subepithelial humps","Post-streptococcal nephritis","Membranous","Minimal change","Diabetes","Spikes are membranous."],
-["Purpura, neuropathy, very low C4, hepatitis C","Mixed cryoglobulinaemia","IgA vasculitis","PAN","ANCA","Treat the virus; rituximab."],
+["Subepithelial humps","Post-streptococcal nephritis","Membranous nephropathy","Minimal change","Diabetes","Spikes are membranous."],
+["Purpura, neuropathy, very low C4, hepatitis C","Mixed cryoglobulinaemia","Polyarteritis nodosa","PAN","ANCA","Treat the virus; rituximab."],
 ["Nephrotic man with Hodgkin lymphoma. Likely lesion","Minimal change","Membranous","FSGS","Amyloid","Solid tumours: membranous."],
 ["Full house on immunofluorescence","Lupus nephritis","IgA","Diabetes","Anti-GBM","IgG, IgA, IgM, C3, C1q."],
 ["Sudden flank pain and blood in a nephrotic man","Renal vein thrombosis","Stone","Infarct of spleen","Pyelonephritis","Loss of antithrombin."]
@@ -199,7 +199,7 @@ q:[
 ["Calcium lowers the danger by","Raising the threshold voltage","Moving K into cells","Binding K","Passing K in urine","K does not change."],
 ["Most dangerous late effect of insulin-dextrose","Low sugar","Low sodium","Fits from calcium","Fluid overload","Check for 6 hours."],
 ["K stays 2.8 in spite of 100 mmol a day. Check","Magnesium","Calcium","Phosphate","Zinc","Renal K loss goes on."],
-["Man of 28, weak legs after a feast, K 1.9, pulse 118, tremor","Thyrotoxic periodic paralysis","Guillain-Barre","Conn","Myasthenia","Give small KCl and propranolol."],
+["Man of 28, weak legs after a feast, K 1.9, pulse 118, tremor","Thyrotoxic periodic paralysis","Guillain-Barre syndrome","Conn","Myasthenia","Give small KCl and propranolol."],
 ["Antibiotic that raises K in one who takes spironolactone","Trimethoprim","Azithromycin","Amoxicillin","Doxycycline","More sudden deaths."],
 ["K 6.9, platelets 1,100, ECG normal, patient well","False: test plasma","Dialyse","Insulin","Addison","K leaks as platelets clot."],
 ["Top speed of KCl in a hand vein","10 mmol per hour","40","60","100","Burns, arrhythmia."],

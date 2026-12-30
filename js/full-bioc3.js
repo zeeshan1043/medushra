@@ -56,7 +56,7 @@ q:[
 ["A child with freckles, burns and skin cancer at 6 lacks which repair?","Nucleotide excision","Mismatch","Base excision","Homologous recombination","Xeroderma pigmentosum: thymine dimers from UV stay."],
 ["Lynch syndrome is due to a fault in","Mismatch repair","Nucleotide excision repair","Telomerase","APC gene","Microsatellite instability is the laboratory sign."],
 ["Which enzyme adds repeats at the ends of chromosomes?","Telomerase","Ligase","Primase","DNA polymerase beta","It is a reverse transcriptase that carries its own RNA."],
-["Fluoroquinolones block bacterial","Topoisomerase II (gyrase)","RNA polymerase","DNA ligase","Primase","And topoisomerase IV in Gram-positive bacteria."],
+["Fluoroquinolones block bacterial","Topoisomerase II (gyrase)","RNA polymerase (beta subunit)","DNA ligase","Primase","And topoisomerase IV in Gram-positive bacteria."],
 ["CGG repeat expansion causes","Fragile X syndrome","Huntington disease","Friedreich ataxia","Myotonic dystrophy","FMR1 is methylated and silent."],
 ["A recessive disease affects 1 in 2500. The carrier rate is about","1 in 25","1 in 50","1 in 100","1 in 5","q = 1/50, so 2pq is about 2/50."],
 ["Loss of paternal 15q11-13 gives","Prader-Willi syndrome","Angelman syndrome","Cri du chat","DiGeorge syndrome","Floppy as a baby, then always hungry. Loss on the maternal side gives Angelman."],
@@ -98,7 +98,7 @@ q:[
 ["The gut makes apo B48 from the B100 gene by","RNA editing","Alternative promoter","Protein cutting","Gene deletion","A cytidine deaminase turns CAA into the stop UAA."],
 ["Diphtheria toxin stops protein synthesis by changing","EF-2","EF-Tu","60S rRNA","30S subunit","It adds ADP-ribose; one molecule can kill a cell."],
 ["Which antibiotic blocks peptidyl transferase?","Chloramphenicol","Tetracycline","Gentamicin","Rifampicin","It binds the 50S subunit; also affects human mitochondria, hence marrow suppression."],
-["In iron deficiency cells make more","Transferrin receptor","Ferritin","Hepcidin","Haemoglobin","Iron regulatory protein protects its message."],
+["In iron deficiency cells make more","Transferrin receptor","Ferritin light chain","Hepcidin","Haemoglobin","Iron regulatory protein protects its message."],
 ["The lac operon is fully on when","Lactose is present and glucose absent","Both are present","Both are absent","Glucose is present and lactose absent","The repressor is off and CAP-cAMP is bound."],
 ["Loss of accuracy in translation is prevented mainly by","Aminoacyl-tRNA synthetase","Peptidyl transferase","Release factor","The poly-A tail","It checks that each tRNA carries its proper amino acid."],
 ["Nusinersen helps spinal muscular atrophy by","Changing the splicing of SMN2","Replacing the SMN1 gene","Blocking a stop codon","Silencing an mRNA","Exon 7 is kept, so a working protein is made."]
@@ -142,7 +142,7 @@ q:[
 ["CRISPR treatment of sickle cell disease works by raising","Fetal haemoglobin","Haemoglobin A2","Haptoglobin","2,3-BPG","Editing BCL11A takes the brake off gamma chain genes."],
 ["High fever and low pressure 3 days after CAR-T cells. The antidote is","Tocilizumab","Infliximab","Anakinra first in all","Rituximab","It blocks the IL-6 receptor in cytokine release syndrome."],
 ["The earliest usual time for chorionic villus sampling is","10 weeks","6 weeks","15 weeks","18 weeks","Earlier sampling is linked with limb defects."],
-["Which must be known before setting up a PCR?","The sequence at both ends of the target","The whole gene sequence","The protein product","The chromosome number","Primers are made to match the flanks."]
+["Which must be known before setting up a PCR?","The sequence at both ends of the target","The whole sequence of the gene","The protein product","The chromosome number","Primers are made to match the flanks."]
 ]};
 FULL["vitwater-bc"]={n:[
 ["All at a glance",[
@@ -182,7 +182,7 @@ q:[
 ["Red cell glutathione reductase tests for lack of","Riboflavin","Thiamine","Pyridoxine","Niacin","The enzyme needs FAD."],
 ["A breastfed infant of 3 months has a hoarse cry and heart failure. Mother eats polished rice. Give","Thiamine","Vitamin C","Digoxin only","Vitamin D","Infantile beriberi responds within hours."],
 ["Giving folate alone in unrecognised B12 lack may","Worsen the nerve damage","Worsen the anaemia","Cause scurvy","Cause pellagra","The blood count improves and hides the cause."],
-["Corkscrew hairs and bleeding gums mean a fault in","Hydroxylation of proline and lysine","Lysyl oxidase","Gamma-carboxylation","Folate transfer","Vitamin C keeps iron ferrous in the hydroxylase."],
+["Corkscrew hairs and bleeding gums mean a fault in","Hydroxylation of proline and lysine","Lysyl oxidase","Gamma-carboxylation of glutamate","Folate transfer","Vitamin C keeps iron ferrous in the hydroxylase."],
 ["A woman whose last baby had spina bifida plans a pregnancy. Folic acid each day","4 to 5 mg","400 µg","1 µg","50 mg","Start at least one month before (many advise three) and go on to 12 weeks."],
 ["Pellagra is seen with a diet mainly of","Maize","Wheat","Polished rice","Potato","Niacin in maize is bound, and tryptophan is low."]
 ]};

@@ -19,12 +19,12 @@ FULL["head-ct"]={n:[
 q:[
 ["Lens-shaped white clot that stops at a suture","Extradural","Subdural","Subarachnoid","Contusion","Middle meningeal."],
 ["Old man on warfarin, crescent that crosses sutures","Subdural","Extradural","SAH","Infarct","Bridging veins."],
-["Dark area inside a white clot (swirl) means","It is still bleeding","It is old","Infection","Tumour","Emergency."],
-["Subdural of 2 weeks on CT is","Same grey as the brain","White","Black","Calcified","Look for shift."],
-["Deep coma after a crash, CT nearly normal","Diffuse axonal injury","Extradural","Hysteria","Stroke","MRI SWI."],
+["Dark area inside a white clot (swirl) means","It is still bleeding","It is several weeks old","Infection","Tumour","Emergency."],
+["Subdural of 2 weeks on CT is","Same grey as the brain","White","Much blacker than the brain","Calcified","Look for shift."],
+["Deep coma after a crash, CT nearly normal","Diffuse axonal injury","Small extradural clot","Hysteria","Stroke","MRI SWI."],
 ["Best way to treat a chronic subdural that presses","Burr hole with a drain","Craniotomy always","Steroid only","Watch","+ artery embolisation."],
 ["Head injury GCS 15, on apixaban, well. CT?","Yes","No","Only if he vomits","MRI tomorrow","Blood thinner."],
-["Thunderclap headache 4 h ago, good CT is normal","Subarachnoid bleed nearly ruled out","LP always","Repeat in a week","Angiogram for all","After 6 h: LP."],
+["Thunderclap headache 4 h ago, good CT is normal","Subarachnoid bleed nearly ruled out","A bleed is still likely: angiogram for all","Repeat in a week","Angiogram for all","After 6 h: LP."],
 ["Same-side wide pupil after a blow","Uncal herniation","Eye injury only","Horner","Midbrain stroke","Third nerve."],
 ["Extradural of 40 mL, GCS 15","Operate","Watch at home","Steroid","Antibiotic","Over 30 mL."]
 ]};
@@ -54,10 +54,10 @@ q:[
 ["Child: cyst with a bright nodule in the cerebellum","Pilocytic astrocytoma","Medulloblastoma","Ependymoma","Abscess","Good outlook."],
 ["White fingers at right angles to the ventricles","Multiple sclerosis","Vascular disease","PML","ADEM","Dawson."],
 ["First scan to show a new stroke","Diffusion MRI","Plain CT","FLAIR","T1","Minutes."],
-["Headache after birth, fits, empty delta","Venous sinus clot: heparin","Migraine","Eclampsia only","SAH","MR venogram."],
+["Headache after birth, fits, empty delta","Venous sinus clot: heparin","Migraine","Eclampsia: magnesium only","SAH","MR venogram."],
 ["Meningioma sign","Dural tail","Swirl","Snow storm","Claw","Outside the brain."],
-["Humming bird midbrain","Progressive supranuclear palsy","Parkinson","MSA","CJD","Falls early, eyes stuck."],
-["Sodium went from 104 to 128 in a day; locked in on day 4","Osmotic demyelination of the pons","Stroke","PRES","PML","Trident."]
+["Humming bird midbrain","Progressive supranuclear palsy","Parkinson","Multiple system atrophy","CJD","Falls early, eyes stuck."],
+["Sodium went from 104 to 128 in a day; locked in on day 4","Osmotic demyelination of the pons","Clot in the basilar artery","PRES","PML","Trident."]
 ]};
 FULL["breast-ra"]={n:[
 ["The mammogram",[
@@ -81,10 +81,10 @@ FULL["breast-ra"]={n:[
 {r:[["Lump over 2 weeks in feeding, no fever, no change with antibiotic","Not an abscess: LOOK"],["ULTRASOUND: 2.6 cm, dark, taller than wide, shadow; node in the armpit thick","BI-RADS 5"],["Mammogram with a lead sheet? No need of lead: safe while feeding: fine calcium","-"],["CORE needle the same day","Feeding can go on; small risk of milk leak"],["Triple negative, grade 3; BRCA1 +","-"],["Chemo + PEMBROLIZUMAB first; stop feeding before chemo","Eggs or embryos stored? asked, hurried, done"],["MRI both; surgery both sides, her choice","Complete answer: no cells left"],["Sister, 29: tests BRCA +: MRI yearly","-"],["Letter to the clinic","'Any lump for over 2 weeks, at any age, feeding or not: ultrasound'"]]}]]],
 q:[
 ["First imaging for a lump at 26","Ultrasound","Mammogram","MRI","CT","Dense breast."],
-["BI-RADS 3: advice","Look again at 6 months","Biopsy","Surgery","Nothing","Under 2%."],
-["Calcium that points to cancer","Fine, branching, in a line","Popcorn","Egg-shell","Tram-track","DCIS."],
-["Mass taller than wide with a shadow","Suspicious: core biopsy","Cyst","Fibroadenoma","Lipoma","Triple test."],
-["Linguine sign","Implant shell has burst","Cancer","Abscess","Cyst","MRI."],
+["BI-RADS 3: advice","Look again at 6 months","Core biopsy this week","Surgery","Nothing","Under 2%."],
+["Calcium that points to cancer","Fine, branching, in a line","Large, round, popcorn-like","Egg-shell","Tram-track","DCIS."],
+["Mass taller than wide with a shadow","Suspicious: core biopsy","Cyst","Fibroadenoma: leave it","Lipoma","Triple test."],
+["Linguine sign","Implant shell has burst","Cancer beside the implant","Abscess","Cyst","MRI."],
 ["Thyroid lump, TSH 0.05. Next","Isotope scan","Needle","CT","Surgery","Hot is safe."],
 ["Thyroid ultrasound sign of papillary cancer","Tiny bright dots","Sponge","Comet tail","Pure cyst","Psammoma."],
 ["Yearly screening of a BRCA1 carrier of 28","Breast MRI","Mammogram only","Self-check only","CT","Add mammogram from 30."],
@@ -114,7 +114,7 @@ q:[
 ["Gap in the heart on effort that fills at rest","Ischaemia","Old scar","Normal","Amyloid","Reversible."],
 ["PET is bright in nodes. This proves","Activity only","Cancer","TB","Lymphoma","Tissue tells."],
 ["Half-life of technetium-99m","6 hours","8 days","110 minutes","60 years","140 keV."],
-["Not a use of iodine-131","Pregnant woman with Graves","Toxic nodule","Papillary cancer","Relapsed Graves","Fetal thyroid."],
+["Not a use of iodine-131","Pregnant woman with Graves","Toxic nodule","Papillary cancer after surgery","Relapsed Graves","Fetal thyroid."],
 ["Scan for a bleeding Meckel","Pertechnetate","HIDA","MIBG","Gallium","Gastric mucosa."],
 ["Best PET tracer for prostate cancer","PSMA","FDG","FDOPA","Amyloid","Also treats: lutetium."],
 ["Baby jaundiced at 6 weeks, HIDA: none in the gut at 24 h","Biliary atresia: explore","Hepatitis surely","Normal","Gilbert","Kasai early."],
@@ -144,14 +144,14 @@ FULL["therapy-ra"]={n:[
 q:[
 ["Tumour that melts with radiation","Seminoma","Melanoma","Renal cell","Osteosarcoma","Also lymphoma."],
 ["Most sensitive phase of the cell cycle","G2 and M","Late S","G0","G1 early","Condensed DNA."],
-["Tissue that needs oxygen for radiation to work because","Oxygen fixes free-radical damage","It carries the ray","It cools","It feeds","Hypoxic core resists."],
+["Tissue that needs oxygen for radiation to work because","Oxygen fixes free-radical damage","Oxygen carries the ray to the cell","It cools","It feeds","Hypoxic core resists."],
 ["Beam that stops at a chosen depth","Proton","Photon","Electron deep","Cobalt","Bragg peak."],
-["Known cancer, back pain, weak legs: first","Dexamethasone and MRI tonight","Physiotherapy","X-ray next week","Morphine only","Cord."],
+["Known cancer, back pain, weak legs: first","Dexamethasone and MRI tonight","Physiotherapy","Morphine and an X-ray next week","Morphine only","Cord."],
 ["Single bone spread hurts: simplest good treatment","One 8 Gy dose","30 fractions","Chemo","Surgery always","60 to 70% ease."],
 ["Before radiation to the jaw","Dental check and extractions","Steroids","Bone scan","Antibiotics for life","Osteoradionecrosis."],
 ["Infected blocked kidney, sick. Tonight","Nephrostomy or stent","Lithotripsy","Open surgery","Antibiotic only","Drain."],
-["Fresh leg clot, brain bleed yesterday","Vena cava filter (retrievable)","Heparin","Thrombolysis","Nothing","Remove later."],
-["Confused 2 weeks after TIPS","Hepatic encephalopathy","Stroke surely","Sepsis only","Uraemia","Blood skips the liver."]
+["Fresh leg clot, brain bleed yesterday","Vena cava filter (retrievable)","Heparin at half the dose","Thrombolysis","Nothing","Remove later."],
+["Confused 2 weeks after TIPS","Hepatic encephalopathy","A new stroke in the left lobe","Sepsis only","Uraemia","Blood skips the liver."]
 ]};
 FULL["bone-ra"]={n:[
 ["Reading a bone film: ABCS",[
@@ -170,16 +170,16 @@ FULL["bone-ra"]={n:[
 "Girl, 8, fell from a swing. Elbow swollen. Report: 'no fracture seen'. She holds it at 60°. A student points to a dark sail in front of the joint and a dark line behind it.",
 {r:[["A dark line BEHIND the lower humerus is never normal","Blood in the joint has lifted the FAT PAD"],["Child: 75% have a hidden break","Mostly supracondylar"],["Line down the front of the humerus should cut the middle of the capitellum","It passes in front: tipped back: GARTLAND I to II"],["Line along the radius hits the capitellum: yes","No Monteggia"],["CRITOE: age 8: capitellum, radius, inner; is the inner one in place?","Yes"],["OK sign, thumb up, fingers apart, pulse","Written"],["Slab at 80 to 90°, sling; film at 1 week","White line of healing"],["Sent home 'sprain'?","Could have slipped: gunstock arm"],["Report now reads","'No break SEEN; joint blood present: treat as a fracture'"]]}]]],
 q:[
-["Dark sail behind the lower humerus in an adult","Radial head fracture","Normal","Gout","Tennis elbow","Hidden break."],
+["Dark sail behind the lower humerus in an adult","Radial head fracture","Normal","Gout of the elbow joint","Tennis elbow","Hidden break."],
 ["Finger joint: punched hole with an overhanging lip","Gout","Rheumatoid","OA","Psoriasis","Space kept."],
-["Pencil in cup","Psoriatic arthritis","Gout","Rheumatoid","CPPD","DIP."],
+["Pencil in cup","Psoriatic arthritis","Gout","Rheumatoid arthritis","CPPD","DIP."],
 ["Hair-on-end skull","Thalassaemia","Paget","Myeloma","Rickets","Marrow growth."],
 ["One vertebral pedicle missing","Metastasis","TB","Spondylolysis","Normal","Winking owl."],
 ["Vertical stripes in one vertebra","Haemangioma","Paget","Osteoporosis","Metastasis","Corduroy."],
 ["Loss of a disc with two eaten bones","Infection","Metastasis","Myeloma","Haemangioma","Tumour spares the disc."],
 ["Best test for a stress fracture with a normal film","MRI","CT","Ultrasound","Repeat same day","Early."],
 ["Calcium line in the knee cartilage, old woman, hot knee","CPPD (pseudogout)","Gout","Septic only","OA","Rhomboid, positive."],
-["Two PCL-like bands on a knee MRI","Bucket-handle meniscus","ACL cyst","PCL tear","Normal","Double PCL."]
+["Two PCL-like bands on a knee MRI","Bucket-handle meniscus","ACL cyst","Tear of the posterior cruciate","Normal","Double PCL."]
 ]};
 FULL["signs-ra"]={n:[
 ["How to use named signs",[
@@ -197,15 +197,15 @@ FULL["signs-ra"]={n:[
 "Viva. The examiner puts up seven films, one after another, and says only, 'And what next?'",
 {r:[["1 Coffee bean, old man, swollen belly","SIGMOID volvulus: tender? no: flexible scope + tube; surgery same stay: 60% return"],["2 Swirl in a lens","EXTRADURAL still bleeding: theatre, now"],["3 Eleven o'clock air in a cave that moves on turning","ASPERGILLOMA: coughs blood? embolise, cut out"],["4 Double bubble","DUODENAL ATRESIA: tube, fluid, HEART echo, karyotype, then surgery"],["5 Empty delta after a birth","SINUS CLOT: heparin, even with blood on the scan"],["6 Collar on the Scotty dog, girl gymnast","SPONDYLOLYSIS: rest, core strength; grade the slip"],["7 Snowstorm, hCG 2 lakh","MOLE: chest film, TSH, group; suction; follow hCG"],["The examiner nods","He did not ask for names: 7 names earn 7 marks; 7 next steps earn the seat"]]}]]],
 q:[
-["Crazy paving on HRCT","Pulmonary alveolar proteinosis","Asthma","TB","Collapse","Classic, not unique."],
+["Crazy paving on HRCT","Pulmonary alveolar proteinosis","Asthma","Miliary tuberculosis","Collapse","Classic, not unique."],
 ["Air crescent round a ball in an old TB cavity","Aspergilloma","Abscess","Cancer","Hydatid","Monod."],
 ["Molar tooth midbrain","Joubert syndrome","Dandy-Walker","Chiari","MSA","Cilia."],
 ["Puff of smoke on an angiogram","Moyamoya","AVM","Vasculitis","Aneurysm","Carotid ends narrow."],
-["Bronchus wider than its artery","Bronchiectasis (signet ring)","Emphysema","Fibrosis","Asthma","Ratio over 1."],
-["Sausage-shaped pancreas, high IgG4","Autoimmune pancreatitis: steroid","Cancer: surgery","Gallstone","Alcohol","Biopsy."],
+["Bronchus wider than its artery","Bronchiectasis (signet ring)","Emphysema (bullae)","Fibrosis","Asthma","Ratio over 1."],
+["Sausage-shaped pancreas, high IgG4","Autoimmune pancreatitis: steroid","Pancreatic cancer: surgery","Gallstone","Alcohol","Biopsy."],
 ["Light-bulb head of the humerus","Posterior dislocation","Anterior dislocation","Fracture","AVN","Fixed in internal rotation."],
 ["T sign in a twin scan","One placenta","Two placentas","Triplets","Ectopic","Lambda: two."],
-["Comb sign along the bowel","Active Crohn disease","Ischaemia","TB","Lymphoma","Full vessels."],
+["Comb sign along the bowel","Active Crohn disease","Acute bowel ischaemia","TB","Lymphoma","Full vessels."],
 ["Eye of the tiger","PKAN","Wilson","Huntington","CJD","Iron in the pallidum."]
 ]};
 (function(){const add=(id,...s)=>FULL[id].n.push(...s);

@@ -29,9 +29,9 @@ q:[
 ["Bile leak from the cystic stump on day 3. Best","ERCP with stent","Open repair","Drain only","Watch","Plus drain of the pool."],
 ["Best time for surgery in acute cholecystitis, day 2, fit","Now, same stay","After 6 weeks","After 3 months","Only if gangrene","ACDC, CHOCOLATE trials."],
 ["Stone in Hartmann pouch pressing the hepatic duct","Mirizzi syndrome","Bouveret","Charcot","Rigler","Risk of duct injury."],
-["Big soft gall bladder felt, painless jaundice","Pancreatic head cancer","Stone","Cholecystitis","Hepatitis","Courvoisier law."],
+["Big soft gall bladder felt, painless jaundice","Pancreatic head cancer","Stone","Acute cholecystitis","Hepatitis","Courvoisier law."],
 ["Test that shows the gall bladder does not fill","HIDA scan","Ultrasound","CT","MRCP","Most sensitive for acute."],
-["Cancer found by chance in a removed gall bladder, T1b","Go back: liver bed and nodes","Nothing","Radiation only","Chemo only","T1a needs no more."],
+["Cancer found by chance in a removed gall bladder, T1b","Go back: liver bed and nodes","Nothing more, scan in a year","Radiation only","Chemo only","T1a needs no more."],
 ["Rectal drug to prevent pancreatitis after ERCP","Indometacin","Octreotide","Metronidazole","Diazepam","100 mg."]
 ]};
 FULL["append"]={n:[
@@ -56,11 +56,11 @@ FULL["append"]={n:[
 q:[
 ["Best scan in a girl of 9 with doubtful signs","Ultrasound","CT","X-ray","Barium","No radiation."],
 ["Two signs that score 2 in Alvarado","Tenderness and high WBC","Fever and vomiting","Migration and shift","Rebound and anorexia","Total 10."],
-["Mass in the right iliac fossa, day 5, pulse 84, eats","Antibiotics and watch","Remove today","Hemicolectomy","Drain","Ochsner-Sherren."],
+["Mass in the right iliac fossa, day 5, pulse 84, eats","Antibiotics and watch","Remove today","Right hemicolectomy now","Drain","Ochsner-Sherren."],
 ["After a mass settled in a man of 56","Colonoscopy","Nothing","Repeat ultrasound only","Barium","Caecal cancer."],
 ["Neuroendocrine tumour 2.6 cm at the base","Right hemicolectomy","Appendicectomy only","Octreotide","Chemo","Over 2 cm."],
-["Pain on straightening the right hip means","Appendix behind the caecum","Pelvic","Pre-ileal","Subhepatic","Psoas sign."],
-["Antibiotics alone suit best","Adult, CT simple, no faecolith","Pregnant woman","Faecolith present","Perforated","WSES 2025."],
+["Pain on straightening the right hip means","Appendix behind the caecum","Appendix lying in the pelvis","Pre-ileal","Subhepatic","Psoas sign."],
+["Antibiotics alone suit best","Adult, CT simple, no faecolith","Pregnant woman","Faecolith seen, wide appendix","Perforated","WSES 2025."],
 ["Day 6 after appendicectomy: spikes, loose stool with mucus","Pelvic abscess","Gastroenteritis","C. difficile always","Leak","Finger in the rectum, CT."],
 ["First symptom in the classic story","Pain at the navel","Vomiting","Fever","Loose stool","Pain before vomiting."],
 ["Jelly fills the belly; source mostly","Appendix","Ovary","Pancreas","Stomach","Pseudomyxoma peritonei."]
@@ -95,7 +95,7 @@ q:[
 ["Pain down the inner thigh to the knee, bowel blocked, thin, 80","Obturator hernia","Spigelian","Hip fracture","Femoral","Howship-Romberg."],
 ["Both groins, returned after Lichtenstein. Best","Keyhole (TEP/TAPP)","Open again","Shouldice","Truss","Fresh plane."],
 ["W-shaped loop: dead part is","Inside the belly","In the sac","Both","None","Maydl."],
-["First step when a strangled sac is reached","Open the sac before cutting the ring","Cut the ring","Push back","Resect","So the bowel does not slip away."],
+["First step when a strangled sac is reached","Open the sac before cutting the ring","Cut the ring first to free the bowel","Push back","Resect","So the bowel does not slip away."],
 ["Baby's umbilical hernia, 1 cm, 8 months","Wait","Repair now","Tape a coin","Mesh","Most close by 4 to 5 years."]
 ]};
 FULL["colon-ca"]={n:[
@@ -123,7 +123,7 @@ FULL["colon-ca"]={n:[
 {r:[["Under 50 + blood over weeks","Finger and scope, always"],["Full scope: one tumour; biopsy: signet; MMR: MSH2 lost","LYNCH? uncle died of colon at 44"],["MRI: T3c, N1, margin threatened 1 mm","Locally advanced"],["dMMR","DOSTARLIMAB or pembrolizumab first, 6 months; not radiation"],["Sperm stored; gene test","Before drugs"],["3 months: scar only","Go on to 6; then watch: finger, scope, MRI 3 to 4-monthly"],["No drug or money?","Radiation + CAPOX, then ultra-low anterior"],["Family","Sisters: scope from 20 to 25, womb watch"]]}]]],
 q:[
 ["Man of 60, iron lack, no gut signs. Next","Scopes from both ends","Iron and see in a year","Faecal fat","CT only","Right colon cancer."],
-["Rectal cancer at 9 cm, T3 N1. First","Radiation and chemotherapy before surgery","Surgery today","Chemo after only","Local cut","Total neoadjuvant."],
+["Rectal cancer at 9 cm, T3 N1. First","Radiation and chemotherapy before surgery","Surgery this week, chemotherapy after","Chemo after only","Local cut","Total neoadjuvant."],
 ["dMMR rectal cancer. New standard first drug","PD-1 blocker","Cetuximab","Bevacizumab","5FU alone","Organ saved."],
 ["Least nodes to examine","12","6","20","30","For true stage 2."],
 ["Boy of 14, father had 500 polyps. Start","Yearly scope now","At 25","At 40","Gene test only at 30","APC."],
@@ -155,13 +155,13 @@ FULL["divert-sx"]={n:[
 {r:[["Air in urine at the END of the stream","FISTULA bowel to bladder"],["CT: thick sigmoid with pouches, gas in the bladder (no catheter)","Best test; cystoscopy shows a red patch only"],["Colonoscopy","Cancer is the other cause (20%); Crohn in the young"],["Clean: one-stage SIGMOID resection, pinch off the bladder","Hole in the bladder is small: rest it, catheter 7 days; omentum between"],["Join to the UPPER RECTUM","Not to sigmoid: or it returns"],["If biopsy says cancer","Take a cuff of bladder en bloc"],["Frail, does not want surgery","Low-dose antibiotic; few harm"]]},
 {x:"First attack of 'diverticulitis' with a mass on CT is cancer until a scope at 6 weeks shows otherwise."}]]],
 q:[
-["CT: thick sigmoid, 6 cm abscess, stable","Drain by needle + antibiotics","Hartmann","Scope now","Tablets at home","Hinchey 2."],
+["CT: thick sigmoid, 6 cm abscess, stable","Drain by needle + antibiotics","Hartmann operation the same day","Scope now","Tablets at home","Hinchey 2."],
 ["Air in the urine, mixed germs again and again","Colovesical fistula","Emphysematous cystitis only","Stone","Prostatitis","CT."],
 ["Well man, CT simple diverticulitis, CRP 60","No antibiotic, simple pain relief","IV antibiotics 7 days","Surgery","Drain","DIABOLO, AVOD."],
-["Emergency surgery in toxic megacolon","Subtotal colectomy, end ileostomy","Pouch now","Segment out","Caecostomy","Leave the rectum."],
+["Emergency surgery in toxic megacolon","Subtotal colectomy, end ileostomy","Pouch with ileo-anal join","Segment out","Caecostomy","Leave the rectum."],
 ["Crohn: four short strictures in the ileum","Strictureplasty","Resect all","Ileostomy for life","Bypass","Save bowel."],
 ["Boy of 2, maroon stool, no pain, Hb 6","Technetium scan","Colonoscopy","Barium","Angiogram","Meckel."],
-["Loop ileostomy: 2.4 L a day, Na 126. Best drink","Oral rehydration salts, limit plain water","More water","Tea","Juice","Plain water pulls sodium out."],
+["Loop ileostomy: 2.4 L a day, Na 126. Best drink","Oral rehydration salts, limit plain water","As much plain water as he wants","Tea","Juice","Plain water pulls sodium out."],
 ["Stool freely in the belly, BP 80","Hartmann","Wash and drain","Antibiotics","Stent","Hinchey 4."],
 ["Fever, 14 stools a day, 2 years after J pouch","Pouchitis: ciprofloxacin","Remove the pouch","Steroid","CT and surgery","Half get it."],
 ["Most common late trouble of an end colostomy","Hernia beside it","Narrowing","Bleeding","Skin burn","Mesh may prevent."]
@@ -192,11 +192,11 @@ q:[
 ["Fissure at 3 o'clock, painless, deep, purple. Think","Crohn disease","Usual fissure","Piles","Pilonidal","Also TB, HIV, syphilis."],
 ["Outer hole at 5 o'clock (behind). The inner is at","6 o'clock","5 o'clock","12 o'clock","3 o'clock","Goodsall."],
 ["High trans-sphincteric fistula. Laying it open would cause","Incontinence","Bleeding only","Narrowing","Sepsis","So seton, LIFT."],
-["Pain, fever and no urine 3 days after banding","Pelvic sepsis: admit","Normal","Prostatitis","Fissure","Rare, may kill."],
+["Pain, fever and no urine 3 days after banding","Pelvic sepsis: admit","Normal pain: warm baths","Prostatitis","Fissure","Rare, may kill."],
 ["Best scan for a complex fistula","MRI","CT","X-ray fistulogram","Barium","Shows side tracks."],
 ["Diabetic with severe rectal pain, fever, nothing to see. Next","Examine under anaesthesia","Antibiotic and home","Laxative","Colonoscopy next week","Hidden abscess."],
-["Full thickness prolapse in a fit woman of 48","Ventral mesh rectopexy","Delorme","Altemeier","Banding","Through the belly: fewer returns."],
-["Fissure treatment with most headaches","Glyceryl trinitrate","Diltiazem","Botox","Fibre","A quarter stop it."],
+["Full thickness prolapse in a fit woman of 48","Ventral mesh rectopexy","Banding in three visits","Altemeier","Banding","Through the belly: fewer returns."],
+["Fissure treatment with most headaches","Glyceryl trinitrate","Botulinum injection","Botox","Fibre","A quarter stop it."],
 ["Nodes for cancer below the dentate line","Inguinal","Inferior mesenteric","Internal iliac","Para-aortic","Superficial."]
 ]};
 FULL["liver-sx"]={n:[
@@ -224,8 +224,8 @@ q:[
 ["Woman on the pill 8 years, 6 cm bright liver lump, pain","Adenoma: remove","FNH: leave","Haemangioma","HCC: transplant","Bleeds."],
 ["Amoebic abscess 4 cm, right lobe, first day","Metronidazole only","Drain","Surgery","Albendazole","Most heal."],
 ["Pus from a left lobe abscess bursts most fatally into the","Pericardium","Right lung","Colon","Skin","Drain left ones."],
-["Hydatid cyst, 12 cm, bile-stained, jaundice","Surgery, ERCP and albendazole","PAIR","Watch","Albendazole only","Opens to bile: no hypertonic saline or alcohol inside."],
-["Planned remnant is 22% in a cirrhotic. First","Portal vein embolisation","Operate","Chemo","TIPS","Needs 40%."],
+["Hydatid cyst, 12 cm, bile-stained, jaundice","Surgery, ERCP and albendazole","PAIR through the skin and wait","Watch","Albendazole only","Opens to bile: no hypertonic saline or alcohol inside."],
+["Planned remnant is 22% in a cirrhotic. First","Portal vein embolisation","Operate","Chemotherapy for 3 months","TIPS","Needs 40%."],
 ["Diabetic with Klebsiella liver abscess: vision blurs","Endophthalmitis","Retinopathy","CMV","Glaucoma","Hypervirulent K1."],
 ["Commonest malignant tumour in the liver","Metastasis","HCC","Cholangiocarcinoma","Angiosarcoma","Colon first."],
 ["Central scar, spoke-wheel, woman of 30, no pain","Focal nodular hyperplasia","Fibrolamellar with AFP","Adenoma","Haemangioma","No treatment."]
@@ -256,9 +256,9 @@ q:[
 ["Drain on day 3 after Whipple: amylase 4,200","Pancreatic fistula","Bile leak","Chyle","Normal","Over 3 times the blood level."],
 ["Day 12 after Whipple: small bleed in the drain, stops","CT angiogram now","Watch","Remove the drain","Scope next week","Herald of a big bleed."],
 ["Woman of 47, cyst in the tail, CEA 800, amylase low","Mucinous cystic neoplasm","Serous cystadenoma","Pseudocyst","Solid pseudopapillary","Resect."],
-["Migrating thrombophlebitis","Trousseau: pancreatic cancer","Buerger","Behcet","Varicose veins","CT belly."],
+["Migrating thrombophlebitis","Trousseau: pancreatic cancer","Varicose veins with infection","Behcet","Varicose veins","CT belly."],
 ["Rash round the groin, sugar high, weight loss, clots","Glucagonoma","Zinc lack","Insulinoma","VIPoma","Necrolytic migratory erythema."],
 ["Stent before Whipple is right if","Cholangitis","Bilirubin 6","Age 60","Always","Else more infection."],
-["Tumour wraps 270° round the SMA","Locally advanced: chemotherapy","Resectable","Borderline","Whipple now","Not cut at first."],
+["Tumour wraps 270° round the SMA","Locally advanced: chemotherapy","Resectable: Whipple this week","Borderline","Whipple now","Not cut at first."],
 ["Gene found in over 90% of ductal cancers","KRAS","BRAF","RET","KIT","Codon 12."]
 ]};

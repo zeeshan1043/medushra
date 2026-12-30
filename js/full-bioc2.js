@@ -104,10 +104,10 @@ q:[
 ["Tall boy, lens displaced downwards, low mind, deep vein clot. The likely treatment is","Vitamin B6","Vitamin B1","Beta blocker only","Copper","Homocystinuria. About half respond to pyridoxine."],
 ["Hexagonal crystals in urine are made of","Cystine","Uric acid","Oxalate","Struvite","Cystinuria: transport fault for cystine, ornithine, lysine, arginine."],
 ["Which amino acid is not transaminated?","Lysine","Alanine","Aspartate","Leucine","Lysine, threonine and proline are the exceptions."],
-["A newborn with burnt sugar smell has a block in breakdown of","Leucine, isoleucine, valine","Phenylalanine","Methionine","Glycine","Maple syrup urine disease; leucine is the most toxic."],
+["A newborn with burnt sugar smell has a block in breakdown of","Leucine, isoleucine, valine","Phenylalanine and tyrosine","Methionine","Glycine","Maple syrup urine disease; leucine is the most toxic."],
 ["Isoniazid poisoning causes fits because of low","GABA","Glycine","Serotonin","Dopamine","Glutamate decarboxylase needs B6. Give pyridoxine gram for gram."],
 ["The universal methyl donor is","S-adenosylmethionine","Methyl folate","Methylcobalamin","Betaine","Noradrenaline becomes adrenaline with it."],
-["A carcinoid tumour patient develops a rash on sun-exposed skin, diarrhoea and confusion. The reason is","Tryptophan used up for serotonin","Lack of tyrosine","Excess niacin","Lack of B12","Little is left to make niacin: pellagra."]
+["A carcinoid tumour patient develops a rash on sun-exposed skin, diarrhoea and confusion. The reason is","Tryptophan used up for serotonin","Tyrosine used up for melanin","Excess niacin","Lack of B12","Little is left to make niacin: pellagra."]
 ]};
 FULL["urea-bc"]={n:[
 ["Why a cycle is needed",[
@@ -138,7 +138,7 @@ FULL["urea-bc"]={n:[
 "BUN rises with dehydration, gut bleeding, steroids, high protein; it falls with liver failure, pregnancy, low protein."]]],
 q:[
 ["The rate-limiting enzyme of the urea cycle is","Carbamoyl phosphate synthetase I","Arginase","Ornithine transcarbamylase","Argininosuccinate lyase","It works only with N-acetylglutamate."],
-["A 3-day-old boy is in coma. Ammonia 900, citrulline low, urine orotic acid high. The enzyme is","Ornithine transcarbamylase","CPS I","Arginase","UMP synthase","Unused carbamoyl phosphate leaks to pyrimidine synthesis and makes orotic acid."],
+["A 3-day-old boy is in coma. Ammonia 900, citrulline low, urine orotic acid high. The enzyme is","Ornithine transcarbamylase","Carbamoyl phosphate synthetase I","Arginase","UMP synthase","Unused carbamoyl phosphate leaks to pyrimidine synthesis and makes orotic acid."],
 ["The second nitrogen of urea comes from","Aspartate","Glutamine","Alanine","Glycine","It enters with citrulline to form argininosuccinate."],
 ["Which urea cycle disorder is X-linked?","OTC deficiency","Citrullinaemia","Argininaemia","CPS I deficiency","Carrier girls may fall ill later in life."],
 ["The early blood gas change in a newborn with a urea cycle fault is","Respiratory alkalosis","Metabolic acidosis","Respiratory acidosis","Normal","Ammonia stimulates breathing."],
@@ -180,7 +180,7 @@ q:[
 ["Bilirubin in urine with no urobilinogen and pale stool means","Blocked bile duct","Haemolysis","Gilbert syndrome","Crigler-Najjar syndrome","No bile reaches the gut, so bacteria have nothing to change."],
 ["A student's bilirubin is 2.8, all unconjugated, after skipping meals. Blood count and enzymes are normal. This is","Gilbert syndrome","Rotor syndrome","Dubin-Johnson syndrome","Viral hepatitis","Tell him it is harmless."],
 ["A black liver at surgery with mild conjugated jaundice is due to a fault in","MRP2","UGT1A1","OATP1B1","Haem oxygenase","Dubin-Johnson syndrome."],
-["A child has blood lead 80 µg/dL and is drowsy. Start with","Dimercaprol, then calcium EDTA","Calcium EDTA alone","Oral succimer","Iron tablets","EDTA alone can move lead to the brain."],
+["A child has blood lead 80 µg/dL and is drowsy. Start with","Dimercaprol, then calcium EDTA","Calcium EDTA alone, then succimer","Oral succimer","Iron tablets","EDTA alone can move lead to the brain."],
 ["Phenobarbital lowers bilirubin in","Crigler-Najjar type II","Crigler-Najjar type I","Dubin-Johnson","Obstructive jaundice from stone","Some enzyme is left to be induced."]
 ]};
 FULL["nucleo-bc"]={n:[

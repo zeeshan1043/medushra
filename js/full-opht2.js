@@ -27,9 +27,9 @@ q:[
 ["Blind man with normal pupils who says he can see","Anton syndrome","Optic neuritis","Balint","Malingering","Both occipital lobes."],
 ["Incongruous hemianopia with an afferent pupil sign","Optic tract","Occipital lobe","Parietal lobe","Temporal lobe","Before the reflex leaves."],
 ["Can write a sentence but cannot read it","Left occipital + splenium","Broca area","Angular gyrus only","Right parietal","Alexia without agraphia."],
-["Central loss in one eye, upper outer corner lost in the other","Junction of nerve and chiasm","Tract","Occipital pole","Both maculae","Wilbrand knee."],
+["Central loss in one eye, upper outer corner lost in the other","Junction of nerve and chiasm","Optic tract near the brain stem","Occipital pole","Both maculae","Wilbrand knee."],
 ["Right parietal tumour: field loss","Left lower quarter","Left upper quarter","Right lower quarter","None","Upper radiation."],
-["Light reflex fibres leave the visual road","Before the lateral geniculate body","After it","In the cortex","At the chiasm","To the pretectum."]
+["Light reflex fibres leave the visual road","Before the lateral geniculate body","In the primary visual cortex","In the cortex","At the chiasm","To the pretectum."]
 ]};
 FULL["neuro-op"]={n:[
 ["The swollen disc",[
@@ -57,15 +57,15 @@ FULL["neuro-op"]={n:[
 {r:[["Over 50 + headache + jaw + sight","GIANT CELL ARTERITIS"],["METHYLPREDNISOLONE 1 g IV now, in casualty","Blood drawn from the same cannula"],["ESR 96, CRP 88, platelets 5.1 lakh","Supports; a normal ESR would not have stopped the dose"],["Tell her truthfully","The right eye will likely not return; we are saving the left"],["Ultrasound: halo both sides; biopsy day 5","Steroid does not hide it for 2 weeks"],["Prednisolone 60 mg, aspirin as advised, calcium, bisphosphonate, sugar","Taper over a year+; tocilizumab"],["Left eye day 10: 6/9","Saved"],["The lesson","Ask everyone over 50 with a new headache: 'Does your jaw hurt when you chew? Is your scalp sore?'"]]}]]],
 q:[
 ["Swollen discs, normal sight, big blind spots","Papilloedema","Optic neuritis","AION","Drusen","Scan."],
-["Pain on eye movement, dull red colour, normal disc, woman of 28","Retrobulbar neuritis","Migraine","Glaucoma","Papilloedema","MRI brain."],
+["Pain on eye movement, dull red colour, normal disc, woman of 28","Retrobulbar neuritis","Early papilloedema","Glaucoma","Papilloedema","MRI brain."],
 ["Treatment to avoid in typical optic neuritis","Oral prednisolone 1 mg/kg alone","IV methylprednisolone","Observation","MRI","More recurrences."],
 ["Man of 72, jaw pain on chewing, one eye lost today","IV steroid at once","Wait for ESR","Biopsy first","Laser","Save the other eye."],
-["Painful third nerve palsy with a wide pupil","CT or MR angiogram now","Sugar control","Wait 3 months","Neostigmine","Aneurysm."],
+["Painful third nerve palsy with a wide pupil","CT or MR angiogram now","Sugar control","Watch for 3 months, control sugar","Neostigmine","Aneurysm."],
 ["Small pupil, slight droop, neck pain after chiropractic","Carotid dissection","Adie","Diabetes","Syphilis","Horner."],
 ["Large pupil shrinks with 0.1% pilocarpine","Adie","Atropine","Third nerve","Horner","Supersensitive."],
-["Double vision going downstairs, head tilted to the left","Right fourth nerve palsy","Left fourth","Right sixth","Left third","Tilts away."],
+["Double vision going downstairs, head tilted to the left","Right fourth nerve palsy","Left fourth nerve palsy","Right sixth","Left third","Tilts away."],
 ["TB drug that needs vision and colour checks","Ethambutol","Rifampicin","Pyrazinamide","Levofloxacin","Dose related."],
-["Right eye will not turn in, left eye jerks when looking left","Right internuclear ophthalmoplegia","Right sixth palsy","Left third palsy","Myasthenia","Medial longitudinal bundle."]
+["Right eye will not turn in, left eye jerks when looking left","Right internuclear ophthalmoplegia","Right sixth nerve palsy","Left third palsy","Myasthenia","Medial longitudinal bundle."]
 ]};
 FULL["lid-op"]={n:[
 ["The lids",[
@@ -90,15 +90,15 @@ FULL["lid-op"]={n:[
 "Man, 49, diabetic, sugar 460, on dexamethasone from a clinic for 'viral fever' for 8 days. Left face numb, lid shut, eye bulging and still, sight nil since morning. A nurse sees a black crust inside the left nostril.",
 {r:[["Diabetes + steroid + black + eye","MUCORMYCOSIS: life in danger, not only the eye"],["Scrape the crust: KOH now","Broad ribbons, few walls, 90° branches: in 20 minutes"],["Liposomal AMPHOTERICIN 5 to 10 mg/kg today","Saline before; potassium, magnesium, creatinine daily"],["Insulin drip; stop dexamethasone","Fungus loves acid, iron and sugar"],["MRI with contrast","Ethmoid, orbit, cavernous sinus touched"],["ENT and eye surgeons TONIGHT: remove dead tissue till it bleeds","Drug cannot reach dead tissue"],["Eye: blind, frozen, fungus at the apex","Removal of the orbit's contents only if it helps to save him"],["Week 3: posaconazole or isavuconazole by mouth for months","Lives"],["Who gave the dexamethasone?","Steroid for a mild fever in a diabetic: report, teach"]]}]]],
 q:[
-["Baby of 4 months with watering since birth, white eye, small clear corneas","Massage over the sac","Probe now","DCR","Goniotomy","Hasner valve; 90% open by 1 year."],
+["Baby of 4 months with watering since birth, white eye, small clear corneas","Massage over the sac","Probing under anaesthetic","DCR","Goniotomy","Hasner valve; 90% open by 1 year."],
 ["Painless lump back a third time in the lid of a man of 70","Biopsy: sebaceous carcinoma","Steroid injection","Cut again only","Warm cloth","Masquerades."],
-["Swollen lids, pain on moving the eye, bulge, fever in a child","Orbital cellulitis: admit, CT, IV drugs","Preseptal: oral drugs","Allergy","Dacryocystitis","From the ethmoid."],
+["Swollen lids, pain on moving the eye, bulge, fever in a child","Orbital cellulitis: admit, CT, IV drugs","Preseptal cellulitis: oral drugs at home","Allergy","Dacryocystitis","From the ethmoid."],
 ["First muscle affected in thyroid eye disease","Inferior rectus","Lateral rectus","Superior oblique","Medial rectus","IM SLow."],
 ["DCR joins the sac to the","Middle meatus","Inferior meatus","Superior meatus","Sphenoid","Through bone."],
 ["Child of 7, eye bulges in 5 days, no fever","Rhabdomyosarcoma","Haemangioma","Thyroid","Dermoid","Biopsy urgently."],
 ["Droop with 2 mm levator movement: operation","Frontalis sling","Levator resection","Fasanella-Servat","None","Uses the forehead."],
-["Pulsating bulge with a whoosh after head injury","Carotid-cavernous fistula","Varix","Meningioma","Encephalocele","Coil it."],
-["Black crust in the nose of a man with ketoacidosis","Amphotericin and surgery","Fluconazole","Steroid","Antibiotic","Mucor."],
+["Pulsating bulge with a whoosh after head injury","Carotid-cavernous fistula","Varix","Meningioma of the orbit","Encephalocele","Coil it."],
+["Black crust in the nose of a man with ketoacidosis","Amphotericin and surgery","Fluconazole tablets for 6 weeks","Steroid","Antibiotic","Mucor."],
 ["Main avoidable risk for thyroid eye disease","Smoking","Alcohol","Salt","Sunlight","Also uncontrolled thyroid."]
 ]};
 FULL["squint-op"]={n:[
@@ -133,7 +133,7 @@ q:[
 ["Child with a new squint and a white reflex","Retinoblastoma: refer today","Glasses in 3 months","Reassure","Patch","Life before sight."],
 ["Pulse falls to 38 as the medial rectus is pulled","Release the muscle","Adrenaline 1 mg","Continue","Deepen only","Oculocardiac reflex."],
 ["Light reflex at the limbus means a deviation of about","45°","15°","7°","90°","Hirschberg."],
-["Double vision remains with the left eye covered","A problem in the right eye itself","Sixth nerve palsy","Myasthenia","Thyroid","Monocular."],
+["Double vision remains with the left eye covered","A problem in the right eye itself","Palsy of the right sixth nerve","Myasthenia","Thyroid","Monocular."],
 ["Operation that weakens a muscle","Recession","Resection","Tuck","Advancement","Moves insertion back."]
 ]};
 FULL["trauma-op"]={n:[
@@ -161,14 +161,14 @@ FULL["trauma-op"]={n:[
 "A boy of 3 bit a packet of chuna; it burst into both eyes 10 minutes ago. The father has started the motorbike to go to the big eye hospital 25 km away.",
 {r:[["STOP. Tap, jug, now","25 km is 40 minutes of burning"],["Wrap him, head to one side, pour for 30 minutes","He will scream; go on"],["Lids turned twice: white paste under the upper lid, both sides","Wet cotton bud; wash again"],["pH 9, 8.5, 7.5, 7.5","Then travel, washing on the way"],["Right: limbus white over 5 clock hours; cornea hazy","Dua III: guarded"],["Left: 1 clock hour","Good"],["Steroid hourly 10 days, vitamin C, doxycycline NOT at 3 years: macrolide","Membrane on day 2 in theatre"],["Day 14: right surface slow to close","Keep steroid low now: risk of melting"],["Year 1: left 6/6, right 6/36: stem cells from the left planned; patching","Lazy eye runs beside it"],["The district","A picture on every chuna packet: 'WASH 30 MINUTES'"]]}]]],
 q:[
-["Lime in the eye. First step","Wash with any clean water at once","Neutralise with acid","Go to hospital","Ointment","Minutes count."],
-["Tear-drop pupil after a chisel chip. Next","Shield, nil by mouth, CT","Pressure pad","MRI","Tonometry","Open globe."],
+["Lime in the eye. First step","Wash with any clean water at once","Neutralise it with weak vinegar","Go to hospital","Ointment","Minutes count."],
+["Tear-drop pupil after a chisel chip. Next","Shield, nil by mouth, CT","Tight pad, then an MRI scan","MRI","Tonometry","Open globe."],
 ["Blood in the front chamber: most re-bleeds occur on day","3 to 5","1","10","14","Clot shrinks."],
 ["Rust-brown iris years after a workshop injury","Siderosis","Chalcosis","Heterochromia","Haemochromatosis","Iron inside."],
-["Boy hit by a ball: quiet white eye, cannot look up, vomiting, pulse 50","Trapdoor fracture: urgent release","Concussion only","Sixth palsy","Wait 2 weeks","Muscle dies."],
-["After sinus surgery the eye bulges, hard, sight falling","Lateral canthotomy now","CT first","Antibiotics","Ice","90 minutes."],
+["Boy hit by a ball: quiet white eye, cannot look up, vomiting, pulse 50","Trapdoor fracture: urgent release","Concussion only","Palsy of the sixth nerve: patch","Wait 2 weeks","Muscle dies."],
+["After sinus surgery the eye bulges, hard, sight falling","Lateral canthotomy now","CT scan of the orbits first","Antibiotics","Ice","90 minutes."],
 ["Welder, both eyes agonising at midnight","Photokeratitis","Foreign body","Glaucoma","Iritis","UV, 6 to 12 h."],
-["Numbing drops should not be sent home because","They stop healing and melt the cornea","They are costly","They raise pressure","They dilate","Hidden abuse."],
+["Numbing drops should not be sent home because","They stop healing and melt the cornea","They are costly","They raise the pressure inside the eye","They dilate","Hidden abuse."],
 ["Curved white line round the disc after a blow","Choroidal rupture","Berlin oedema","Drusen","Angioid streak","New vessels later."],
 ["Numb cheek and double vision on looking up","Orbital floor fracture","Zygoma arch only","Third nerve palsy","Retinal tear","Infraorbital nerve."]
 ]};
@@ -196,12 +196,12 @@ q:[
 ["Second cancer most often seen in inherited retinoblastoma","Osteosarcoma","Leukaemia","Wilms","Thyroid","RB1."],
 ["Commonest malignant tumour in the adult eye overall","Metastasis","Melanoma","Lymphoma","Retinoblastoma","Breast, lung."],
 ["Uveal melanoma spreads first to","Liver","Nodes of the neck","Bone","Brain","By blood: no lymphatics."],
-["Commonest malignant lid tumour","Basal cell carcinoma","Squamous","Sebaceous","Melanoma","Lower lid."],
-["Uveitis in a man of 70 that never clears with steroid","Lymphoma: vitreous tap, MRI brain","Sarcoid","HLA-B27","Toxoplasma","Masquerade."],
+["Commonest malignant lid tumour","Basal cell carcinoma","Squamous cell carcinoma","Sebaceous","Melanoma","Lower lid."],
+["Uveitis in a man of 70 that never clears with steroid","Lymphoma: vitreous tap, MRI brain","Sarcoid","HLA-B27 uveitis: more steroid drops","Toxoplasma","Masquerade."],
 ["Ring of loss at the macula on hydroxychloroquine","Bull's-eye maculopathy","AMD","Central serous","Drusen","Screen yearly from 5 years."],
 ["Topiramate for 10 days, both eyes red, sudden short sight","Stop the drug","Iridotomy","Pilocarpine","Antibiotic","Ciliary body swells forward."],
 ["Lisch nodules","Neurofibromatosis 1","Tuberous sclerosis","NF2","Sturge-Weber","Iris."],
-["Rosettes most typical of retinoblastoma","Flexner-Wintersteiner","Homer Wright","Call-Exner","Verocay","With a lumen."]
+["Rosettes most typical of retinoblastoma","Flexner-Wintersteiner","Homer Wright (no lumen)","Call-Exner","Verocay","With a lumen."]
 ]};
 FULL["commu-op"]={n:[
 ["Who is blind?",[

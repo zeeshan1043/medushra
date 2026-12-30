@@ -26,10 +26,10 @@ q:[
 ["Boy, night pain gone with aspirin","Osteoid osteoma","Osteosarcoma","Ewing","Brodie","Nidus on CT."],
 ["Boy of 9, fever, shaft of the femur, onion skin","Ewing sarcoma","Osteosarcoma","Osteoid osteoma","Fibrous dysplasia","t(11;22)."],
 ["Sunburst near the knee, age 15. Spread is first to","Lung","Liver","Brain","Nodes","CT chest."],
-["Fluid levels on MRI in a child's bone lesion","Aneurysmal bone cyst","Simple cyst","Giant cell","Enchondroma","Blood layers."],
+["Fluid levels on MRI in a child's bone lesion","Aneurysmal bone cyst","Simple (unicameral) cyst","Giant cell","Enchondroma","Blood layers."],
 ["Osteosclerotic (dense) metastases in a man of 70","Prostate","Kidney","Thyroid","Lung","PSA."],
-["Biopsy of a suspected bone sarcoma should be done","After imaging, by the treating centre","At once in the clinic","By open cut anywhere","Never","Track is removed."],
-["Tumour with popcorn calcium in the pelvis, age 55","Chondrosarcoma: surgery","Ewing: chemo","Myeloma","Chordoma","Resists chemo and radiation."],
+["Biopsy of a suspected bone sarcoma should be done","After imaging, by the treating centre","At once, by whoever sees the child first","By open cut anywhere","Never","Track is removed."],
+["Tumour with popcorn calcium in the pelvis, age 55","Chondrosarcoma: surgery","Ewing sarcoma: chemotherapy","Myeloma","Chordoma","Resists chemo and radiation."],
 ["Fallen leaf sign","Simple bone cyst","Giant cell tumour","Osteosarcoma","Fibrous dysplasia","Broken piece sinks in fluid."]
 ]};
 FULL["metab-or"]={n:[
@@ -56,15 +56,15 @@ FULL["metab-or"]={n:[
 {r:[["Break from standing height or less, after 50","FRAGILITY fracture: treat the SKELETON"],["Spine film: D12, L1 wedged, D8 old","The commonest fracture is the one never reported"],["Red flags? weight, fever, night pain; PROTEIN electrophoresis, calcium, ALP, TSH, vitamin D","Vitamin D 9; rest clear: not myeloma"],["T-score -3.6; three breaks, one new, on steroid","VERY HIGH risk"],["Vitamin D up first, then TERIPARATIDE 18 to 24 months","Then zoledronate: gains vanish if nothing follows"],["Asthma: inhaler first, fewer tablets","Steroid is still thinning her"],["Pain: brace short time, walk; no bed rest","Cement (vertebroplasty) seldom"],["Home: light, mat, shoes, cataract, tai chi","Falls break bones"],["Who should have asked at 62?","Whoever put on the first plaster"]]}]]],
 q:[
 ["Normal calcium, phosphate, ALP; thin bones, wedge fracture","Osteoporosis","Osteomalacia","Paget","Hyperparathyroidism","Only mass is lost."],
-["Low calcium, low phosphate, high PTH, high ALP, bone pain","Vitamin D deficiency osteomalacia","Osteoporosis","Paget","Hypoparathyroidism","Looser zones."],
-["Child with bowed legs, very low phosphate, normal calcium and PTH","X-linked hypophosphataemia","Vitamin D lack","Renal failure","Scurvy","Burosumab."],
+["Low calcium, low phosphate, high PTH, high ALP, bone pain","Vitamin D deficiency osteomalacia","Postmenopausal osteoporosis","Paget","Hypoparathyroidism","Looser zones."],
+["Child with bowed legs, very low phosphate, normal calcium and PTH","X-linked hypophosphataemia","Lack of vitamin D in the diet","Renal failure","Scurvy","Burosumab."],
 ["Drug that must not be stopped without a follow-on","Denosumab","Alendronate","Zoledronate","Calcium","Rebound spine fractures."],
-["Romosozumab is avoided after","A recent heart attack or stroke","Wrist fracture","Cataract surgery","Thyroidectomy","Black-box."],
+["Romosozumab is avoided after","A recent heart attack or stroke","Wrist fracture","A recent cataract operation","Thyroidectomy","Black-box."],
 ["Isolated high ALP, big skull, deaf at 70","Paget disease","Osteomalacia","Myeloma","Fluorosis","Zoledronate."],
 ["Bony lumps at the finger end joints","Osteoarthritis","Rheumatoid","Gout","Scleroderma","Heberden."],
 ["Stick for a painful right hip is held in the","Left hand","Right hand","Either","Both","Cuts the load."],
 ["Hot swollen midfoot, little pain, diabetic, no wound","Charcot foot: cast","Cellulitis: antibiotic only","Gout","Clot","Protect from load."],
-["Loss of bone on the thumb side of the middle phalanges","Hyperparathyroidism","Rickets","Scurvy","Gout","Subperiosteal."]
+["Loss of bone on the thumb side of the middle phalanges","Hyperparathyroidism","Rickets from lack of vitamin D","Scurvy","Gout","Subperiosteal."]
 ]};
 FULL["child-or"]={n:[
 ["The hip by age",[
@@ -91,11 +91,11 @@ q:[
 ["Test that puts a dislocated hip back in a newborn","Ortolani","Barlow","Galeazzi","Thomas","Clunk in."],
 ["DDH at 3 months: treatment","Pavlik harness","Double nappies","Spica","Open surgery","90% success."],
 ["Last deformity corrected in clubfoot","Equinus","Cavus","Adductus","Varus","CAVE."],
-["Commonest reason that clubfoot returns","Not wearing the boots and bar","Too few plasters","Tendon cut","Early walking","Nights to 4 to 5 years."],
+["Commonest reason that clubfoot returns","Not wearing the boots and bar","Cutting of the Achilles tendon","Tendon cut","Early walking","Nights to 4 to 5 years."],
 ["Curve of 32° in a girl of 12, still growing","Brace","Surgery","Reassure","Exercise only","25 to 45."],
 ["Best image for DDH at 6 weeks","Ultrasound","X-ray","MRI","CT","Head is cartilage."],
 ["Bow legs in a well child of 18 months, both sides","Normal: review","Osteotomy","Brace","Vitamin D for all","Straight by 2."],
-["High-arched feet that worsen in a boy of 10","Look for nerve or cord disease","Insoles","Normal","Flat-foot shoes","CMT."]
+["High-arched feet that worsen in a boy of 10","Look for nerve or cord disease","Insoles and shoes with an arch","Normal","Flat-foot shoes","CMT."]
 ]};
 FULL["spine-or"]={n:[
 ["Back pain: find the few",[
@@ -128,8 +128,8 @@ q:[
 ["Arms weaker than legs after an old man falls on his chin","Central cord","Anterior cord","Brown-Sequard","Posterior cord","Hands last."],
 ["Leg pain on walking, eased by leaning on a trolley, good pulses","Lumbar stenosis","Artery disease","Hip arthritis","Disc","Flexion opens the canal."],
 ["Collar on the Scotty dog","Spondylolysis","Burst fracture","Ankylosing","TB","Pars break."],
-["Paraplegic at T4: pounding headache, BP 230","Sit up, check the catheter","Lie flat","CT head first","Diuretic","Dysreflexia."],
-["Man of 26, stiff back for 2 hours each dawn, better after a run","MRI of sacroiliac joints","MRI for disc","Rest","Bone scan","Axial spondyloarthritis."]
+["Paraplegic at T4: pounding headache, BP 230","Sit up, check the catheter","Lie flat","CT of the head before all else","Diuretic","Dysreflexia."],
+["Man of 26, stiff back for 2 hours each dawn, better after a run","MRI of sacroiliac joints","MRI of the lumbar discs","Rest","Bone scan","Axial spondyloarthritis."]
 ]};
 FULL["sport-or"]={n:[
 ["The knee",[
@@ -158,7 +158,7 @@ q:[
 ["New mother, pain at the thumb side of the wrist","De Quervain: splint, inject","Scaphoid fracture","Carpal tunnel","Arthritis","Finkelstein."],
 ["Cannot bend the end joint of a finger after a cut","FDP cut","FDS cut","Lumbrical","Median nerve","Test each alone."],
 ["No man's land is flexor zone","II","I","III","V","Skilled repair."],
-["Best way to carry a cut-off finger","Damp gauze, sealed bag, on iced water","Straight on ice","In spirit","In warm saline","No frostbite."],
+["Best way to carry a cut-off finger","Damp gauze, sealed bag, on iced water","Straight on ice cubes in a box","In spirit","In warm saline","No frostbite."],
 ["Pulleys that must be preserved","A2 and A4","A1 and A3","A1 and A5","C1","Bowstringing."],
 ["Best sign on examination for an ACL tear","Lachman","Anterior drawer","McMurray","Apley","At 20 to 30°."]
 ]};
@@ -189,7 +189,7 @@ q:[
 ["Claw is worse when the ulnar cut is at the","Wrist","Elbow","Axilla","Palm","Paradox."],
 ["Foot drop with weak inversion and hip abduction","L5 root","Common peroneal","Femoral","Tibial","Above the knee."],
 ["Pelvis drops on the left when standing on the right leg","Right superior gluteal nerve","Left superior gluteal","Right inferior gluteal","Left femoral","Trendelenburg."],
-["Burning outer thigh, normal power, tight belt","Meralgia paraesthetica","L3 disc","Femoral","Hip arthritis","Lateral cutaneous."],
+["Burning outer thigh, normal power, tight belt","Meralgia paraesthetica","L3 disc prolapse","Femoral","Hip arthritis","Lateral cutaneous."],
 ["Thick nerve behind the elbow with a numb pale patch","Leprosy","Cubital tunnel","Neurofibroma","Diabetes","Steroid + MDT."],
 ["Splint for ulnar claw","Knuckle bender","Cock-up","Aeroplane","Thumb spica","Stops hyperextension."]
 ]};
@@ -220,10 +220,10 @@ q:[
 ["Gallows traction is for a femur fracture at age","Under 2 years","5 years","10 years","Adult","Under 12 to 15 kg."],
 ["A patella fracture is fixed by","Tension band wiring","Nail","DHS","K-wire alone","Pull becomes compression."],
 ["Stick for left knee pain goes in the","Right hand","Left hand","Either hand","Both","Opposite."],
-["Safe position of the hand in a splint","Wrist up, knuckles bent, fingers straight","All bent","All straight","Wrist down","Ligaments kept long."],
+["Safe position of the hand in a splint","Wrist up, knuckles bent, fingers straight","Wrist, knuckles and fingers all bent","All straight","Wrist down","Ligaments kept long."],
 ["Amputation through the ankle keeping the heel pad","Syme","Chopart","Lisfranc","Pirogoff only","End-bearing."],
 ["Most useful joint to save in a leg amputation","Knee","Ankle","Hip","Toe","Energy cost."],
 ["Pain in the lost foot after amputation. First","Mirror therapy, gabapentin","Cut higher","Morphine for life","Nothing: it is imagined","Real pain."],
-["Wrist drop after weeks on crutches","Weight on the armpits","Stroke","Carpal tunnel","Fracture","Radial nerve, triceps too."],
+["Wrist drop after weeks on crutches","Weight on the armpits","Stroke in the motor cortex","Carpal tunnel","Fracture","Radial nerve, triceps too."],
 ["Absolute stability is given by","Compression plate","Locked nail","Frame","Plaster","Heals without callus."]
 ]};

@@ -31,7 +31,7 @@ q:[
 ["Cannot read but can write; right field lost","Left PCA","Left MCA lower","Right PCA","ACA","Splenium too."],
 ["Cerebellar bleed of 4 cm, drowsy","Surgical removal","Ventricular drain alone","Mannitol and wait","tPA","Brain stem is at risk."],
 ["TIA yesterday, right carotid 82%. Best","Endarterectomy within 2 weeks","Aspirin for life only","Stent in 3 months","Warfarin","Risk is front-loaded."],
-["Pure weakness of face, arm, leg, alert, speech slurred, no field loss","Lacune in internal capsule","MCA stem clot","PCA clot","Cortex","Small vessel."],
+["Pure weakness of face, arm, leg, alert, speech slurred, no field loss","Lacune in internal capsule","Clot in the stem of the MCA","PCA clot","Cortex","Small vessel."],
 ["MCA stroke, 46 years, drowsy on day 2, shift 8 mm","Hemicraniectomy","Steroid","Lysis","Watch","Halves deaths under 60."]
 ]};
 FULL["headache-med"]={n:[
@@ -59,8 +59,8 @@ q:[
 ["Woman of 70, jaw pain on chewing, sight dimmed. First","High-dose steroid today","Biopsy, then decide","CT","NSAID","Biopsy stays positive for 2 weeks."],
 ["Thunderclap at 3 h, CT normal by a neuroradiologist","SAH is excluded","LP must follow","MRA","Repeat CT at 12 h","Within 6 hours; keep dissection, RCVS in mind."],
 ["Drug that improves outcome after SAH","Nimodipine","Magnesium","Dexamethasone","Tranexamic acid","21 days."],
-["Headache when standing, gone in bed, after epidural","Blood patch if it lasts","Acetazolamide","CT","Shunt","Low pressure."],
-["Heavy girl of 22 on doxycycline, swollen discs, normal MRI, MRV","Stop drug, acetazolamide, weight loss","Steroid","Triptan","LP only","Watch her fields."],
+["Headache when standing, gone in bed, after epidural","Blood patch if it lasts","Acetazolamide and rest","CT","Shunt","Low pressure."],
+["Heavy girl of 22 on doxycycline, swollen discs, normal MRI, MRV","Stop drug, acetazolamide, weight loss","Go on with doxycycline, add a triptan","Triptan","LP only","Watch her fields."],
 ["Stabs in the cheek on shaving, normal examination","Carbamazepine","Amitriptyline","Sumatriptan","Prednisolone","Trigeminal neuralgia."],
 ["Day 8 after SAH: Na 124, weight falls, urine 6 L","Give salt and fluid","Restrict water","Tolvaptan","Furosemide","Cerebral salt wasting."],
 ["12 short attacks a day round the eye; vanishes with one drug","Indomethacin","Verapamil","Lithium","Oxygen","Paroxysmal hemicrania."]
@@ -87,12 +87,12 @@ FULL["seizure-med"]={n:[
 q:[
 ["Eyes shut, head side to side, 12 minutes, normal lactate","Functional seizure","Tonic-clonic status","Faint","Absence","Video EEG proves it."],
 ["Status, lorazepam x 2 failed. Next","Levetiracetam 60 mg/kg","Diazepam again","Propofol at once","Phenobarbital tablet","Or valproate, fosphenytoin."],
-["Girl of 16 drops her brush each morning, one big fit after a party","Juvenile myoclonic epilepsy","Absence","Focal epilepsy","Tic","Levetiracetam in girls."],
+["Girl of 16 drops her brush each morning, one big fit after a party","Juvenile myoclonic epilepsy","Absence","Focal epilepsy of the temporal lobe","Tic","Levetiracetam in girls."],
 ["Drug that makes JME worse","Carbamazepine","Valproate","Levetiracetam","Topiramate","Also phenytoin."],
 ["Falls backward in year 1, cannot look down","PSP","Parkinson","MSA","Lewy body","Midbrain like a hummingbird."],
 ["Sways daily, sees children in the room, stiff after haloperidol","Lewy body dementia","Alzheimer","Vascular","CJD","Neuroleptic sensitivity."],
-["Magnetic walk, wet, slow; big ventricles. Test","Tap 30 mL and watch him walk","Levodopa trial","Amyloid PET","EEG","Shunt if better."],
-["Main danger of lecanemab","Brain swelling and microbleeds","Liver failure","Marrow failure","Fits","ARIA."],
+["Magnetic walk, wet, slow; big ventricles. Test","Tap 30 mL and watch him walk","Levodopa for 3 months","Amyloid PET","EEG","Shunt if better."],
+["Main danger of lecanemab","Brain swelling and microbleeds","Failure of the liver and marrow","Marrow failure","Fits","ARIA."],
 ["Two good drugs failed in temporal epilepsy with hippocampal sclerosis","Refer for surgery","Try a sixth drug","Stop drugs","Ketogenic diet first","Class 1 evidence."]
 ]};
 FULL["mening-med"]={n:[
@@ -120,10 +120,10 @@ FULL["mening-med"]={n:[
 {r:[["Low sugar ratio 0.15, lactate 6","Not a virus"],["Three suspects","PART-TREATED pneumococcus, LISTERIA (58, diabetic, brain stem nerve), TB"],["Give all at once","CEFTRIAXONE + VANCOMYCIN + AMPICILLIN + DEXAMETHASONE + ACICLOVIR until PCR"],["Send","PCR panel, CBNAAT Ultra (big volume, 6 mL+), CrAg, HIV, blood cultures"],["MRI: exudate at the base, small thalamic infarct","TB climbs"],["Ultra: MTB trace +","HRZE, go on with dexamethasone; stop the rest"],["If all nil and not better in 48 h","Repeat LP: TB cells turn to lymphocytes, sugar falls"]]},
 {x:"Blood in CSF: take 1 white cell off for each 500 to 1,000 red, and 1 mg protein for each 1,000."}]]],
 q:[
-["Meningitis likely, GCS 9, CT is 40 minutes away. First","Blood culture, dexamethasone, antibiotics","CT","LP","MRI","Then CT, then LP."],
-["Add ampicillin for whom?","Woman of 32 weeks pregnant","Boy of 8","Man of 25","Girl of 15","Listeria."],
+["Meningitis likely, GCS 9, CT is 40 minutes away. First","Blood culture, dexamethasone, antibiotics","CT, then lumbar puncture, then antibiotics","LP","MRI","Then CT, then LP."],
+["Add ampicillin for whom?","Woman of 32 weeks pregnant","Boy of 8","Healthy man of 25 in a hostel","Girl of 15","Listeria."],
 ["Dexamethasone helps most in meningitis by","Pneumococcus","Meningococcus","Listeria","Virus","Deafness and death."],
-["Young woman: hears voices, then fits, mouth writhes, BP swings; CSF lymphocytes","Anti-NMDA encephalitis: scan the ovary","HSV","Schizophrenia","Rabies","Teratoma."],
+["Young woman: hears voices, then fits, mouth writhes, BP swings; CSF lymphocytes","Anti-NMDA encephalitis: scan the ovary","HSV","First episode of schizophrenia","Rabies","Teratoma."],
 ["Man of 63, brief jerks of one arm and face, Na 124, forgetful","LGI1 antibody","NMDA","CJD","HSV","Steroid works fast."],
 ["Smooth ring lesion, bright on diffusion","Abscess","Glioma","Toxoplasma","Infarct old","Thick pus holds water still."],
 ["CSF: 60 lymphocytes, sugar normal, protein 60, lactate 1.6","Viral","TB","Bacterial","Fungal","Enterovirus."],
@@ -153,11 +153,11 @@ FULL["ms-cord"]={n:[
 q:[
 ["Cannot turn right eye in, left eye jerks out; same on the other side; woman of 25","Multiple sclerosis","Myasthenia","Third nerve palsy","Stroke","Bilateral INO."],
 ["New fifth site for MS in the 2024 criteria","Optic nerve","Thalamus","Basal ganglia","Peripheral nerve","By MRI, OCT or VEP."],
-["Myelitis over 6 segments, hiccup for days","Aquaporin-4 antibody","CSF bands","ANA only","B12","NMOSD."],
-["Left leg weak, left position lost, right leg feels no pain","Left half of the cord","Right half","Anterior cord","Central cord","Brown-Sequard."],
+["Myelitis over 6 segments, hiccup for days","Aquaporin-4 antibody","CSF bands","Anti-nuclear antibody","B12","NMOSD."],
+["Left leg weak, left position lost, right leg feels no pain","Left half of the cord","Right half","Anterior two thirds of the cord","Central cord","Brown-Sequard."],
 ["After aortic surgery: paralysed, no pain sense, position kept","Anterior spinal artery","Central cord","Posterior cord","Cauda equina","Adamkiewicz."],
 ["Knee jerks lost, plantars up, position lost, uses laughing gas","B12 deficiency","MS","Tabes","Friedreich only","Nitrous oxide spoils B12."],
-["Breast cancer, back pain, legs weak since morning. First","Dexamethasone and MRI whole spine","X-ray and rest","LP","Bone scan next week","Hours count."],
+["Breast cancer, back pain, legs weak since morning. First","Dexamethasone and MRI whole spine","X-ray of the back and bed rest","LP","Bone scan next week","Hours count."],
 ["Loss of pain in a cape, burnt fingers, wasted hands","Syringomyelia","MND","Leprosy","Cervical rib","Chiari 1."],
 ["Severe optic attack not better after 5 days of steroid","Plasma exchange","Interferon","More tablets","Wait","Start early."]
 ]};
@@ -188,10 +188,10 @@ q:[
 ["Eyes cannot move, unsteady, no reflexes. Antibody","GQ1b","GM1","AChR","MuSK","Miller Fisher."],
 ["Droop worse by evening, better with ice. AChR nil. Next","MuSK antibody","CK","Nerve biopsy","MRI brain only","About 40% of the rest."],
 ["Myasthenia with sore throat got worse on","Azithromycin","Amoxicillin","Paracetamol","Cefalexin","Also quinolone, aminoglycoside."],
-["Weak thighs, dry mouth, reflex comes back after effort","Lambert-Eaton: scan the chest","Myasthenia","Polymyositis","MND","Small cell cancer."],
+["Weak thighs, dry mouth, reflex comes back after effort","Lambert-Eaton: scan the chest","Myasthenia: pyridostigmine","Polymyositis","MND","Small cell cancer."],
 ["Weak, wasted hand, brisk jerks in the same arm, tongue twitching, normal feeling","ALS","Cervical spondylosis","Syrinx","Leprosy","UMN + LMN."],
 ["Violet lids, scaly knuckles, CK 4,000, age 58. Also do","Cancer search","Nerve conduction","Skin patch test","Sweat test","Ovary, lung, gut."],
-["Man of 40, bald, cataract, slow to let go, faints","Myotonic dystrophy: ECG","Becker","FSHD","Myasthenia","Pacemaker may save him."],
+["Man of 40, bald, cataract, slow to let go, faints","Myotonic dystrophy: ECG","Becker dystrophy: echo","FSHD","Myasthenia","Pacemaker may save him."],
 ["Wasted thighs, cannot make a fist, 66 years, no reply to steroid","Inclusion body myositis","Dermatomyositis","Statin","PMR","Finger flexors and quadriceps."]
 ]};
 FULL["ra-spa"]={n:[
@@ -216,12 +216,12 @@ FULL["ra-spa"]={n:[
 q:[
 ["Joint that RA spares","DIP","MCP","Wrist","PIP","DIP: OA, psoriasis."],
 ["Most specific blood test for RA","Anti-CCP","RF","ANA","ESR","95%, may come years early."],
-["Bamboo spine, painful red eye. Drug to avoid","Secukinumab with active Crohn","Adalimumab","Naproxen","Infliximab","IL-17 blockers worsen Crohn."],
-["Pencil-in-cup, pitted nails","Psoriatic arthritis","RA","Gout","OA","DIP joints."],
-["Crystals: rhomboid, weakly positive, in a man of 38. Test","Ferritin, calcium, magnesium","Urate","Anti-CCP","HLA-B27","CPPD in the young."],
+["Bamboo spine, painful red eye. Drug to avoid","Secukinumab with active Crohn","Adalimumab","Naproxen","Adalimumab with methotrexate","IL-17 blockers worsen Crohn."],
+["Pencil-in-cup, pitted nails","Psoriatic arthritis","Rheumatoid arthritis","Gout","OA","DIP joints."],
+["Crystals: rhomboid, weakly positive, in a man of 38. Test","Ferritin, calcium, magnesium","Urate, creatinine, lipids","Anti-CCP","HLA-B27","CPPD in the young."],
 ["Gout attack while on allopurinol","Go on, treat the attack","Stop allopurinol","Double it today","Change to febuxostat now","Stopping stretches the attack."],
 ["Knee fluid 82,000 cells and urate crystals","Treat as septic too","Colchicine only","Steroid into the joint","Repeat in a week","Both may be there."],
-["Before anaesthesia in long RA do","Flexion-extension X-ray of the neck","ECG only","Lung CT","Bone scan","C1-C2 subluxation."],
+["Before anaesthesia in long RA do","Flexion-extension X-ray of the neck","ECG only","High-resolution CT of the lungs","Bone scan","C1-C2 subluxation."],
 ["RA, large spleen, neutrophils 700, leg ulcer","Felty syndrome","Lymphoma only","Caplan","Still disease","Methotrexate, rituximab, G-CSF."],
 ["Methotrexate for pure spinal disease is","Of no use","First choice","Better than NSAID","Given with steroid","NSAID, then TNF or IL-17."]
 ]};
@@ -252,7 +252,7 @@ q:[
 ["Lupus: fever, CRP 180. Think first of","Infection","Flare","Drug fever","Lymphoma","CRP stays low in most flares."],
 ["Which drug should every lupus patient take?","Hydroxychloroquine","Prednisolone 20 mg","Azathioprine","Aspirin","Fewer flares, clots, deaths."],
 ["Scleroderma, BP 220/130, creatinine 4, schistocytes","Captopril","Steroid","Plasma exchange","Labetalol only","Renal crisis."],
-["APTT 68 s, no gain on mixing, two lost pregnancies","Antiphospholipid syndrome","Haemophilia","Von Willebrand","Factor XII lack","Clots, does not bleed."],
+["APTT 68 s, no gain on mixing, two lost pregnancies","Antiphospholipid syndrome","Haemophilia","Von Willebrand disease","Factor XII lack","Clots, does not bleed."],
 ["Woman of 27, tired arms, no radial pulse, bruit","Takayasu","Buerger","PAN","Atheroma","Steroid + tocilizumab or TNF."],
 ["Asthma, eosinophils 9,000, foot drop, MPO +","EGPA","GPA","PAN","ABPA","Mepolizumab."],
 ["PAN never affects","Lung","Kidney","Nerve","Testis","And ANCA is nil."],
@@ -288,7 +288,7 @@ q:[
 ["MAP goal at 78 years in septic shock (2026)","60 to 65","75 to 85","90","50","Less pressor, less harm."],
 ["CVP high, output low, resistance high, clear lungs, 5 days after hip surgery","Pulmonary embolism","Sepsis","Bleeding","Spinal shock","Obstructive."],
 ["BP 84/50, pulse 52, warm legs, after a fall from height","Neurogenic shock","Bleeding","Tamponade","Sepsis","But look for bleeding first."],
-["First sign of a 20% blood loss","Narrow pulse pressure, fast pulse","Low systolic","No urine","Coma","Class 2."],
+["First sign of a 20% blood loss","Narrow pulse pressure, fast pulse","Low systolic blood pressure","No urine","Coma","Class 2."],
 ["Add in shock on rising noradrenaline","Hydrocortisone 200 mg a day","Dexamethasone 16 mg","Vitamin C","Bicarbonate","Shock ends sooner."],
 ["Bedside sign that tells enough fluid, tested in ANDROMEDA-SHOCK","Capillary refill","CVP","Urine colour","Lactate only","Under 3 seconds."],
 ["Pus above a ureter stone. Besides antibiotics","Drain within hours","Lithotripsy now","Wait 3 days","Fluids only","Nephrostomy or stent."],
@@ -350,8 +350,8 @@ q:[
 ["White matter patches, no swelling, slow weakness of one side, CD4 60","PML","Toxoplasma","HIV dementia","TB","JC virus."],
 ["Floaters, white and red along vessels, CD4 18","CMV retinitis","Toxoplasma","HIV retinopathy","Zoster","Valganciclovir."],
 ["Purple papules with neutrophils and silver-stained rods","Bacillary angiomatosis","Kaposi","Pyogenic granuloma","Cryptococcus","Doxycycline."],
-["TB in HIV with CD4 25 shows on X-ray","Nodes, lower zone shadow or clear","Apex cavity","Calcified node","Fibrosis","No immunity, no cavity."],
-["ART week 4, TB node grows, virus is falling","IRIS: go on with both","Failure","Resistance","Stop ART","Prednisolone if big."],
+["TB in HIV with CD4 25 shows on X-ray","Nodes, lower zone shadow or clear","A cavity at the top of the right lung","Calcified node","Fibrosis","No immunity, no cavity."],
+["ART week 4, TB node grows, virus is falling","IRIS: go on with both","Treatment failure: change all drugs","Resistance","Stop ART","Prednisolone if big."],
 ["Asymptomatic, blood CrAg +, CD4 60. Next","Lumbar puncture","ART today","Amphotericin for all","Repeat in a month","Then fluconazole if CSF is clean."]
 ]};
 FULL["poison-med"]={n:[
@@ -376,13 +376,13 @@ FULL["poison-med"]={n:[
 {r:[["Oxygen, suck, ATROPINE 3 mg NOW","Old advice to 'oxygenate first' cost lives"],["5 min: wet. 6 mg. 5 min: 12 mg. 5 min: 24 mg","Chest dry, pulse 96: total 45 mg: right"],["Drip 5 mg/h","Look every 15 min, then hourly"],["PRALIDOXIME 2 g over 30 min, 500 mg/h","By 24 to 48 h"],["Strip, soap; bag the clothes","Staff: gloves, air"],["Day 2: awake, dry; cannot lift his head, breath shallow","INTERMEDIATE syndrome: tube, 7 to 14 days; atropine does not help this"],["Day 12: off","Talk: debt, drink, mood; psychiatry before home; ask the family to lock up pesticides"],["Week 3: foot drop?","Neuropathy"]]},
 {x:"Pupil may stay small for days, and one eye may be wide from splash. Dry lungs, not pupils, are the goal of atropine."}]]],
 q:[
-["End point for atropine in organophosphate poisoning","Clear chest, pulse over 80","Wide pupils","Dry mouth","Pulse 140","Bronchorrhoea kills."],
-["Day 3 after pesticide: cannot lift his neck, shallow breath, chest dry","Intermediate syndrome: ventilate","More atropine","Delayed neuropathy","GBS","Neuromuscular failure."],
+["End point for atropine in organophosphate poisoning","Clear chest, pulse over 80","Wide pupils and a dry mouth","Dry mouth","Pulse 140","Bronchorrhoea kills."],
+["Day 3 after pesticide: cannot lift his neck, shallow breath, chest dry","Intermediate syndrome: ventilate","Too little atropine: double the dose","Delayed neuropathy","GBS","Neuromuscular failure."],
 ["Paracetamol, time unknown, ALT 340","Give N-acetylcysteine now","Wait for level","Charcoal only","Liver transplant","Do not wait."],
 ["QRS 160 ms, fits, wide pupils, dry skin","Sodium bicarbonate","Phenytoin","Flumazenil","Physostigmine","Tricyclic."],
-["Slow pulse, block, sugar 320 after tablets","Calcium channel blocker","Beta blocker","Digoxin","Clonidine","High-dose insulin."],
+["Slow pulse, block, sugar 320 after tablets","Calcium channel blocker","Beta blocker taken in excess","Digoxin","Clonidine","High-dose insulin."],
 ["Family of four, headache, vomiting, coal fire, SpO2 99%","Carbon monoxide","Food poisoning","Migraine","Methanol","Measure carboxyhaemoglobin."],
-["Snake bite 1 hour ago, no swelling, clot test normal","Observe 24 hours, repeat test","10 vials now","2 vials to be safe","Send home","Antivenom only for signs."],
+["Snake bite 1 hour ago, no swelling, clot test normal","Observe 24 hours, repeat test","10 vials now","2 vials now, to be safe, then home","Send home","Antivenom only for signs."],
 ["Aspirin: pH 7.31, drowsy, level 88. Best","Dialysis","Charcoal only","Intubate first","Paracetamol","Brain signs."],
 ["Drank toilet cleaner 3 hours ago, drooling","Scope within 24 hours","Make him vomit","Neutralise with alkali","Pass a blind tube","Grade the burn."],
 ["Shaking at 60 hours after the last drink, sees insects, 39 °C","Delirium tremens","Wernicke","Hepatic coma","Datura","High-dose benzodiazepine."]

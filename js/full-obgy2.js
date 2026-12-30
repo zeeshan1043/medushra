@@ -23,10 +23,10 @@ FULL["malpres-og"]={n:[
 {r:[["Late, frank, right size, good pains, proven pelvis","Vaginal birth is reasonable: ask her"],["Most senior hands, baby doctor, theatre warned","Do not break the waters"],["Full: push only with urge","HANDS OFF to the navel"],["Legs straight: PINARD","Keep back in front"],["Arms up: LOVSET","Never pull: pulling lifts the arms and head"],["Let it HANG till the hair line shows","Then MAURICEAU: born in 3 minutes"],["Baby's hips: scan at 6 weeks","Breech: hip dysplasia even after caesarean"],["What was missed?","Belly felt at 36 weeks: turning would have been offered"]]}]]],
 q:[
 ["Best week to offer turning a breech in a first pregnancy","36","32","39","41","50% success."],
-["Shoulder stuck: first move","McRoberts with suprapubic pressure","Fundal pressure","Pull harder","Zavanelli","Most succeed."],
+["Shoulder stuck: first move","McRoberts with suprapubic pressure","Fundal pressure and a hard pull","Pull harder","Zavanelli","Most succeed."],
 ["Chin behind, full, good pains, not turning","Caesarean","Vacuum","Wait 4 h","Forceps","Cannot extend further."],
 ["Arms beside the head in breech","Lovset","Pinard","Prague","Wigand","Turn 180°."],
-["Loop of cord felt, 5 cm, heart 70","Push the head up, caesarean","Push cord back","Oxytocin","Wait","Keep the hand in."],
+["Loop of cord felt, 5 cm, heart 70","Push the head up, caesarean","Push the cord back, start oxytocin","Oxytocin","Wait","Keep the hand in."],
 ["Breech type with most cord falls","Footling","Frank","Complete","Kneeling frank","15%."],
 ["Transverse lie in labour, live baby","Caesarean","Internal turning","Oxytocin","Vacuum","No other way at term."],
 ["Baby's arm turned in, hangs, after dystocia","Erb palsy C5, 6","Klumpke","Radial","Fracture","Most recover."],
@@ -57,7 +57,7 @@ FULL["operat-og"]={n:[
 "First baby, full 3 hours, tired. Head 1/5 above, station +1, occiput thought 'left front'. Vacuum: cup slipped twice in 3 pulls. The junior reaches for forceps.",
 {r:[["STOP and feel again","EAR points to the back: it is OCCIPUT POSTERIOR: cup sat on the forehead"],["2 slips, 3 pulls: vacuum is over","Third try risks a scalp bleed"],["1/5 above, station +1, moulding ++","Not low: forceps after failed vacuum multiplies skull bleeds"],["CAESAREAN; tell theatre the head is deep","Hand from below, or pull by the breech, Fetal Pillow"],["Tranexamic acid, second person","Lower segment tears to the side: ureter near"],["Baby: head size each hour for 12 h, vitamin K","Boggy swelling = subgaleal"],["Talk with her next day","Write: next time likely 60 to 70% vaginal"]]}]]],
 q:[
-["Vacuum cup centre goes on","Midline, 3 cm in front of the back fontanelle","Front fontanelle","Side of head","Back fontanelle","Flexion point."],
+["Vacuum cup centre goes on","Midline, 3 cm in front of the back fontanelle","Front fontanelle, a little to one side","Side of head","Back fontanelle","Flexion point."],
 ["Instrument not used at 32 weeks","Vacuum","Wrigley forceps","Piper","Simpson","Under 34 weeks."],
 ["Cut that means caesarean always next time","Classical","Low across","Joel-Cohen skin","Pfannenstiel","Rupture 4 to 9%."],
 ["First sign of scar rupture","Bad heart trace","Shock","Pain","Bleeding","70%."],
@@ -65,8 +65,8 @@ q:[
 ["Inner sphincter torn too, rectum lining whole","3c","3a","3b","4","Repair in theatre."],
 ["Antibiotic in caesarean is given","Before the skin cut","After the cord","At closing","Next day","Within 60 min."],
 ["Forceps made for turning","Kielland","Wrigley","Piper","Simpson","No pelvic curve."],
-["Strongest sign that a birth after caesarean will succeed","A past vaginal birth","Age under 25","Small baby","Epidural","Over 85%."],
-["Headache worse on sitting, day 2 after spinal, no fits, BP fine","Epidural blood patch if not settled","Magnesium","CT first","Antibiotic","Low pressure headache."]
+["Strongest sign that a birth after caesarean will succeed","A past vaginal birth","Mother's age under 25","Small baby","Epidural","Over 85%."],
+["Headache worse on sitting, day 2 after spinal, no fits, BP fine","Epidural blood patch if not settled","Magnesium sulphate for 24 hours","CT first","Antibiotic","Low pressure headache."]
 ]};
 FULL["pph-og"]={n:[
 ["The line has moved",[
@@ -97,8 +97,8 @@ q:[
 ["Tranexamic acid helps if given within","3 hours","12 hours","24 hours","6 hours","WOMAN trial."],
 ["Shock out of proportion, fundus not felt, mass at the vulva","Uterine inversion","Fibroid","Prolapse","Clot","Push back at once."],
 ["Drugs fail, belly open, soft uterus that shrinks when pressed","B-Lynch stitch","Hysterectomy","Iliac ligature first","Pack","Compression test."],
-["Commonest cause of secondary PPH","Infection with bits left","Atony","Fibroid","Clotting fault","Antibiotic first."],
-["Inverted uterus with placenta attached","Replace, then remove the placenta","Remove first","Cut the ring","Wait","Else it bleeds more."],
+["Commonest cause of secondary PPH","Infection with bits left","Atony of the uterus as in the first day","Fibroid","Clotting fault","Antibiotic first."],
+["Inverted uterus with placenta attached","Replace, then remove the placenta","Remove the placenta first, then replace","Cut the ring","Wait","Else it bleeds more."],
 ["Never give ergometrine if","BP is 160/100","She has asthma","Diabetes","Epilepsy","Vessel spasm."],
 ["Shock index = 1.1 means","Significant blood loss","Normal after birth","Fever","Pain","Pulse over systolic; normal to 0.9."]
 ]};
@@ -126,12 +126,12 @@ FULL["puerp-og"]={n:[
 "Day 9 after caesarean at a small nursing home. Shivers, 39.1, pulse 122, BP 92/58, tender lower belly, foul discharge. Wound looks clean. Sent home with paracetamol yesterday.",
 {r:[["Pulse 122, BP 92, breath 26","SEPSIS: the clock starts"],["Culture blood, womb, urine; lactate 3.8","5 minutes"],["CLINDAMYCIN 900 + GENTAMICIN; very ill: carbapenem + clindamycin","Within the hour"],["Ringer 30 mL/kg; noradrenaline if still low","High-care bed"],["Scan: 4 cm of tissue, gas specks","EMPTY the womb after first doses, soft suction"],["48 h: still 38.8, looks fair","Think abscess, PELVIC VEIN clot: CT; heparin"],["Baby feeds","These drugs are safe"],["Heparin guard for 6 weeks","Caesarean + sepsis"]]}]]],
 q:[
-["Best drugs for endometritis after caesarean","Clindamycin + gentamicin","Amoxicillin","Ciprofloxacin","Metronidazole","95% settle in 72 h."],
-["Mastitis: advise","Go on feeding from that breast","Stop feeding","Bind the breast","Formula only","Emptying heals."],
+["Best drugs for endometritis after caesarean","Clindamycin + gentamicin","Amoxicillin + paracetamol","Ciprofloxacin","Metronidazole","95% settle in 72 h."],
+["Mastitis: advise","Go on feeding from that breast","Stop feeding until the fever has gone","Bind the breast","Formula only","Emptying heals."],
 ["Uterus cannot be felt above the pubis by day","14","3","7","42","Pelvic organ."],
 ["Mother hears voices that the baby is evil, day 6","Admit at once","Sertraline and review","Reassure","Yoga","Postpartum psychosis."],
 ["Pill to avoid in the first 6 weeks of feeding","Combined oestrogen","Progestin only","Levonorgestrel","Centchroman","Clots, less milk."],
-["Fever goes on 5 days on right drugs, no pus on CT","Septic pelvic thrombophlebitis","Drug fever","Malaria always","Mastitis","Add heparin."],
+["Fever goes on 5 days on right drugs, no pus on CT","Septic pelvic thrombophlebitis","Fever caused by the antibiotics","Malaria always","Mastitis","Add heparin."],
 ["Absolute bar to breast milk","Galactosaemia","Hepatitis C","Mastitis","HIV on treatment","No lactose."],
 ["Hormone that ejects milk","Oxytocin","Prolactin","Oestrogen","hPL","Sucking."],
 ["Tearful on day 4, sleeps, bonds","Blues: support","Depression: drug","Psychosis","Thyroid storm","Gone by 2 weeks."],
@@ -161,9 +161,9 @@ FULL["miscar-og"]={n:[
 q:[
 ["Bleeding at 8 weeks, os shut, heart seen","Threatened","Inevitable","Missed","Complete","90% go on."],
 ["Commonest chromosome fault in miscarriage","Autosomal trisomy","45,X","Triploidy","Translocation","45,X is the commonest single one."],
-["Embryo 5 mm, no heartbeat","Scan again in a week or more","Evacuate","Methotrexate","hCG once","Needs 7 mm."],
-["Three losses, lupus anticoagulant twice","Aspirin with heparin","Steroid","Progesterone","Warfarin","Start at a positive test."],
-["Unmarried woman, 15 weeks, pill failed. In India","One doctor may do it","Two needed","Board","Barred","2021 wording: 'woman and her partner'."],
+["Embryo 5 mm, no heartbeat","Scan again in a week or more","Evacuate the uterus this week","Methotrexate","hCG once","Needs 7 mm."],
+["Three losses, lupus anticoagulant twice","Aspirin with heparin","Prednisolone with warfarin","Progesterone","Warfarin","Start at a positive test."],
+["Unmarried woman, 15 weeks, pill failed. In India","One doctor may do it","Two needed","The Medical Board must meet","Barred","2021 wording: 'woman and her partner'."],
 ["26 weeks, no brain in the fetus. Who decides on ending","Medical Board","One doctor","Two doctors","Court only","Substantial fault."],
 ["Painless loss at 19 weeks twice","Weak cervix","Chromosomes","Thyroid","Infection only","Cerclage at 12 to 14."],
 ["Legal limit of pills at home in India","9 weeks","7 weeks","12 weeks","5 weeks","63 days."],
@@ -222,7 +222,7 @@ FULL["molar-og"]={n:[
 "Woman of 27, breast-feeding, on-and-off bleeding since a normal birth 5 months ago; two courses of tranexamic acid. Now cough with blood. Film: five round shadows. Plan written: TB drugs.",
 {r:[["Bleeding for months after birth + lung balls","hCG! 186,000"],["Pregnant? scan: 5 cm bleeding lump in the uterus","No sac"],["CHORIOCARCINOMA: clear on hCG + picture","No biopsy: it bleeds"],["MRI brain (lung spread), CT belly","Brain: one 8 mm spot"],["Score: term 2, months 1, hCG 4, size 2, brain 4, number 2","15: HIGH"],["EMA-CO with higher methotrexate; start gently (EP) if very ill","Sudden melt bleeds"],["hCG falls tenfold each cycle; normal at 9 weeks; 6 weeks more","CURED"],["Lesson","Any odd bleeding after ANY pregnancy: one hCG"]]}]]],
 q:[
-["Complete mole genes","46,XX all from the father","69,XXY","45,X","46,XX half each","Empty egg."],
+["Complete mole genes","46,XX all from the father","69,XXY","45,X","46,XX, half from each parent","Empty egg."],
 ["Pre-eclampsia at 15 weeks, uterus 20-week size","Mole","Twins","Fibroid","Wrong dates","Scan."],
 ["Best way to empty an 18-week-size mole","Suction","Misoprostol","Hysterotomy","Oxytocin drip","Under scan."],
 ["hCG flat for 4 weekly readings after a mole","GTN: score and treat","Watch 3 months","Repeat suction always","Coil","Plateau."],

@@ -33,8 +33,8 @@ q:[
 ["Cherry-red staining suggests","Carbon monoxide","Nitrite","Sulphide","Cold burn","Test blood."],
 ["Last soft organ to decay in a man","Prostate","Liver","Heart","Kidney","In a woman, empty uterus."],
 ["Best chemical guide to time since death","Vitreous potassium","Blood sugar","Lactate","CSF sodium","Steady rise."],
-["Hand clenched on water weeds, all else limp","Cadaveric spasm: alive in water","Rigor","Cold stiffening","Gas","Sign of life at the time."],
-["First outward sign of decay","Green over the right iliac fossa","Marbling","Blisters","Smell","Caecum."],
+["Hand clenched on water weeds, all else limp","Cadaveric spasm: alive in water","Rigor mortis: 6 hours after death","Cold stiffening","Gas","Sign of life at the time."],
+["First outward sign of decay","Green over the right iliac fossa","Marbling of the veins on the chest","Blisters","Smell","Caecum."],
 ["Body in earth against air: decay by Casper","1/8 as fast","Same","Twice as fast","1/2","1 : 2 : 8."],
 ["Warm for hours after death: seen in","Heat stroke","Bleeding","Starving","Cold","Caloricity."],
 ["Bruise differs from staining as on cutting","Clot stays when washed","Blood washes off","It is always blue","It is on the lowest part","Blood outside vessels."]
@@ -62,8 +62,8 @@ FULL["burn-fm"]={n:[
 "Woman of 23, married 14 months, 62% burns, brought at 11 p.m. by in-laws: stove burst. Face, chest, front of thighs; back spared; smell of kerosene in hair. She whispers when her mother-in-law steps out.",
 {r:[["Airway: hoarse, soot in the nose","Tube early; fluid, pain relief FIRST"],["Married under 7 years + burns","Police now; magistrate for statement and inquest"],["Relatives out; nurse in","'Tell me in your own words.'"],["Her words, quoted; time 23.40; 'she is conscious, oriented, no sedative yet'","Before morphine if she can bear it, else note dose and state of mind"],["Pattern: fluid thrown to the front; bursts throw metal and hit hands, face, belly","Describe; do not conclude in the notes 'homicide'"],["Hair, clothes in clean dry sealed glass or paper bags","Kerosene test"],["Magistrate at 00.30 records again","Two alike statements are strong"],["Dies day 6 of sepsis","Cause: septic shock DUE TO burns: law looks at the burns"],["In court","Say what you saw and wrote. Nothing more, nothing less"]]}]]],
 q:[
-["Best proof of being alive in a fire","Soot below the vocal cords with raised carboxyhaemoglobin","Pugilist attitude","Charring","Blisters with air","He breathed smoke."],
-["Pugilist attitude is due to","Heat clotting muscle protein","Defence","Rigor","Fits","In dead and living."],
+["Best proof of being alive in a fire","Soot below the vocal cords with raised carboxyhaemoglobin","Pugilist attitude","Charring of all four limbs with cracks in the skin","Blisters with air","He breathed smoke."],
+["Pugilist attitude is due to","Heat clotting muscle protein","Fighting off an attacker","Rigor","Fits","In dead and living."],
 ["Commonest cause of death in burns after a week","Sepsis","Shock","Carbon monoxide","Fat clot","Pseudomonas, staph."],
 ["Dowry death: time since marriage","Within 7 years","Within 3","Within 10","Any","BNS 80."],
 ["Cracks over the elbow with no bleeding, vessels crossing","Heat splits","Knife cuts","Lacerations","Surgery","After-effect."],
@@ -137,7 +137,7 @@ FULL["consent-fm"]={n:[
 "Woman, 34, signed for a keyhole LOOK for pain. Under anaesthetic the surgeon finds both ovaries stuck with endometriosis. The husband signs outside; uterus and ovaries are removed. She wakes and learns.",
 {r:[["Was it to save life now?","No: no emergency"],["Her consent covered a LOOK","Not removal"],["The husband's signature","Has no force: she is adult and would soon wake"],["Good surgery, right diagnosis?","Does not matter: touching without consent is a battery"],["This is close to SAMIRA KOHLI 2008","Fee lost and money paid"],["What should have been done","Stop, wake her, explain, plan"],["What could the form have said","'If I find X, may I do Y? Never Z.' Talked through before"],["Now","Say sorry, plainly; hormones; full copy of records in 72 h; tell the hospital and insurer; change nothing in the notes"],["Late added notes","Date them today and sign: an altered record loses the case that the facts might have won"]]}]]],
 q:[
-["Man of 40 unconscious after a crash, no relative, needs surgery","Operate: no consent needed","Wait for police","Court order","Ask a stranger","BNS 30."],
+["Man of 40 unconscious after a crash, no relative, needs surgery","Operate: no consent needed","Wait for police","Wait for an order from the court","Ask a stranger","BNS 30."],
 ["Valid consent for an operation: least age","18","12","16","21","Guardian below."],
 ["Swab found in the belly","Res ipsa loquitur","Novus actus","Contributory","Misadventure","Speaks for itself."],
 ["Standard of care by a responsible body of doctors","Bolam","Rylands","M'Naghten","Kohli","Bolitho adds logic."],
@@ -252,7 +252,7 @@ q:[
 ["Two bullets come from one entry with one shot","Tandem bullet","Souvenir","Ricochet","Dum-dum","Piggy-back."],
 ["Best test of residue on hands","SEM with EDX","Paraffin test","UV light","Benzidine","Lead, barium, antimony."],
 ["Surgery that changes a bullet wound so it misleads","Kennedy phenomenon","Billiard-ball effect","Marshall triad","Shoring","Record first."],
-["Bullet is removed with","Gloved fingers or rubber-tipped forceps","Toothed forceps","Artery clamp","Magnet","Saves rifling marks."]
+["Bullet is removed with","Gloved fingers or rubber-tipped forceps","Toothed forceps or an artery clamp","Artery clamp","Magnet","Saves rifling marks."]
 ]};
 FULL["asph-fm"]={n:[
 ["Asphyxia: common ground",[
@@ -275,14 +275,14 @@ FULL["asph-fm"]={n:[
 "Man, 28, pulled from a river 14 hours after a festival. Relatives fear murder: 'his face is bruised'. White froth at the nose, wrinkled palms, right hand holds grass, purple face, graze on the forehead, neck clean.",
 {r:[["Fine froth that returns","Drowned while breathing"],["Grass tight in ONE hand","Cadaveric spasm: alive in water"],["Wrinkled palms","Only says he was in water"],["Purple FACE","He floated face down: STAINING: cut: washes off: not a bruise"],["Forehead graze: no bleeding below, no vital sign","After death: river bed"],["Neck dissected last: clean; nails, limbs: no defence wounds","Nothing for assault"],["Lungs meet, silt in fine tubes; femur marrow + river water: same diatoms","Supports"],["Blood alcohol 190 mg/100 mL; no other drug","A reason, not a cause"],["Cause: drowning. Manner: left to the inquiry","Show the family the staining, gently: it was not a beating"]]}]]],
 q:[
-["Cafe coronary is","Food blocking the airway","Heart attack","Fit","Stroke","Back blows, thrusts."],
-["Neck: complete, level, low mark with deep bleeding. Suggests","Ligature strangulation","Hanging","Decay","Collar","Against a high slanting mark."],
-["Neck is dissected","Last, after head and chest are drained","First","With the arms","Only if bruised","False bleeding avoided."],
-["Best sign that he was alive in the water","Weeds gripped in cadaveric spasm","Wrinkled hands","Goose skin","Mud on clothes","Last act of life."],
+["Cafe coronary is","Food blocking the airway","Heart attack during a meal","Fit","Stroke","Back blows, thrusts."],
+["Neck: complete, level, low mark with deep bleeding. Suggests","Ligature strangulation","Hanging","Decay","Pressure of a tight collar","Against a high slanting mark."],
+["Neck is dissected","Last, after head and chest are drained","First, before the chest is opened","With the arms","Only if bruised","False bleeding avoided."],
+["Best sign that he was alive in the water","Weeds gripped in cadaveric spasm","Wrinkled skin of hands and feet","Goose skin","Mud on clothes","Last act of life."],
 ["Diatoms are looked for in","Bone marrow","Stomach","Skin","Hair","With a water sample."],
 ["Purple spots under the pleura (Tardieu) mean","Not specific","Strangling","Drowning","Poison","Capillary bursts."],
-["Law that says a person who attempted suicide is presumed under severe stress","Mental Healthcare Act 2017","BNS 309","MTP Act","POCSO","Section 115: care, not punishment."],
-["Survivor of strangling, hoarse at 4 h. Next","Watch the airway, CT angiogram of the neck","Home","Antibiotic","Steroid only","Swelling, artery tear."],
+["Law that says a person who attempted suicide is presumed under severe stress","Mental Healthcare Act 2017","BNS 309","Transplantation Act 1994","POCSO","Section 115: care, not punishment."],
+["Survivor of strangling, hoarse at 4 h. Next","Watch the airway, CT angiogram of the neck","Home","Antibiotic, steroid and home with advice","Steroid only","Swelling, artery tear."],
 ["Crescent marks on the neck","Finger nails","Rope","Chain","Teeth","Throttling."],
 ["First help for a drowned child with no breath","Rescue breaths, then CPR","Drain the water out","Belly thrusts","Warm bath","Oxygen lack."]
 ]};

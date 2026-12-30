@@ -68,7 +68,7 @@ q:[
 ["Epidemic where antenatal women are 0.2% and sex workers 7%","Concentrated","Low level","Generalised","Hyperendemic","Over 5% in risk groups."],
 ["Kit for genital ulcer without herpes signs","White","Grey","Red","Yellow","Kit 3."],
 ["Shelf life of platelets","5 days at 20 to 24 °C","35 days at 4 °C","1 year at -30","24 hours at 4","Shaken gently."],
-["Way with the highest risk per exposure","Infected blood transfusion","Needle stick","Vaginal sex","Mother's milk","Over 90%."],
+["Way with the highest risk per exposure","Infected blood transfusion","Needle-stick injury at work","Vaginal sex","Mother's milk","Over 90%."],
 ["When is ART begun in India","At any CD4 count","Under 350","Under 500","Only with signs","Treat all since 2017."],
 ["Test not a must on donor blood in India","CMV","Malaria","Syphilis","Hepatitis C","Five tests."],
 ["Men in HIV work are given clean needles and buprenorphine. This is","Harm reduction","Primordial prevention","Rehabilitation","Screening","Targeted intervention."]
@@ -105,10 +105,10 @@ q:[
 ["Growth 1.4% a year. Doubling time","50 years","14 years","100 years","70 years","70 ÷ 1.4."],
 ["Reference moment of the Census of 2027 in most of India","1 March 2027, 00:00","1 April 2027","1 January 2027","15 August 2027","1 October 2026 in snow areas."],
 ["Year of the Great Divide","1921","1951","1931","1947","Steady growth since."],
-["Bottom of the general fertility rate","Women 15 to 49 at mid-year","Married women","All people","Live births","Married: marital fertility rate."],
+["Bottom of the general fertility rate","Women 15 to 49 at mid-year","Married women at the census","All people","Live births","Married: marital fertility rate."],
 ["450 girls and 500 boys are born in a year. Sex ratio at birth","900","1,111","474","950","Per 1,000 boys."],
 ["Dependants: 300 under 15, 100 over 64, 600 between. Ratio","67%","40%","150%","50%","400 / 600."],
-["TFR reached 2.1, yet the population grows. Why","Momentum of a young population","Migration only","Death rate rises","Wrong data","Many young couples."]
+["TFR reached 2.1, yet the population grows. Why","Momentum of a young population","Migration only","Rise in deaths among the old","Wrong data","Many young couples."]
 ]};
 FULL["mch-cm"]={n:[
 ["Counting deaths of mothers",[
@@ -140,8 +140,8 @@ q:[
 ["ASHA home visits after a hospital birth start on","Day 3","Day 1","Day 7","Day 14","3, 7, 14, 21, 28, 42."],
 ["The four D's belong to","RBSK","RKSK","JSSK","IMNCI","Birth to 18."],
 ["10,000 live births: 150 die by 28 days, 90 more by 1 year. Infant mortality","24","15","9","240","240/10,000."],
-["Commonest cause of newborn death in India","Prematurity and low birth weight","Tetanus","Malformations","Diarrhoea","Then asphyxia, sepsis."],
-["Woman dies 30 days after birth in a bus crash. She is","Not a maternal death","Direct","Indirect","Late","Accidental."],
+["Commonest cause of newborn death in India","Prematurity and low birth weight","Tetanus","Malformations of the heart and brain","Diarrhoea","Then asphyxia, sepsis."],
+["Woman dies 30 days after birth in a bus crash. She is","Not a maternal death","Direct","An indirect maternal death","Late","Accidental."],
 ["Free caesarean, drugs, food and transport come from","JSSK","JSY","PMMVY","PMSMA","JSY is cash."],
 ["IMNCI pink means","Refer urgently","Treat here","Home care","Vaccinate","First dose before leaving."]
 ]};
@@ -212,10 +212,10 @@ q:[
 ["Size of the warning on tobacco packs in India","85%","40%","50%","65%","Both sides."],
 ["Waist that signals risk in an Indian man","90 cm","102 cm","80 cm","94 cm","Women 80."],
 ["Study that coined 'risk factors' for heart disease","Framingham","MONICA","North Karelia","Doll and Hill","1948."],
-["Rheumatic heart disease with valve damage: penicillin till","At least 40 years of age or life","18 years","5 years","25 years","Every 3 weeks."],
+["Rheumatic heart disease with valve damage: penicillin till","At least 40 years of age or life","18 years","5 years","Until 25 years, then stop for good","Every 3 weeks."],
 ["Wearing a helmet acts at the Haddon phase of","During the crash","Before","After","None","It limits the energy."],
-["M in MPOWER","Monitor tobacco use","Motivate","Ban media","Medicines","Then Protect."],
-["Best number to judge a hypertension clinic","Share of patients with BP under control","Number registered","Drugs bought","Camps held","Outcome."],
+["M in MPOWER","Monitor tobacco use","Motivate the smoker","Ban media","Medicines","Then Protect."],
+["Best number to judge a hypertension clinic","Share of patients with BP under control","Number of new patients registered","Drugs bought","Camps held","Outcome."],
 ["National mental health telephone","14416","108","1098","1075","Tele-MANAS."]
 ]};
 FULL["water-cm"]={n:[
@@ -249,9 +249,9 @@ FULL["water-cm"]={n:[
 q:[
 ["Free chlorine wanted after one hour","0.5 mg/L","0.1","2","5","In cholera more."],
 ["Vital layer belongs to the","Slow sand filter","Rapid sand filter","Oxidation pond","Septic tank","Schmutzdecke."],
-["Used needles go into","White puncture-proof box","Yellow bag","Red bag","Blue box","After cutting."],
+["Used needles go into","White puncture-proof box","Yellow bag for incineration","Red bag","Blue box","After cutting."],
 ["Gloves and IV sets go into","Red","Yellow","Blue","Black","Recycled plastic."],
-["Horrocks apparatus tells","Bleaching powder needed","Chlorine left","Hardness","Coliforms","Zinc iodide starch."],
+["Horrocks apparatus tells","Bleaching powder needed","Chlorine left","Hardness of the water","Coliforms","Zinc iodide starch."],
 ["Bins needed at home under the 2026 rules","4","2","3","5","Wet, dry, sanitary, special care."],
 ["Best sign of recent stool in water","E. coli","Clostridium","Streptococcus","Nitrate","Spores = old."],
 ["Noise deafness starts at","4,000 Hz","500 Hz","1,000 Hz","8,000 Hz","Notch."],
@@ -351,8 +351,8 @@ FULL["manage-cm"]={n:[
 q:[
 ["Path that fixes the least time for a project","Longest path","Shortest path","Cheapest path","Path with most slack","Critical path."],
 ["Result is given as rupees per QALY","Cost-utility analysis","Cost-benefit","Cost-effectiveness","Cost accounting","Quality counts."],
-["Underlying cause of death is written on","The last line of Part 1","Line a","Part 2","The back","Counted in statistics."],
-["Best source of yearly birth and death rates in India","Sample Registration System","Census","NFHS","Hospital records","Dual record."],
+["Underlying cause of death is written on","The last line of Part 1","The first line of Part 1 (a)","Part 2","The back","Counted in statistics."],
+["Best source of yearly birth and death rates in India","Sample Registration System","Census","NFHS","Hospital Records and Registers","Dual record."],
 ["Experts speak one by one, no discussion","Symposium","Panel","Workshop","Seminar","Audience may ask at the end."],
 ["Few items, most of the money, in stock control","A items","B items","C items","V items","10% : 70%."],
 ["Scale used in villages","Udai Pareek","Kuppuswamy","Likert","Glasgow","Kuppuswamy: towns."],

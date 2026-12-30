@@ -68,7 +68,7 @@ q:[
 ["In acute inflammation most fluid leaks from","Venules","Arterioles","Capillaries","Lymphatics","Endothelial cells there have most histamine receptors."],
 ["Rolling of white cells depends on","Selectins","Integrins","PECAM-1","Cadherins","Integrins make them stick, PECAM-1 lets them cross."],
 ["A baby's cord falls at 6 weeks; infections have no pus; count 60,000. The missing part is","CD18 integrin","NADPH oxidase","Myeloperoxidase","C3","Leucocyte adhesion deficiency type 1."],
-["The strongest killing system of the neutrophil is","Hydrogen peroxide with myeloperoxidase and halide","Lysozyme","Defensins","Lactoferrin","It makes hypochlorite."],
+["The strongest killing system of the neutrophil is","Hydrogen peroxide with myeloperoxidase and halide","Lysozyme of the specific granules acting on cell walls","Defensins","Lactoferrin","It makes hypochlorite."],
 ["Repeated Neisseria infection suggests lack of","C5 to C9","C1q","C3","C1 inhibitor","The membrane attack complex is needed to kill it."],
 ["Which mediator helps to end inflammation?","Lipoxin","LTB4","C5a","IL-8","It stops neutrophils from coming in."],
 ["Swelling of the face without itching, low C4, not helped by adrenaline. Specific treatment is","C1 inhibitor concentrate","Antihistamine","Steroid","Adrenaline again","Bradykinin is the cause. Icatibant is another choice."],
@@ -146,9 +146,9 @@ q:[
 ["Two days after a femur fracture a man is confused, breathless, with petechiae on the chest. The cause is","Fat embolism","Pulmonary thromboembolism","Air embolism","Meningitis","Classic triad at 24 to 72 hours. Care is supportive."],
 ["Platelets fall from 250,000 to 90,000 on day 7 of heparin and a leg vein clots. Next step","Stop heparin and give argatroban","Give platelets","Change to enoxaparin","Start warfarin alone","All heparins cross-react; warfarin alone can cause limb gangrene."],
 ["Which organ gives a red infarct?","Lung","Kidney","Heart","Spleen","It is loose and has two blood supplies."],
-["Lines of Zahn prove that the clot","Formed in flowing blood during life","Formed after death","Is infected","Is a fat embolus","Pale layers of platelets and fibrin alternate with red cells."],
+["Lines of Zahn prove that the clot","Formed in flowing blood during life","Formed in the heart after death","Is infected","Is a fat embolus","Pale layers of platelets and fibrin alternate with red cells."],
 ["Long aPTT not corrected by mixing, with leg clots and miscarriages, suggests","Lupus anticoagulant","Factor VIII lack","Von Willebrand disease","Vitamin K lack","In factor lack normal plasma corrects the test."],
-["Nutmeg liver is due to","Chronic right heart failure","Viral hepatitis","Alcohol","Portal vein clot","Zone 3 round the central vein is congested and dies."],
+["Nutmeg liver is due to","Chronic right heart failure","Chronic viral hepatitis B","Alcohol","Portal vein clot","Zone 3 round the central vein is congested and dies."],
 ["Which finding best supports DIC in liver disease with bleeding?","Low factor VIII","High factor VIII","Normal D-dimer","High fibrinogen","Factor VIII is made by endothelium, so it is normal or high in liver failure and used up in DIC."]
 ]};
 FULL["neoplasia"]={n:[
@@ -182,7 +182,7 @@ q:[
 ["Normal pancreas found in the stomach wall is a","Choristoma","Hamartoma","Teratoma","Adenoma","Normal tissue in the wrong place."],
 ["Loss of which molecule lets carcinoma cells come apart?","E-cadherin","Integrin beta 1","CD44","Laminin","It is lost in lobular breast and diffuse stomach cancer."],
 ["Which cancer gives bone-forming secondaries?","Prostate","Kidney","Thyroid","Myeloma","The other three dissolve bone."],
-["Vinyl chloride causes","Angiosarcoma of the liver","Bladder cancer","Mesothelioma","Skin cancer","So do arsenic and thorotrast."],
+["Vinyl chloride causes","Angiosarcoma of the liver","Mesothelioma of the pleura","Mesothelioma","Skin cancer","So do arsenic and thorotrast."],
 ["A tumour is positive for cytokeratin and negative for CD45 and S100. It is a","Carcinoma","Lymphoma","Melanoma","Sarcoma","Cytokeratin marks epithelium."],
 ["For most solid cancers the best guide to survival is","Stage","Grade","Size alone","Cell type","TNM stage tells how far it has gone."],
 ["Commonest cancer due to asbestos is","Lung carcinoma","Pleural mesothelioma","Peritoneal mesothelioma","Laryngeal carcinoma","Mesothelioma is more specific but less common."]
@@ -244,7 +244,7 @@ FULL["tumour-markers"]={n:[
 {t:[["Situation","Choose"],[["Cirrhosis, screening","Ultrasound with or without AFP every 6 months"],["After colon cancer surgery","CEA every 3 to 6 months"],["After thyroid removal","Thyroglobulin, with its antibody"],["Testis lump","AFP, hCG, LDH BEFORE removal"],["After a mole","hCG weekly until normal, then monthly"],["Ovary mass after menopause","CA-125 with ultrasound (RMI)"]]]},
 {x:"Pure seminoma never raises AFP. If AFP is high, treat it as a non-seminoma, whatever the slide shows."}]]],
 q:[
-["A testis tumour reads as seminoma, but AFP is 600. Treat as","Non-seminomatous germ cell tumour","Seminoma","Lymphoma","Leydig cell tumour","Pure seminoma does not make AFP."],
+["A testis tumour reads as seminoma, but AFP is 600. Treat as","Non-seminomatous germ cell tumour","Pure seminoma with a raised marker","Lymphoma","Leydig cell tumour","Pure seminoma does not make AFP."],
 ["Raised calcium with low PTH and a central lung mass is due to","PTHrP from squamous cancer","PTH from small cell cancer","Vitamin D","Calcitonin","Small cell cancer makes ACTH and ADH."],
 ["CA 19-9 may be falsely high in","Obstructive jaundice","Lewis-negative people","Pregnancy","Smoking alone","Repeat after the bile duct is drained."],
 ["A young woman has psychosis, fits and odd mouth movements. Look for","Ovarian teratoma","Thymoma","Small cell lung cancer","Breast cancer","Anti-NMDA receptor encephalitis improves after removal."],
@@ -279,7 +279,7 @@ q:[
 ["Commonest cause of Down syndrome is non-disjunction in","Maternal meiosis I","Maternal meiosis II","Paternal meiosis I","Mitosis after fertilisation","It accounts for most cases, and the risk rises with the mother's age."],
 ["Clenched hands with overlapping fingers and rocker-bottom feet are seen in trisomy","18","13","21","8","Edwards syndrome."],
 ["A tall man with small firm testes and no sperm has high FSH. Karyotype?","47,XXY","46,XY","47,XYY","45,X","Klinefelter: the commonest chromosome cause of male infertility."],
-["Second trimester test in Down syndrome shows","Low AFP, low oestriol, high hCG, high inhibin A","High AFP, low hCG","All low","All high","HI is High."],
+["Second trimester test in Down syndrome shows","Low AFP, low oestriol, high hCG, high inhibin A","High AFP, high oestriol, low hCG, low inhibin A","All low","All high","HI is High."],
 ["Two normal parents have two children with osteogenesis imperfecta type II. Best explanation is","Germline mosaicism","Autosomal recessive always","Imprinting","Anticipation","Some of one parent's germ cells carry the mutation."],
 ["Lisch nodules, axillary freckles and cafe au lait spots mean","Neurofibromatosis 1","Neurofibromatosis 2","Tuberous sclerosis","Sturge-Weber","NF1 gene on chromosome 17."],
 ["Hypocalcaemia, absent thymus and truncus arteriosus point to deletion of","22q11.2","7q11.23","5p","15q11","Third and fourth pouch failure."],
@@ -315,7 +315,7 @@ q:[
 ["Organ most often involved in systemic amyloid is the","Kidney","Brain","Lung","Bone","Nephrotic syndrome is the usual start."],
 ["An old man has heart failure, thick walls, low voltage ECG, no light chain, and a bright heart on bone scan. The type is","ATTR","AL","AA","ANF","No biopsy is needed in this setting."],
 ["Easy first site to biopsy for systemic amyloid is","Abdominal fat","Kidney","Liver","Tongue","It is safe. If negative and suspicion is high, biopsy the organ."],
-["Tafamidis works by","Stabilising the transthyretin tetramer","Silencing the gene","Dissolving fibrils","Killing plasma cells","The tetramer must fall apart before fibrils can form."],
+["Tafamidis works by","Stabilising the transthyretin tetramer","Silencing the gene in liver cells","Dissolving fibrils","Killing plasma cells","The tetramer must fall apart before fibrils can form."],
 ["Before treating amyloid it is essential to know the","Protein type","Number of organs only","Age","ESR","Chemotherapy helps AL but harms a patient with ATTR."]
 ]};
 FULL["hypersens"]={n:[
@@ -350,7 +350,7 @@ q:[
 ["IgE class switching needs","IL-4","IL-5","IL-2","IL-17","IL-5 is for eosinophils."],
 ["C4d in peritubular capillaries of a kidney graft means","Antibody-mediated rejection","Cellular rejection","Ciclosporin toxicity","BK virus","It is the footprint of complement."],
 ["HLA-B*15:02 should be checked before giving","Carbamazepine","Abacavir","Allopurinol","Penicillin","Risk is raised in South-East Asian people and some in India."],
-["Graves disease is which type of reaction?","II (stimulating antibody)","I","III","IV","The antibody acts like TSH."]
+["Graves disease is which type of reaction?","II (stimulating antibody)","I","III (immune complexes)","IV","The antibody acts like TSH."]
 ]};
 FULL["autoimmune-path"]={n:[
 ["How tolerance fails",[
@@ -415,7 +415,7 @@ q:[
 ["A boy of 9 months has repeated pneumonia, no tonsils, and no B cells. The gene is","BTK","CD40LG","IL2RG","WAS","Bruton agammaglobulinaemia."],
 ["Anaphylaxis during a transfusion in a well adult suggests lack of","IgA","IgG","C3","Haptoglobin","Anti-IgA antibody reacts with donor plasma. Use washed cells."],
 ["Eczema, small platelets, ear infections in a boy. The disease is","Wiskott-Aldrich","Job syndrome","Bruton","DiGeorge","Small platelets are the key clue."],
-["The commonest form of SCID is","X-linked IL-2 receptor gamma chain","ADA deficiency","RAG mutation","JAK3 mutation","T and NK cells are absent, B cells are present but useless."],
+["The commonest form of SCID is","X-linked IL-2 receptor gamma chain","Adenosine deaminase deficiency","RAG mutation","JAK3 mutation","T and NK cells are absent, B cells are present but useless."],
 ["Best test for chronic granulomatous disease is","Dihydrorhodamine flow cytometry","CH50","Immunoglobulin levels","Lymphocyte subsets","It also finds carriers."],
 ["Unsteady gait, eye telangiectasia and high AFP in a child are due to","ATM mutation","STAT3 mutation","BTK mutation","BRCA1 mutation","Avoid X-rays as far as possible."],
 ["Raised IgM with low IgG and IgA is due to a fault in","CD40 ligand","IgM receptor","BTK","IL-7","T cells cannot tell B cells to switch class."],

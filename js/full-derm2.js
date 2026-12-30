@@ -33,7 +33,7 @@ q:[
 ["Nerve most often thickened","Ulnar","Median","Radial","Facial","Behind the elbow."],
 ["Clear zone under the epidermis with foam cells below","Lepromatous leprosy","Tuberculoid","Sarcoid","Lupus vulgaris","Grenz zone."],
 ["Red-brown skin after 3 months of MDT","Clofazimine","Dapsone","Rifampicin","Reaction","Fades after stopping."],
-["Healthy contact over 2 years old","Single dose of rifampicin after a check","Full MDT","Dapsone daily","Isolation","Post-exposure."],
+["Healthy contact over 2 years old","Single dose of rifampicin after a check","Full course of three drugs for 6 months","Dapsone daily","Isolation","Post-exposure."],
 ["Tender red lumps, fever, painful testis on MDT","Type 2 reaction","Type 1","Mumps","TB","Immune complexes."]
 ]};
 FULL["sti-de"]={n:[
@@ -61,11 +61,11 @@ q:[
 ["Dose of cefixime in India's grey kit since the 2024 guideline","800 mg","400 mg","200 mg","1,200 mg","With azithromycin 1 g."],
 ["Painless hard single sore, rubbery nodes","Syphilis","Chancroid","Herpes","LGV","Benzathine."],
 ["Test to follow the response in syphilis","VDRL titre","TPHA","FTA-ABS","Dark field","Fourfold fall."],
-["Nodes above and below the groin ligament, no sore seen","LGV: doxycycline 21 days","Chancroid","Syphilis","Donovanosis","Groove sign."],
+["Nodes above and below the groin ligament, no sore seen","LGV: doxycycline 21 days","Chancroid: azithromycin 1 g","Syphilis","Donovanosis","Groove sign."],
 ["Beefy red painless ulcer, safety-pin bodies","Donovanosis","Chancroid","Cancer","Herpes","Azithromycin weekly."],
 ["Kit for a genital ulcer in someone allergic to penicillin","Blue (4)","White (3)","Red (5)","Black (7)","Doxycycline + azithromycin."],
-["Fever, shivering 7 h after penicillin for secondary syphilis","Jarisch-Herxheimer: paracetamol","Penicillin allergy","Sepsis","Malaria","Settles in 24 h."],
-["Pregnant, syphilis, true penicillin allergy","Desensitise, give penicillin","Doxycycline","Azithromycin","Wait","Only penicillin protects the baby."],
+["Fever, shivering 7 h after penicillin for secondary syphilis","Jarisch-Herxheimer: paracetamol","Penicillin allergy: adrenaline","Sepsis","Malaria","Settles in 24 h."],
+["Pregnant, syphilis, true penicillin allergy","Desensitise, give penicillin","Doxycycline","Azithromycin 2 g in one dose","Wait","Only penicillin protects the baby."],
 ["Thick discharge, pairs inside neutrophils","Ceftriaxone 500 mg IM","Doxycycline alone","Ciprofloxacin","Metronidazole","Plus chlamydia cover."],
 ["Kit added for anorectal discharge","Brown (8)","Red (5)","Green (2)","Yellow (6)","Cefixime + doxycycline 14 days."]
 ]};
@@ -90,8 +90,8 @@ FULL["bullous"]={n:[
 q:[
 ["Flaccid blisters, mouth raw for months, skin slides","Pemphigus vulgaris","Pemphigoid","Dermatitis herpetiformis","Herpes","Desmoglein 3."],
 ["First-line drug with short steroid in pemphigus today","Rituximab","Dapsone","Methotrexate","Colchicine","Test hepatitis B."],
-["Man of 80, tense blisters on itchy red skin. Best first treatment","Clobetasol cream over the body","High-dose tablets","Rituximab","Aciclovir","Safer."],
-["Itchy grouped blisters on elbows and buttocks; IgA dots","Dapsone and gluten-free diet","Steroid","Permethrin","Aciclovir","Coeliac."],
+["Man of 80, tense blisters on itchy red skin. Best first treatment","Clobetasol cream over the body","High-dose prednisolone tablets","Rituximab","Aciclovir","Safer."],
+["Itchy grouped blisters on elbows and buttocks; IgA dots","Dapsone and gluten-free diet","Oral steroid and moisturiser","Permethrin","Aciclovir","Coeliac."],
 ["Fish-net pattern of IgG","Pemphigus","Pemphigoid","Linear IgA","Lupus","Between cells."],
 ["Desmoglein 1 alone: the mouth is","Spared","Always involved","Involved first","Ulcerated in children","Foliaceus."],
 ["Row of tombstones","Pemphigus vulgaris","Pemphigoid","TEN","EBA","Basal cells stay fixed."],
@@ -123,8 +123,8 @@ q:[
 ["Five weeks after phenytoin: fever, swollen face, eosinophils, ALT 600","DRESS","SJS","Viral hepatitis","Lupus","Long steroid taper."],
 ["Gene to test before carbamazepine in Asians","HLA-B*15:02","HLA-B*57:01","HLA-B27","HLA-DQ2","B*58:01: allopurinol."],
 ["First and most important step in SJS","Stop the drug","Steroid","Antibiotic","IVIG","Each day counts."],
-["Three-ring targets on the palms that return after cold sores","Erythema multiforme: aciclovir prevention","TEN","Urticaria","Syphilis","HSV."],
-["Tender red lumps on both shins in India: test for","TB and streptococcus","HIV only","Diabetes","Gout","Septal panniculitis."],
+["Three-ring targets on the palms that return after cold sores","Erythema multiforme: aciclovir prevention","TEN","Urticaria: antihistamine for a month","Syphilis","HSV."],
+["Tender red lumps on both shins in India: test for","TB and streptococcus","HIV only","Diabetes and thyroid","Gout","Septal panniculitis."],
 ["Amoxicillin 2 days ago; sheets of tiny pustules in folds, fever","AGEP","Pustular psoriasis","Folliculitis","SSSS","Clears in 2 weeks."],
 ["Commonest late damage after TEN","Eyes","Lungs","Kidneys","Nails","Early eye care."],
 ["Commonest drug rash","Measles-like","Urticaria","Fixed","TEN","Day 4 to 14."]
@@ -151,9 +151,9 @@ FULL["ctd-de"]={n:[
 q:[
 ["Rash of the cheeks and nose that spares the fold beside the nose","Lupus","Seborrhoeic","Rosacea","Dermatomyositis","Dermatomyositis crosses it."],
 ["Ring rash, anti-Ro; newborn may have","Heart block","Cataract","Deafness","Spina bifida","ECG in the womb."],
-["Violet eyelids, knuckle papules, weak thighs at 55","Dermatomyositis: search for cancer","Contact allergy","Lupus","Hypothyroid","Ovary, lung, gut."],
+["Violet eyelids, knuckle papules, weak thighs at 55","Dermatomyositis: search for cancer","Contact allergy: patch testing","Lupus","Hypothyroid","Ovary, lung, gut."],
 ["Skin tight only below the elbows, calcium lumps, Raynaud","Anti-centromere","Anti-Scl-70","Anti-Jo-1","Anti-Sm","Watch lung pressure."],
-["Painful ulcer with a purple undermined edge that grew after cleaning","Pyoderma gangrenosum: steroid","Debride again","Antifungal","Skin graft now","Pathergy."],
+["Painful ulcer with a purple undermined edge that grew after cleaning","Pyoderma gangrenosum: steroid","Infected ulcer: clean it again","Antifungal","Skin graft now","Pathergy."],
 ["Scaly scarred coins in the ear bowl and scalp","Discoid lupus","Psoriasis","Tinea","Seborrhoeic","Carpet tack."],
 ["Sudden velvety palms and mouth, weight loss","Stomach cancer","Diabetes type 1","Addison","Lichen","Malignant acanthosis."],
 ["Scleroderma with new pressure of 210/130 and kidney failure","ACE inhibitor","High-dose steroid","Beta blocker","Diuretic only","Renal crisis."],
@@ -180,10 +180,10 @@ q:[
 ["Pale patch in India: the test that must not be missed","Feeling to touch","Wood's lamp only","Biopsy","VDRL","Leprosy."],
 ["Chalk-white glow under Wood's lamp","Vitiligo","Leprosy","Pityriasis alba","Versicolor","Total loss."],
 ["Blood test worth doing in vitiligo","TSH","Uric acid","Calcium","Amylase","Thyroid in 15 to 25%."],
-["Fast-spreading vitiligo: to stop it","Oral steroid mini-pulse","Punch graft","Monobenzone","Hydroquinone","Then UVB."],
+["Fast-spreading vitiligo: to stop it","Oral steroid mini-pulse","Punch graft","Monobenzone cream daily","Hydroquinone","Then UVB."],
 ["Vitiligo suited to grafting","Stable segmental","Spreading","On finger tips","With confetti dots","1 year stable."],
 ["Best protection in melasma","Tinted broad sunscreen","SPF 15 in the morning","Vitamin C drink","Steroid cream","Blocks visible light."],
-["Blue-grey patch round one eye and the white of the eye","Naevus of Ota: check eye pressure","Bruise","Melasma","Vitiligo","Glaucoma."],
+["Blue-grey patch round one eye and the white of the eye","Naevus of Ota: check eye pressure","Bruise","Melasma: triple cream at night","Vitiligo","Glaucoma."],
 ["Blue-black dots after years of a bleaching cream","Ochronosis","Melasma relapse","Lichen planus","Argyria","Hydroquinone."],
 ["White patch at the exact shape of a slipper strap","Chemical leucoderma","Vitiligo vulgaris","Leprosy","Tinea","Rubber chemicals."],
 ["Baby with three pale leaf-shaped spots and fits","Tuberous sclerosis","NF1","Vitiligo","Piebald","Vigabatrin."]
@@ -211,13 +211,13 @@ q:[
 ["Pure blackheads in a girl of 15: first drug","Adapalene","Doxycycline","Isotretinoin","Clindamycin gel alone","Unplugs."],
 ["Antibiotic for acne should always be joined with","Benzoyl peroxide","Steroid","Second antibiotic","Zinc","Prevents resistance."],
 ["Red face that flushes, papules, no blackheads, age 45","Rosacea","Acne","Lupus","Perioral dermatitis","Ivermectin cream."],
-["Hair falls everywhere 3 months after dengue","Telogen effluvium: reassure","Alopecia areata","Pattern loss","Tinea","Grows back."],
+["Hair falls everywhere 3 months after dengue","Telogen effluvium: reassure","Alopecia areata: steroid injections","Pattern loss","Tinea","Grows back."],
 ["Smooth round bald patch with short tapering hairs","Alopecia areata","Tinea","Trichotillomania","Lupus","Exclamation mark."],
 ["Do not give with isotretinoin","Doxycycline","Paracetamol","Cetirizine","Iron","Brain pressure."],
-["Painful lumps, tunnels in both armpits, smoker","Hidradenitis suppurativa","Boils","Scrofuloderma","Lymphoma","Adalimumab."],
-["Bald with shiny skin and no pores","Scarring: biopsy early","Pattern loss","Areata","Telogen","Follicle is gone."],
-["Single dark nail streak that widens at 50","Melanoma: biopsy the matrix","Fungus","Trauma","Normal","Hutchinson sign."],
-["Woman, hair on the chin and deep voice in 4 months","Androgen-secreting tumour","PCOS","Idiopathic","Drug","Speed is the clue."]
+["Painful lumps, tunnels in both armpits, smoker","Hidradenitis suppurativa","Staphylococcal boils","Scrofuloderma","Lymphoma","Adalimumab."],
+["Bald with shiny skin and no pores","Scarring: biopsy early","Pattern hair loss: minoxidil","Areata","Telogen","Follicle is gone."],
+["Single dark nail streak that widens at 50","Melanoma: biopsy the matrix","Fungal nail: terbinafine 12 weeks","Trauma","Normal","Hutchinson sign."],
+["Woman, hair on the chin and deep voice in 4 months","Androgen-secreting tumour","Polycystic ovary syndrome","Idiopathic","Drug","Speed is the clue."]
 ]};
 FULL["geno-de"]={n:[
 ["Spots that point to the brain",[
@@ -240,14 +240,14 @@ FULL["geno-de"]={n:[
 q:[
 ["Six cafe-au-lait spots and armpit freckles","NF1","NF2","Tuberous sclerosis","McCune-Albright","Two criteria."],
 ["Pale leaf spots, infant spasms: drug","Vigabatrin","ACTH only","Valproate","Phenytoin","Tuberous sclerosis."],
-["Port-wine stain on the forehead and lid. Check","Eye pressure and brain MRI","Heart","Kidney","Hearing","Sturge-Weber."],
-["Boy with dark scales on the neck; mother had delayed labour","X-linked: steroid sulfatase","Vulgaris","Lamellar","Harlequin","Placental sulfatase."],
-["Mitten hands, scars, swallowing trouble","Collagen VII (dystrophic EB)","Keratin 5","Laminin 332","Desmoglein","SCC risk."],
-["Child with freckles at 2 and skin cancer at 8","Xeroderma pigmentosum","Albinism","Bloom","Porphyria","Repair of UV damage."],
-["Peg teeth, thin hair, high fevers in summer","Anhidrotic ectodermal dysplasia","Down","Menkes","Rickets","Cannot sweat."],
+["Port-wine stain on the forehead and lid. Check","Eye pressure and brain MRI","Heart echo and kidney scan","Kidney","Hearing","Sturge-Weber."],
+["Boy with dark scales on the neck; mother had delayed labour","X-linked: steroid sulfatase","Vulgaris","Lamellar: transglutaminase 1","Harlequin","Placental sulfatase."],
+["Mitten hands, scars, swallowing trouble","Collagen VII (dystrophic EB)","Keratin 5 and 14 (simplex EB)","Laminin 332","Desmoglein","SCC risk."],
+["Child with freckles at 2 and skin cancer at 8","Xeroderma pigmentosum","Albinism","Bloom syndrome","Porphyria","Repair of UV damage."],
+["Peg teeth, thin hair, high fevers in summer","Anhidrotic ectodermal dysplasia","Hypophosphataemic rickets","Menkes","Rickets","Cannot sweat."],
 ["Rash at mouth and bottom, loose stools, hair loss after weaning","Zinc","Vitamin A","Iron","Biotin only","Acrodermatitis enteropathica."],
 ["Strawberry mark closing the eye at 3 months","Propranolol by mouth","Wait","Laser only","Steroid cream","Saves sight."],
-["Stretchy skin, burst artery at 25","Vascular Ehlers-Danlos (collagen III)","Marfan","PXE","Cutis laxa","COL3A1."]
+["Stretchy skin, burst artery at 25","Vascular Ehlers-Danlos (collagen III)","Marfan syndrome (fibrillin 1)","PXE","Cutis laxa","COL3A1."]
 ]};
 FULL["tumsk-de"]={n:[
 ["The three cancers",[
@@ -267,8 +267,8 @@ FULL["tumsk-de"]={n:[
 "A farmer of 57 has a dark sore under his heel for 14 months: 'thorn', 'corn', 'diabetic ulcer' (sugar 104). A quack burned it twice. Now 2.4 cm, black at one edge, pink and moist in the middle, a groin lump.",
 {r:[["Dark edge + sole + never healed","ACRAL MELANOMA until shown otherwise"],["Not diabetic, feels normally: so why an ulcer?","The label was wrong"],["Take off the shoes and socks of every patient once a year","No one looked at the other foot: normal"],["Full-depth biopsy from the dark raised part","Breslow 5.2 mm, ulcerated"],["Groin node: needle: melanoma; PET-CT: lungs clear","Stage III"],["Genes: BRAF none; KIT mutation","Acral: fewer respond to immune drugs, still first choice"],["PEMBROLIZUMAB 3 doses, then wide cut + flap, nodes","Then a year"],["Cost, travel: trust fund, generics","Work: shoes with a soft bed"],["Card in the clinic","'Sole or nail: dark, bleeding or not healing in 4 weeks: BIOPSY. Never burn a mole'"]]}]]],
 q:[
-["Pearly lump with fine vessels at the inner corner of the eye","Basal cell carcinoma","Squamous","Melanoma","Chalazion","Local only."],
-["Ulcer in a 20-year-old burn scar with everted edge","Squamous (Marjolin)","Basal","Infection","Keloid","Biopsy."],
+["Pearly lump with fine vessels at the inner corner of the eye","Basal cell carcinoma","Squamous cell carcinoma","Melanoma","Chalazion","Local only."],
+["Ulcer in a 20-year-old burn scar with everted edge","Squamous (Marjolin)","Basal","Infection","Keloid that has ulcerated","Biopsy."],
 ["Best single predictor in melanoma","Breslow thickness","Width","Colour","Clark's level","Millimetres."],
 ["Commonest site of melanoma in Indians","Sole and nail","Back","Face","Calf","Acral."],
 ["Suspicious mole: right biopsy","Whole, narrow rim","Shave","Burn and send nothing","Needle","Depth is needed."],

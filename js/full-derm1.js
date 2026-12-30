@@ -53,11 +53,11 @@ FULL["treat-de"]={n:[
 q:[
 ["One fingertip unit of cream covers","Two adult palms","One finger","The whole face","An arm","0.5 g."],
 ["Skin that absorbs steroid most","Eyelids, scrotum","Soles","Palms","Back","Thin."],
-["Red burning face each time she stops a fairness cream","Topical steroid damaged face","Rosacea only","Lupus","Allergy to soap","Stop; tacrolimus."],
+["Red burning face each time she stops a fairness cream","Topical steroid damaged face","Rosacea made worse by the sun","Lupus","Allergy to soap","Stop; tacrolimus."],
 ["Safest light treatment in pregnancy","Narrow-band UVB","PUVA","Excimer + psoralen","None","No drug."],
 ["Pregnancy must be avoided after acitretin for","3 years","1 month","6 months","1 year","Isotretinoin: 1 month."],
 ["Test for a rash under a metal watch strap","Patch test","Prick test","IgE","Biopsy","Nickel, type IV."],
-["Fever, rash, big nodes, hepatitis 5 weeks after dapsone","Dapsone hypersensitivity syndrome: stop","Relapse of leprosy","Viral fever","Type 2 reaction","HLA-B*13:01."],
+["Fever, rash, big nodes, hepatitis 5 weeks after dapsone","Dapsone hypersensitivity syndrome: stop","Relapse of leprosy: raise the dose","Viral fever","Type 2 reaction","HLA-B*13:01."],
 ["Skin for immunofluorescence in a blistering disease comes from","Normal-looking skin beside a blister","The middle of a blister","An old crust","The scalp","Not in formalin."],
 ["Oozing acute eczema: best first vehicle","Wet dressing or lotion","Thick ointment","Powder","Paste","If wet, wet it."],
 ["Methotrexate for psoriasis is taken","Once a week","Daily","Twice a day","Monthly","Daily dosing has killed."]
@@ -85,7 +85,7 @@ FULL["eczema-de"]={n:[
 "A boy of 7 with eczema since 4 months. Parents removed milk, egg, wheat, nuts. They use steroid 'only a dot, because it is dangerous' and coconut oil. He misses school; mother sleeps 3 hours. Today: fever 39, many small round holes with crusts on the neck and cheeks, sore.",
 {r:[["Same-size punched-out sores + fever","ECZEMA HERPETICUM: ACICLOVIR IV now; eyes looked at"],["Not a bacterial flare; no steroid cream on it for 1 to 2 days","Add cefalexin if oozing yellow"],["Day 4: back to basics. How much cream?","One 15 g tube a month: need 30 g steroid for a flare, 250 g moisturiser a WEEK"],["Show, on his arm, with your finger: fingertip units","'A dot' never worked, so it seemed useless and dangerous"],["Food: weight has fallen; no reaction ever","Bring foods back; growth chart"],["Plan on ONE page: green, yellow, red days","School copy"],["8 weeks: better, still 2 bad flares","Dupilumab"],["Night: he sleeps; she sleeps","Ask her how SHE is"]]}]]],
 q:[
-["Child, flexural itch, dry skin, family asthma. Base of treatment","Moisturiser and right-strength steroid","Milk-free diet","Oral steroid","Antibiotic","Barrier first."],
+["Child, flexural itch, dry skin, family asthma. Base of treatment","Moisturiser and right-strength steroid","Strict milk-free and egg-free diet","Oral steroid","Antibiotic","Barrier first."],
 ["Punched-out sores and fever in eczema","Eczema herpeticum: aciclovir","Impetigo: mupirocin","Scabies","Steroid flare","Emergency."],
 ["Wheals that last 3 days and bruise","Urticarial vasculitis","Ordinary urticaria","Dermographism","Angioedema","Biopsy."],
 ["Chronic hives not controlled on one cetirizine","Raise to four times","Prednisolone monthly","Food tests","Antibiotic","Then omalizumab."],
@@ -93,7 +93,7 @@ q:[
 ["Purple flat-topped itchy bumps at the wrists, white lace in the mouth","Lichen planus","Psoriasis","Scabies","Syphilis","Check hepatitis C."],
 ["Oval scaly spots like a fir tree after one large patch","Pityriasis rosea","Tinea","Guttate psoriasis","Drug rash","Test for syphilis if in doubt."],
 ["Bad greasy scaling of the face in a man of 30, sudden","Test for HIV","Tinea","Psoriasis only","Rosacea","Severe seborrhoeic."],
-["Farmer, thick rash on lids, neck, elbows, worse in the season","Parthenium air-borne dermatitis","Atopic","Lupus","Photo drug","Patch test."],
+["Farmer, thick rash on lids, neck, elbows, worse in the season","Parthenium air-borne dermatitis","Atopic dermatitis of adult life","Lupus","Photo drug","Patch test."],
 ["Itch without rash after a warm bath","Polycythaemia vera","Kidney","Scabies","Thyroid","JAK2."]
 ]};
 FULL["psor-de"]={n:[
@@ -120,7 +120,7 @@ q:[
 ["Silvery plaques on elbows, bleeding points on scraping","Psoriasis","Tinea","Eczema","Lichen planus","Auspitz."],
 ["Child: small drops of scale 2 weeks after a sore throat","Guttate psoriasis","Pityriasis rosea","Drug rash","Scabies","Strep; UVB."],
 ["Drug that worsens psoriasis","Lithium","Paracetamol","Metformin","Penicillin","Also beta blocker, antimalarial."],
-["Psoriasis treated with prednisolone tablets and stopped","Risk of pustular or red-all-over attack","Cure","Vitiligo","Nothing","Avoid."],
+["Psoriasis treated with prednisolone tablets and stopped","Risk of pustular or red-all-over attack","Clearance that lasts for many years","Vitiligo","Nothing","Avoid."],
 ["Nail pits, swollen end joint, negative rheumatoid factor","Psoriatic arthritis","Gout","Rheumatoid","Osteoarthritis","Pencil in cup later."],
 ["Before adalimumab always test for","Tuberculosis","Diabetes only","G6PD","Coeliac","And hepatitis B."],
 ["Psoriasis with Crohn's disease: avoid","IL-17 blocker","IL-23 blocker","TNF antibody","Methotrexate","Can worsen gut."],
@@ -150,10 +150,10 @@ FULL["skinf-de"]={n:[
 q:[
 ["Boy with a boggy pus-filled scalp swelling and loose hair","Oral antifungal","Incise","Antibiotic only","Cream","Kerion."],
 ["Scale shows short threads and round spores","Pityriasis versicolor","Tinea","Candida","Sporotrichosis","Spaghetti and meatballs."],
-["Widespread returning tinea after terbinafine in India","Itraconazole, treat the family","Terbinafine again","Steroid mix","Fluconazole once","T. indotineae."],
+["Widespread returning tinea after terbinafine in India","Itraconazole, treat the family","Terbinafine again at double the dose","Steroid mix","Fluconazole once","T. indotineae."],
 ["Itch at night, finger webs, whole family","Permethrin for all on one night","Antihistamine","Steroid","Treat the child only","Repeat on day 7."],
 ["Pearly bumps with a dimple on an adult's face","Test for HIV","Acne care","Biopsy only","Antibiotic","Molluscum."],
-["Red tender skin that peels in a baby, mouth normal","Staphylococcal scalded skin","TEN","Pemphigus","Burn","Desmoglein 1."],
+["Red tender skin that peels in a baby, mouth normal","Staphylococcal scalded skin","Toxic epidermal necrolysis","Pemphigus","Burn","Desmoglein 1."],
 ["Apple-jelly nodules under glass","Lupus vulgaris","Discoid lupus","Leprosy","Sarcoid only","TB drugs."],
 ["Gardener, thorn prick, nodules in a line up the arm","Sporotrichosis","Cat scratch","Anthrax","Mycetoma","Itraconazole."],
 ["Foot swelling, sinuses, black grains","Fungal mycetoma","Actinomycetoma","Madura by staph","TB","Red, yellow: bacterial."],

@@ -23,8 +23,8 @@ FULL["ibd"]={n:[
 {x:"Blood tests may lie: a steroid hides peritonitis. Watch the pulse and the daily X-ray."}]]],
 q:[
 ["Anal fistula, skip lesions, ileum narrowed, granuloma without caseation","Crohn disease","UC","Intestinal TB","Lymphoma","String sign."],
-["In UC which one runs apart from gut activity?","Primary sclerosing cholangitis","Erythema nodosum","Episcleritis","Knee arthritis","Scope yearly for cancer."],
-["Day 3 of IV steroid, 10 bloody stools, CRP 70. Next","Infliximab or ciclosporin","Higher steroid","Mesalazine","Antibiotic","Or surgery."],
+["In UC which one runs apart from gut activity?","Primary sclerosing cholangitis","Erythema nodosum of the shins","Episcleritis","Knee arthritis","Scope yearly for cancer."],
+["Day 3 of IV steroid, 10 bloody stools, CRP 70. Next","Infliximab or ciclosporin","Same steroid at a higher dose","Mesalazine","Antibiotic","Or surgery."],
 ["Smoking makes which worse?","Crohn","UC","Both the same","Neither","And UC may flare on quitting."],
 ["Ileocaecal ulcers, necrotic nodes, ascites with ADA 60","Tuberculosis","Crohn","Yersinia","Carcinoid","Treat with HRZE."],
 ["Stones in a man who lost 1 m of ileum","Calcium oxalate","Uric acid","Struvite","Cystine","Fat binds calcium, so oxalate is absorbed."],
@@ -53,12 +53,12 @@ FULL["dka"]={n:[
 {r:[["Sugar misleads the ward","She is told it is pain"],["Gap 26, lactate normal: KETONES 6.2","EUGLYCAEMIC DKA"],["Stop empagliflozin","Effect lasts days"],["Balanced fluid + 10% DEXTROSE from the start","So insulin can run"],["INSULIN 0.05 to 0.1 U/kg/h","Turns ketones off; sugar is not the target"],["K 20 mmol in each litre",""],["Ketones 0.4 at 20 h","Eats; basal insulin; no SGLT2 again soon"]]},
 {x:"Corrected Na = Na + 1.6 to 2.4 for each 100 of sugar above 100. If corrected Na climbs as sugar falls, he is losing free water: change to 0.45%."}]]],
 q:[
-["K 3.1 on arrival in DKA. First","Potassium, hold insulin","Insulin drip","Bicarbonate","Dextrose","Insulin would push it to a fatal level."],
+["K 3.1 on arrival in DKA. First","Potassium, hold insulin","Insulin drip at full rate","Bicarbonate","Dextrose","Insulin would push it to a fatal level."],
 ["DKA has ended when ketones are under","0.6 mmol/L","3 mmol/L","1.5 mmol/L","Nil in urine","With pH 7.3 or HCO3 18."],
 ["Sugar 228, pH 7.18, ketones 4. Do","Add dextrose, keep insulin","Stop insulin","Bicarbonate","Change to tablets","Ketones still high."],
 ["Child with DKA, headache and pulse 52 at hour 7","Mannitol at once","CT first","More fluid","Bicarbonate","Cerebral oedema."],
 ["Sugar 1,040, Na 148, drowsy, ketones 0.8, HCO3 22","Hyperosmolar state","DKA","Lactic acidosis","DI","Effective osmolality 354."],
-["The urine strip may miss which ketone?","Beta-hydroxybutyrate","Acetoacetate","Acetone","All","Test blood."],
+["The urine strip may miss which ketone?","Beta-hydroxybutyrate","Acetoacetic acid","Acetone","All","Test blood."],
 ["Diabetes drug behind acidosis with sugar 160","SGLT2 inhibitor","Metformin","Gliclazide","Sitagliptin","Euglycaemic DKA."],
 ["Bicarbonate is given if pH is below","7.0","7.2","7.3","7.1 in all","It may slow ketone clearing."],
 ["Stop the insulin drip","1 to 2 hours after basal insulin","At the same time as basal","Before the meal","When sugar is 200","Or ketones return."]
@@ -118,14 +118,14 @@ FULL["hepatitis-med"]={n:[
 "Woman of 24, 34 weeks, from a village after a flood. Fever, vomiting, jaundice 6 days; today she mixes day and night. Bilirubin 14, ALT 1,860, INR 3.1, platelets 170,000, BP 110/70, sugar 48.",
 {r:[["Which one?","ALT in thousands + INR up: VIRUS. HELLP: BP, platelets, haemolysis. FATTY LIVER of pregnancy: ALT under 500, sugar low, urate, creatinine"],["IgM HEV +","Acute liver failure, grade 1 to 2"],["DEXTROSE 10%, ICU","Sugar hourly"],["Call transplant centre today","Deaths 20 to 25%"],["Deliver?","Only for mother's or baby's own reasons: it does not cure HEV (in fatty liver it does)"],["No ribavirin","Harms the baby"],["Baby","Low sugar, jaundice: may carry HEV"],["The well","Tell the officer: boil, chlorinate"]]}]]],
 q:[
-["ALT 3,400, AST 5,100, LDH huge, two days after shock","Ischaemic hepatitis","Hepatitis A","Alcohol","PBC","Falls by half each day."],
-["AST 210, ALT 84, GGT 600, MCV 106","Alcoholic hepatitis","Hepatitis B","Wilson","Gallstone","Ratio over 2."],
+["ALT 3,400, AST 5,100, LDH huge, two days after shock","Ischaemic hepatitis","Acute hepatitis A","Alcohol","PBC","Falls by half each day."],
+["AST 210, ALT 84, GGT 600, MCV 106","Alcoholic hepatitis","Chronic hepatitis B","Wilson","Gallstone","Ratio over 2."],
 ["Young woman, liver failure, Hb 6 with Coombs nil, ALP 28","Wilson disease","Autoimmune","Hepatitis E","HELLP","Needs urgent transplant."],
 ["Itching, ALP 540, AMA positive","Primary biliary cholangitis","PSC","Autoimmune hepatitis","Stone","Ursodeoxycholic acid."],
 ["Drug injury: ALT 6x and bilirubin 3x, ALP normal. Risk of death about","10%","0.1%","50%","1%","Hy's law."],
 ["Lille score at day 7 is 0.62 on prednisolone","Stop steroid","Double it","Add azathioprine","Go on 28 days","No reply."],
 ["Ferritin 1,800, TSAT 78%, bronze, diabetes","Haemochromatosis","Wilson","Porphyria","Still disease","HFE gene; venesection."],
-["Diabetic, fatty liver, FIB-4 is 0.9","Low risk: repeat in 1 to 3 years","Biopsy","Resmetirom","Transplant list","Lifestyle."],
+["Diabetic, fatty liver, FIB-4 is 0.9","Low risk: repeat in 1 to 3 years","High risk: biopsy this month","Resmetirom","Transplant list","Lifestyle."],
 ["Which one alone defines acute liver failure from severe hepatitis?","Encephalopathy","Bilirubin 20","ALT 5,000","INR 2","With INR 1.5 or more."]
 ]};
 FULL["cirr-med"]={n:[
@@ -154,12 +154,12 @@ FULL["cirr-med"]={n:[
 q:[
 ["Ascites neutrophils 420, culture nil. Do","Treat as SBP","Wait for culture","Repeat in a week","Drain dry","Culture-negative neutrocytic ascites."],
 ["After removing 8 L of ascites give albumin","64 g","10 g","None","150 g","8 g per litre."],
-["Creatinine rises, no change after 24 h of albumin, clean urine","Terlipressin + albumin","Dopamine","Furosemide","Saline 3 L","HRS-AKI."],
+["Creatinine rises, no change after 24 h of albumin, clean urine","Terlipressin + albumin","Dopamine + frusemide","Furosemide","Saline 3 L","HRS-AKI."],
 ["Breathless on sitting up, SpO2 86, bubbles on the left after 5 beats","Hepatopulmonary syndrome","Portopulmonary hypertension","PE","Hydrothorax","Transplant cures."],
 ["SAAG 1.8, protein 3.4, large caudate, pain","Budd-Chiari","Cirrhosis","TB","Pancreatic","Doppler of hepatic veins."],
 ["Diet in hepatic encephalopathy","Protein 1.2 to 1.5 g/kg","No protein","Protein 0.4 g/kg","Only glucose","Muscle clears ammonia."],
 ["Cirrhosis, 4 cm mass: arterial flush, washout. Next","Treat as HCC","Biopsy","AFP must be over 400","Wait 6 months","Imaging is enough."],
-["Liver cancer within Milan limits","One tumour to 5 cm, or three to 3 cm","Any size","Five to 5 cm","One to 8 cm","No vessel invasion."],
+["Liver cancer within Milan limits","One tumour to 5 cm, or three to 3 cm","Any size","Up to five tumours of 5 cm each","One to 8 cm","No vessel invasion."],
 ["Portal hypertension, big spleen, normal liver tests, wedge pressure near normal","Non-cirrhotic portal fibrosis","Cirrhosis","Budd-Chiari","Alcoholic hepatitis","Presinusoidal."]
 ]};
 FULL["pancreas-med"]={n:[
@@ -188,11 +188,11 @@ q:[
 ["Best early fluid plan in acute pancreatitis","Moderate Ringer lactate, watched closely","20 mL/kg then 3 mL/kg/h for all","Dextrose","No fluid","WATERFALL."],
 ["Gallstone pancreatitis, bilirubin 5.8, fever 39, shaking","ERCP within 24 hours","Wait 6 weeks","CT-guided drain","Antibiotic only","Cholangitis."],
 ["Feeding in mild pancreatitis","Food by mouth in 24 to 48 h","Nothing for a week","IV feeding","Only clear water for 5 days","Low fat."],
-["Gas in pancreatic necrosis on day 15","Meropenem, drain step by step","Open surgery today","Antifungal only","Watch","PANTER trial."],
-["Chronic diarrhoea; d-xylose normal; fat 22 g","Pancreatic insufficiency","Coeliac","Tropical sprue","Whipple","The wall is healthy."],
+["Gas in pancreatic necrosis on day 15","Meropenem, drain step by step","Open necrosectomy on the same day","Antifungal only","Watch","PANTER trial."],
+["Chronic diarrhoea; d-xylose normal; fat 22 g","Pancreatic insufficiency","Coeliac","Tropical sprue of the jejunum","Whipple","The wall is healthy."],
 ["Iron deficiency in a woman of 26, no reply to tablets; tTG high","Coeliac disease","Thalassaemia","Piles","Hookworm always","Biopsy, then gluten-free."],
 ["B12 low, folate high, loose stool after bypass surgery","Bacterial overgrowth","Sprue","Coeliac","Pernicious anaemia","Germs make folate and eat B12."],
-["Isolated stomach varices years after pancreatitis","Splenic vein thrombosis","Cirrhosis","Budd-Chiari","PSC","Splenectomy cures."],
+["Isolated stomach varices years after pancreatitis","Splenic vein thrombosis","Early cirrhosis of the liver","Budd-Chiari","PSC","Splenectomy cures."],
 ["Sausage-shaped pancreas, jaundice, IgG4 raised","Autoimmune pancreatitis","Carcinoma","Groove pancreatitis","Lymphoma","Replies to steroid."]
 ]};
 FULL["dm-med"]={n:[
@@ -226,7 +226,7 @@ q:[
 ["Type 2, EF 30%. Besides metformin, best","Dapagliflozin","Pioglitazone","Saxagliptin","Glimepiride","For the heart, not the sugar."],
 ["Sulfonylurea overdose, sugar 38 again after dextrose","Octreotide","More dextrose only","Hydrocortisone","Diazoxide first","Stops insulin release."],
 ["Sign of low sugar left on a beta blocker","Sweating","Tremor","Palpitation","Hunger tremor","Cholinergic."],
-["Sudden third nerve palsy, pupil normal, diabetic. Most likely","Small vessel infarct","Aneurysm","Myasthenia","Tumour","Recovers in 3 months; still image if unsure."]
+["Sudden third nerve palsy, pupil normal, diabetic. Most likely","Small vessel infarct","Aneurysm of the brain","Myasthenia","Tumour","Recovers in 3 months; still image if unsure."]
 ]};
 FULL["thyroid-med"]={n:[
 ["Read the numbers",[
@@ -252,7 +252,7 @@ FULL["thyroid-med"]={n:[
 {r:[["Score 85","STORM: do not wait for T4"],["PTU 600 mg by tube","Also cuts T4 to T3"],["HYDROCORTISONE 100 mg","Also cuts T4 to T3; adrenals are strained"],["Rate: heart failing","ESMOLOL in small steps (short), not big propranolol"],["LUGOL 8 drops x 3, one hour after PTU","Earlier it would feed the gland"],["PARACETAMOL, cooling, fluid, dextrose, thiamine","Aspirin frees T4 from its protein"],["Drain the abscess, antibiotics","The trigger"],["No reply in 24 to 48 h","Plasma exchange, then thyroidectomy"],["Before home","Plan the cure: radioiodine or surgery"]]}]]],
 q:[
 ["TSH nil, T4 high, uptake low, thyroglobulin very low","Taking thyroxine secretly","Graves","Subacute thyroiditis","Toxic adenoma","Thyroiditis has high thyroglobulin."],
-["On carbimazole: sore throat and fever. Do","Stop it, white cell count now","Paracetamol","Amoxicillin only","Halve the dose","Agranulocytosis."],
+["On carbimazole: sore throat and fever. Do","Stop it, white cell count now","Go on, add amoxicillin 5 days","Amoxicillin only","Halve the dose","Agranulocytosis."],
 ["Iodine in thyroid storm is given","1 hour after PTU","Before PTU","Alone","After 3 days","Or it feeds hormone making."],
 ["Painful gland, ESR 98, T4 high, uptake 1%","De Quervain thyroiditis","Graves","Riedel","Acute bacterial","NSAID, steroid."],
 ["8 weeks pregnant, newly found Graves. Drug","Propylthiouracil","Carbimazole","Radioiodine","Lugol","Carbimazole: aplasia cutis."],
@@ -284,8 +284,8 @@ FULL["adrenal-med"]={n:[
 "Man of 50, treated spine TB two years ago. Vomiting 3 days; 70/40 after 3 L and noradrenaline. Na 119, K 6.2, sugar 46, eosinophils 9%. Gums and scars are dark.",
 {r:[["The pattern","Na low, K high, sugar low, EOSINOPHILS in a sick man (stress should clear them)"],["HYDROCORTISONE 100 mg IV before the lab","Pressure rises in hours"],["Saline + dextrose","Na will jump: 8 a day at most"],["Cortisol 2.1, ACTH 640","PRIMARY"],["CT: small, chalky glands","Old TB (large = active TB, histoplasma, cancer)"],["Then 20 mg a day + fludrocortisone","No mineral needed while over 50 mg hydrocortisone"],["Back on RIFAMPICIN one day?","Double the steroid"],["Teach","Card, injection kit, never stop"]]}]]],
 q:[
-["Best first test for Cushing syndrome","1 mg overnight dexamethasone","8 am cortisol","CT adrenal","ACTH","Then ACTH places it."],
-["Cortisol high, ACTH 180, K 2.4, dark, thin, smoker","Ectopic ACTH from small cell cancer","Pituitary adenoma","Adrenal adenoma","Steroid tablets","High dose does not suppress."],
+["Best first test for Cushing syndrome","1 mg overnight dexamethasone","Random serum cortisol at 8 am","CT adrenal","ACTH","Then ACTH places it."],
+["Cortisol high, ACTH 180, K 2.4, dark, thin, smoker","Ectopic ACTH from small cell cancer","Pituitary adenoma (Cushing disease)","Adrenal adenoma","Steroid tablets","High dose does not suppress."],
 ["Before phaeochromocytoma surgery start with","Phenoxybenzamine","Propranolol","Furosemide","Labetalol","Alpha before beta."],
 ["Hyponatraemia, K 6.4, dark creases, BP 80/50. Give","Hydrocortisone now","Insulin","3% saline","Wait for Synacthen","Addisonian crisis."],
 ["Baby girl with male-looking genitals, day 10, vomiting, K 7","21-hydroxylase deficiency","11-beta deficiency","17-alpha deficiency","Turner","Salt-losing crisis."],
