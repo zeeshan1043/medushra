@@ -230,7 +230,7 @@ FULL["female-path"]={n:[
 {t:[["Lesion","Clue"],[["Fibroid (leiomyoma)","Commonest tumour; oestrogen; whorls; MED12; RED degeneration in pregnancy; hardly ever turns malignant"],["Leiomyosarcoma","New; 10 or more mitoses, necrosis, atypia; lung"],["Adenomyosis","Glands in muscle over 2.5 mm; round, soft, tender uterus; heavy pain"],["Endometriosis","Ovary (chocolate cyst), pouch of Douglas; two of: glands, stroma, iron; retrograde flow; clear cell and endometrioid cancer"],["Polyp","Tamoxifen; bleeding"]]]}]],
 ["Placenta and moles",[
 {t:[["Feature","Complete mole","Partial mole"],[["Set","46,XX (90%), all FATHER's","69,XXY: two sperm + egg"],["Fetus","None","Parts"],["Villi","All swollen","Some"],["p57","NEGATIVE","Positive"],["hCG","Very high (over 100,000)","Slight"],["Uterus","Big for dates; theca lutein cysts","Small"],["Needs chemo later","15 to 20%","Under 5%"]]]},
-"Snowstorm. Suction, never induction. Follow hCG weekly to normal, then monthly (partial: 1 month; complete: 3 months by FIGO 2021, 6 in many centres), with contraception.",
+"Snowstorm. Suction, never induction. Follow hCG weekly to normal, then monthly (partial: 1 month; complete: up to 6 months in most guidelines, 3 in some newer ones), with contraception.",
 "{Choriocarcinoma}: no villi; blood spread to {lung} (cannon balls), vagina, brain. After mole 50%, abortion 25%, normal birth 22%. FIGO score 0 to 6: {methotrexate}; 7 or more: {EMA-CO}. Cure over 90%.",
 "Placental site tumour: hPL high, hCG low; surgery."]]],
 q:[

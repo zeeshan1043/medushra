@@ -211,7 +211,7 @@ FULL["molar-og"]={n:[
 "Bleeding (prune juice), vomits, {grapes}, big soft uterus, no heart; {pre-eclampsia before 20 weeks}; {theca lutein cysts}; {hyperthyroid} (hCG acts like TSH); clots to the lung. Scan: {SNOWSTORM}; early ones look like a missed abortion: so send all tissue.",
 "Before emptying: count, group, clotting, kidney, liver, TSH, {hCG}, chest film. Fast pulse: beta blocker first."]],
 ["Empty, then follow",[
-{r:[["SUCTION under scan, any size","Oxytocin only AFTER it is mostly out; no sharp scraping; not by pills"],["40+, family complete","Hysterectomy is a choice: still follow"],["Anti-D","Rh negative"],["hCG each week till 3 normal","Then monthly: partial 1 more; complete 3 (FIGO 2018); others 6 months"],["CONTRACEPTION","Pill is fine; no coil until normal"],["After any later pregnancy","hCG at 6 weeks"]]}]],
+{r:[["SUCTION under scan, any size","Oxytocin only AFTER it is mostly out; no sharp scraping; not by pills"],["40+, family complete","Hysterectomy is a choice: still follow"],["Anti-D","Rh negative"],["hCG each week till 3 normal","Then monthly: partial 1 more; complete up to 6 months (some newer rules: 3)"],["CONTRACEPTION","Pill is fine; no coil until normal"],["After any later pregnancy","hCG at 6 weeks"]]}]],
 ["When it turns into a tumour (GTN)",[
 "{hCG FLAT (4 values, 3 weeks); UP 10% (3 values, 2 weeks); choriocarcinoma on tissue; spread}. Half follow a mole, a quarter a miscarriage, a quarter a birth.",
 {t:[["Type","Clue"],[["INVASIVE mole","Villi in muscle; bleeds"],["CHORIOCARCINOMA","NO VILLI; sheets of both cells, blood; LUNG (cannonball) 80%, VAGINA (do not biopsy) 30, brain, liver"],["PLACENTAL SITE (PSTT), EPITHELIOID","LOW hCG, hPL; not touched by chemo: HYSTERECTOMY"]]]}]],
