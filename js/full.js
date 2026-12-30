@@ -121,5 +121,7 @@ var FCHK=[
 ["voice-en","First immune drug for airway papillomas, August 2025","https://fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"],
 ["cancer-en","Pembrolizumab before and after surgery (KEYNOTE-689)","https://pubmed.ncbi.nlm.nih.gov/40532178/"],
 ["deepneck-en","Button battery: honey, 2-hour removal, late bleeding","https://www.poison.org:443/battery/guideline"],
-["hearing","Sudden hearing loss guideline","https://www.pubmed.gov/31369359/"]];
+["hearing","Sudden hearing loss guideline","https://www.pubmed.gov/31369359/"],
+["infect-or","Spinal TB: 12 months of treatment (ICMR workflow)","https://icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf"],
+["emerg-or","Fracture infection: tablets as good as IV (POvIV trial, 2025)","https://orthobuzz.jbjs.org/2025/07/24/whats-new-in-orthopaedic-trauma-2025/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
