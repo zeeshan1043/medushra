@@ -116,5 +116,10 @@ var FCHK=[
 ["commu-op","India blindness survey 2015 to 2019: all figures","https://npcbvi.mohfw.gov.in/writeReadData/mainlinkFile/File341.pdf"],
 ["conj-op","WHO validation of trachoma elimination, October 2024","https://www.who.int/news/item/08-10-2024-elimination-of-trachoma-as-a-public-health-problem-in-india"],
 ["retina-op","Whom to screen for ROP in India, and when","https://pmc.ncbi.nlm.nih.gov/articles/PMC10363497/"],
-["retina-op","Tenecteplase in central retinal artery occlusion (NEJM 2026): no gain","https://pubmed.ncbi.nlm.nih.gov/41604638/"]];
+["retina-op","Tenecteplase in central retinal artery occlusion (NEJM 2026): no gain","https://pubmed.ncbi.nlm.nih.gov/41604638/"],
+["deaf-en","First gene therapy for deafness (OTOF), April 2026","https://www.fda.gov/media/192364/download"],
+["voice-en","First immune drug for airway papillomas, August 2025","https://fda.gov/news-events/press-announcements/fda-approves-first-immunotherapy-recurrent-respiratory-papillomatosis"],
+["cancer-en","Pembrolizumab before and after surgery (KEYNOTE-689)","https://pubmed.ncbi.nlm.nih.gov/40532178/"],
+["deepneck-en","Button battery: honey, 2-hour removal, late bleeding","https://www.poison.org:443/battery/guideline"],
+["hearing","Sudden hearing loss guideline","https://www.pubmed.gov/31369359/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
