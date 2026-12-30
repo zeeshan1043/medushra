@@ -46,7 +46,7 @@ FULL["hiv-cm"]={n:[
 {t:[["Way","Risk per act"],[["BLOOD transfusion","Over 90%"],["MOTHER to child, no care","20 to 45%"],["Shared needle","0.6%"],["Anal, receiving","1.4%"],["NEEDLE STICK","0.3%"],["Vaginal, receiving","0.08%"],["Splash on eye","0.09%"]]]},
 "In India most is {sexual, man to woman}; needles in the north-east and Punjab. {Not} by touch, food, mosquito. {Window period}: antibody test 3 to 12 weeks; 4th generation 2 to 3; NAAT 10 days."]],
 ["The programme",[
-"{NACO 1992}. Phases NACP 1 (1992), 2 (1999), 3 (2007), 4 (2012 to 2021), {5 (April 2021 to March 2026)}. {HIV and AIDS Act 2017}: no unfair treatment, consent for testing, secrecy, free ART, ombudsman.",
+"{NACO 1992}. Phases NACP 1 (1992), 2 (1999), 3 (2007), 4 (2012 to 2021), {5 (April 2021 to March 2026), 6 planned (2026 to 2031)}. {HIV and AIDS Act 2017}: no unfair treatment, consent for testing, secrecy, free ART, ombudsman.",
 {t:[["Service","Does"],[["TARGETED INTERVENTION","Sex workers, men with men, transgender, needle users, truckers, migrants: condoms, clean needles, OPIOID SUBSTITUTION"],["ICTC","Test with talk before and after, CONSENT, secrecy: 5 C's: consent, confidential, counselling, correct, connection"],["ART centre, link centre","TREAT ALL at any CD4: TENOFOVIR + LAMIVUDINE + DOLUTEGRAVIR"],["Suraksha clinic","STI kits"],["Red Ribbon club, Condom drive","Youth"]]]},
 {t:[["Testing plan (India)","Tests"],[["Blood donor","1"],["Patient WITH signs","2"],["Person with NO signs","3, different kits"]]]},
 "{Sentinel surveillance}: antenatal women and high-risk groups, every two years, {unlinked anonymous}."]],

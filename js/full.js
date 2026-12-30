@@ -155,5 +155,10 @@ var FCHK=[
 ["renal-pe","CORRECTED: urine infection in children now follows the Indian guideline of 2023 (ultrasound for all; MCUG and DMSA only for some; lower culture counts)","https://indianjnephrol.org/management-of-urinary-tract-infections-and-vesicoureteric-reflux-key-updates-from-revised-indian-society-of-pediatric-nephrology-guidelines-2023/"],
 ["resp-pe","UPDATED: oxygen in an asthma attack: start under 92%, upper limit 95% (GINA 2026)","https://www.guidelinecentral.com/insights/may-2026-gina-asthma-guideline-spotlight/"],
 ["infect-og","CLEARER: two drugs for a high-risk baby: 12 weeks if breastfed, 6 if not (NACO 2021)","https://naco.mohfw.gov.in/files/National_Guidelines_for_HIV_Care_and_Treatment%202021.pdf"],
-["emerg-pe","Infant compressions and choking steps read against the 2025 AHA/AAP guideline: correct as written","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"]];
+["emerg-pe","Infant compressions and choking steps read against the 2025 AHA/AAP guideline: correct as written","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"],
+["mch-cm","UPDATED: maternal mortality ratio of India 87 per lakh (SRS 2022 to 24, May 2026)","https://censusindia.gov.in/nada/index.php/catalog/47151"],
+["resp-cm","UPDATED: the 2026 goal for measles and rubella will be missed (WHO, November 2026)","https://daijiworld.com/news/newsDisplay?newsID=1336502"],
+["hiv-cm","ADDED: phase 6 of the AIDS programme, 2026 to 2031","https://cmeindia.in/hiv-in-2026-what-every-physician-in-india-needs-to-know/"],
+["sexual-fm","Exception for marriage in BNS 63: Supreme Court hearing listed for December 2026, no judgment found","https://lawbeat.in/top-stories/marital-rape-exception-under-section-63-bns-supreme-court-to-hear-challenge-in-december-1653175"],
+["vector-cm","Kala-azar: line reached in all 633 blocks in 2023, WHO validation still being sought: correct as written","https://borgenproject.org/kala-azar-in-india/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
