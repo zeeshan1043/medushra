@@ -141,5 +141,11 @@ var FCHK=[
 ["molar-og","Follow-up after a mole depends on type and on how fast hCG falls","https://www.cancerresearchuk.org/about-cancer/gestational-trophoblastic-disease-gtd/molar-pregnancy/treatment/follow-up"],
 ["hiv","Corrected: the adult TLD tablet is for 30 kg and over; 20 to 30 kg gets abacavir, lamivudine, dolutegravir","https://cdn.who.int/media/docs/default-source/hq-hiv-hepatitis-and-stis-library/arv_guidelines-2018-annex3a.pdf"],
 ["cirrhosis","Updated: obeticholic acid withdrawn from the US market too (September 2025)","https://epocrates.com/online/article/manufacturer-pulls-ocaliva-from-u-s-market-at-request-of-fda"],
-["ie-med","Corrected and matched across topics: length of rheumatic fever prevention (ICMR)","https://icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf"]];
+["ie-med","Corrected and matched across topics: length of rheumatic fever prevention (ICMR)","https://icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf"],
+["pid-og","Infertility after pelvic infection: figures now match in all notes (about 10%, 20%, 40% after one, two, three attacks)","https://pubmed.ncbi.nlm.nih.gov/1411832/"],
+["pneum-med","Length of antibiotic treatment and steroid in severe pneumonia read against the 2025 ATS guideline: correct as written","https://academic.oup.com/ajrccm/article/212/1/24/8435770"],
+["pe-med","Classes A to E read against the 2026 AHA/ACC guideline: correct as written","https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know"],
+["ckd-med","Iron and haemoglobin limits read against KDIGO 2026: correct as written","https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-Anemia-Guideline-Central-Illustration-1-Hemodialysis.pdf"],
+["copd-med","Group E after one flare read against GOLD 2026: correct as written","https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report"],
+["lipid","Muscle aches on statins: over 90% not caused by the drug in blind trials","https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

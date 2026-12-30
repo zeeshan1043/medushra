@@ -360,7 +360,7 @@ FULL["poison-med"]={n:[
 {t:[["ECG","Drug"],[["QRS over 100 ms, R in aVR","TRICYCLIC, propranolol, cocaine: BICARBONATE"],["QT long","Methadone, antipsychotic, quinine: MAGNESIUM"],["Slow, block, sugar HIGH","CALCIUM blocker"],["Slow, block, sugar LOW","BETA blocker"],["Slow, K HIGH, vomits","DIGOXIN, oleander"]]]}]],
 ["Paracetamol",[
 {t:[["Time","See"],[["0 to 24 h","Nothing, vomiting"],["24 to 72","Right pain, ALT climbs"],["72 to 96","PEAK: INR, coma, kidney, acid"],["4 to 14 days","Heals, or dies"]]]},
-{r:[["Known time: level at 4 h+, RUMACK-MATTHEW","150 µg/mL at 4 h (100 in UK): N-ACETYLCYSTEINE"],["Unknown time, or ALT up, or staggered","GIVE"],["150 mg/kg 1 h, 50 in 4 h, 100 in 16 h","Best within 8 h; still helps later"],["Flush, wheeze","Slow it, antihistamine: go on"],["Stop when","INR under 1.3 to 1.5, ALT falling, level nil"],["Over 30 g or level 300+","Double the last bag; fomepizole"]]},
+{r:[["Known time: level at 4 h+, RUMACK-MATTHEW","150 µg/mL at 4 h (100 in UK): N-ACETYLCYSTEINE"],["Unknown time, or ALT up, or staggered","GIVE"],["150 mg/kg 1 h, 50 in 4 h, 100 in 16 h","Best within 8 h; still helps later"],["Flush, wheeze","Slow it, antihistamine: go on"],["Stop when","INR under 1.3 to 1.5, ALT falling, level nil"],["Very high level (300 or more at 4 h)","Double the last bag; fomepizole"]]},
 "Why: {NAPQI} uses up glutathione. Weaker: alcohol, thin, isoniazid, carbamazepine."]],
 ["Organophosphate",[
 "{SLUDGE + killer Bs: Bradycardia, Bronchorrhoea, Bronchospasm}; pinpoint, twitching. Smell. Red cell cholinesterase fits best.",

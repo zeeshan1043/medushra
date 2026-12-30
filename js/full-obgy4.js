@@ -106,7 +106,7 @@ FULL["pid-og"]={n:[
 "Germs climb: chlamydia, gonorrhoea, then mixed. Young, many partners, first 3 weeks after a coil. {Low threshold}: pelvic pain + ANY of: {cervix moves = pain}, uterus tender, tubes tender.",
 {t:[["Home","Hospital"],[["CEFTRIAXONE 500 mg to 1 g IM once + DOXYCYCLINE 14 days + METRONIDAZOLE 14 days","CEFTRIAXONE 1 g + doxycycline + metronidazole IV; or CLINDAMYCIN + GENTAMICIN"]]]},
 {r:[["Admit if","Pregnant, abscess, 38.5+, vomits, not better in 72 h, surgery not ruled out"],["TUBO-OVARIAN ABSCESS","IV; over 7 to 8 cm or 72 h no better: DRAIN; burst: surgery"],["COIL","May stay if better in 48 to 72 h"],["FITZ-HUGH-CURTIS","Right upper pain, violin strings on the liver"]]},
-"After one attack 10% cannot conceive, three 50%; ectopic 6 to 10 fold; long pain."]],
+"After one attack about 10% cannot conceive, two 20%, three 40%; ectopic 6 to 10 fold; long pain."]],
 ["TB of the tract (India)",[
 "By blood from lung; {TUBES 90 to 100% (ampulla)}, lining 50 to 60, ovary, cervix, vulva. {Cannot conceive}, scant or no periods, dull pain. HSG: {beads, golf-club, tobacco pouch, lead pipe, T-shaped cavity}. {PREMENSTRUAL lining: histology + CBNAAT + culture} (false negatives many). Drugs 6 months; then pregnancy few, ectopic; IVF."]],
 ["Sores and vulva",[
@@ -228,7 +228,7 @@ FULL["ovaryca-og"]={n:[
 {t:[["LIKELY KIND","FEAR"],[["One room, thin, clear, under 5 to 7 cm, moves, one side","Solid parts, buds, thick walls, blood flow, BOTH, ascites, before puberty or after menopause"]]]},
 {r:[["Child-bearing age, simple, under 5 cm","Nothing"],["5 to 7 cm","Scan yearly (or 6 to 12 weeks)"],["Over 7 cm, or strange","MRI, surgery"],["After menopause","RISK (RMI) = scan (1 or 3) x menopause (1 or 3) x CA-125: over 200: cancer centre"]]},
 "O-RADS, IOTA rules. {Follicular} (first), {corpus luteum} (bleeds), {theca lutein} (mole, twins). Do not needle a doubtful cyst: spills.",
-"{TORSION}: sudden pain, vomits, cyst 5 to 10 cm (often {DERMOID}); right; Doppler may be NORMAL: {UNTWIST, KEEP even if black}."]],
+"{TORSION}: sudden pain, vomits, cyst 5 to 10 cm (often {DERMOID}), more on the right; Doppler may be NORMAL: {UNTWIST, KEEP even if black}."]],
 ["Families of tumour",[
 {t:[["EPITHELIUM (65%; 90% of cancers)","Clue"],[["SEROUS (first)","PSAMMOMA; both; HIGH GRADE from TUBE (STIC); p53, BRCA; CA-125"],["MUCINOUS","HUGE; seek appendix"],["ENDOMETRIOID, CLEAR","Endometriosis; clots, calcium"],["BRENNER","Coffee-bean nuclei"]]]},
 {t:[["GERM (young)","Marker, clue"],[["DERMOID (commonest)","Teeth, fat; ROKITANSKY; rarely squamous; anti-NMDA"],["DYSGERMINOMA (first cancer)","LDH; like seminoma; melts with radiation"],["YOLK SAC","AFP; SCHILLER-DUVAL"],["CHORIO","hCG"],["IMMATURE teratoma","Nerve tissue grades"]]]},
