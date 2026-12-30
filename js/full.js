@@ -135,5 +135,8 @@ var FCHK=[
 ["icu-as","Surviving Sepsis 2026: pressure, antibiotics, fluid","https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5041"],
 ["breast-ra","BI-RADS v2025: what changed, what did not","https://healthmanagement.org/c/imaging/news/bi-rads-v2025-standardises-breast-imaging-reports"],
 ["contrast-ra","Contrast and the kidney: low risk with a stable eGFR over 30","https://www.acc.org/latest-in-cardiology/articles/2025/07/28/17/07/contrast-media-in-advanced-cardiovascular-imaging"],
-["contrast-ra","Shellfish allergy does not matter; past reactions: change the agent","https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions?media=full"]];
+["contrast-ra","Shellfish allergy does not matter; past reactions: change the agent","https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions?media=full"],
+["glycolysis","Corrected: which G6PD variants are common in India (Mediterranean, Orissa, Kerala-Kalyan)","https://link.springer.com/doi/10.1007/s10038-007-0225-3"],
+["adr","India drug reaction helpline 1800 180 3024 and form","https://ipc.gov.in/PvPI/adr.html"],
+["molar-og","Follow-up after a mole depends on type and on how fast hCG falls","https://www.cancerresearchuk.org/about-cancer/gestational-trophoblastic-disease-gtd/molar-pregnancy/treatment/follow-up"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

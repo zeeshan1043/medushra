@@ -18,7 +18,7 @@ add("glycolysis",["Three cases that test the pathway",[
 {h:"Case 2: high anion gap with no ketones"},
 {t:[["Lactic acidosis","Cause"],[["Type A: too little oxygen","Shock, severe anaemia, carbon monoxide, fits"],["Type B: enough oxygen","Metformin with kidney failure, liver failure, thiamine lack, leukaemia, cyanide, linezolid, some HIV drugs"]]]},
 {h:"Case 3: the jaundiced student who ate beans"},
-"Anaemia, dark urine, bite cells. {Heinz bodies} need a supravital stain (crystal violet). Most Indian G6PD variants (Mediterranean type) are severe, while the African A- form is milder because {young} red cells still have enzyme.",
+"Anaemia, dark urine, bite cells. {Heinz bodies} need a supravital stain (crystal violet). In India three variants make up most cases: {Mediterranean} (severe, common in cities), {Orissa} (milder, the main one in tribal groups) and {Kerala-Kalyan}. The African A- form is also milder, because {young} red cells still have enzyme.",
 {p:"In the A- form the attack stops by itself after the old cells are gone. In the Mediterranean form even young cells lack enzyme, so haemolysis can go on."},
 "Before {primaquine or tafenoquine} for vivax malaria, test G6PD. It is not given in pregnancy."]]);
 add("tca-bc",["Counting ATP without mistakes",[
@@ -198,7 +198,7 @@ FULL["nucleo-bc"]={n:[
 "{Orotic aciduria}: UMP synthase lack. Megaloblastic anaemia that ignores B12 and folate, crystals, normal ammonia. Give {uridine}.",
 "{Ribonucleotide reductase} makes deoxy forms; hydroxyurea blocks it."]],
 ["Drugs that starve DNA",[
-{t:[["Drug","Blocks","Use"],[["Methotrexate","Dihydrofolate reductase; rescue with folinic acid","Leukaemia, arthritis, ectopic pregnancy"],["6-Mercaptopurine, azathioprine","Purine making","Bowel disease, transplant; cut the dose to a quarter with ALLOPURINOL; check TPMT, NUDT15"],["Mycophenolate","IMP dehydrogenase","Transplant, lupus"],["Hydroxyurea","Ribonucleotide reductase","Sickle cell, polycythaemia"],["Cladribine","Adenosine deaminase resists it","Hairy cell leukaemia"],["Trimethoprim, pyrimethamine","Microbe DHFR","Infection"]]]},
+{t:[["Drug","Blocks","Use"],[["Methotrexate","Dihydrofolate reductase; rescue with folinic acid","Leukaemia, arthritis, ectopic pregnancy"],["6-Mercaptopurine, azathioprine","Purine making","Bowel disease, transplant; cut the dose to a quarter with ALLOPURINOL; check TPMT, NUDT15"],["Mycophenolate","IMP dehydrogenase","Transplant, lupus"],["Hydroxyurea","Ribonucleotide reductase","Sickle cell, polycythaemia"],["Cladribine","Builds up in lymphocytes, as adenosine deaminase cannot break it","Hairy cell leukaemia"],["Trimethoprim, pyrimethamine","Microbe DHFR","Infection"]]]},
 "{NUDT15} faults are more common than TPMT faults in Indians and East Asians, so test both where possible."]],
 ["Uric acid and gout",[
 {r:[["AMP, GMP","To hypoxanthine and guanine"],["Xanthine oxidase","Hypoxanthine to xanthine to uric acid. Needs molybdenum."],["Kidney","URAT1 takes 90% back"],["Over 6.8 mg/dL","Crystals can form"]]},

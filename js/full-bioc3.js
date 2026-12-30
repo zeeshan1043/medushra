@@ -38,7 +38,7 @@ FULL["dna-bc"]={n:[
 "Chain stoppers (no 3' OH): zidovudine, aciclovir."]],
 ["Mutations",[
 {t:[["Type","Change","Example"],[["Silent","Same amino acid",""],["Missense","Another amino acid","Sickle cell"],["Nonsense","Stop codon","Some beta thalassaemia, Duchenne"],["Frameshift","Loss or gain not in threes","Duchenne, Tay-Sachs"],["Splice site","Intron kept or exon lost","Beta thalassaemia (IVS 1-5 G>C, commonest in India)"],["Repeat expansion","Grows, earlier each generation","See below"]]]},
-"{Transition}: purine to purine. Transversion: purine to pyrimidine.",
+"{Transition}: purine to purine, or pyrimidine to pyrimidine. Transversion: purine to pyrimidine, or the reverse.",
 {t:[["Repeat","Disease","Grows mostly through"],[["CAG","Huntington, many ataxias","Father"],["CTG","Myotonic dystrophy","Mother"],["CGG","Fragile X","Mother"],["GAA","Friedreich ataxia (recessive, no anticipation)",""]]]},
 "{X-Girlfriend's First Aid Helped Ace My Test}: CGG fragile X, GAA Friedreich, CAG Huntington, CTG myotonic."]],
 ["Repair",[
