@@ -98,5 +98,14 @@ var FCHK=[
 ["hiv-cm","HIV figures and 95-95-95, November 2026","https://www.newsmobile.in/health/95-95-95-in-sight-how-india-is-advancing-its-fight-against-hiv/"],
 ["water-cm","Solid Waste Management Rules 2026: four bins","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246814"],
 ["occup-cm","ESI pay limit kept at Rs 21,000 under the new Code, November 2026","https://www.corplawupdates.in/updates/esi-wage-ceiling-21000-code-social-security-2026"],
-["vector-cm","Malaria and kala-azar progress","https://risingkashmir.com/health/malaria-kala-azar-show-sharp-decline-in-india-report-12416937"]];
+["vector-cm","Malaria and kala-azar progress","https://risingkashmir.com/health/malaria-kala-azar-show-sharp-decline-in-india-report-12416937"],
+["newborn-pe","AHA and AAP 2025: cord 60 seconds or more, ventilation first","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation"],
+["emerg-pe","AHA and AAP 2025: infant compressions, choking","https://newsroom.heart.org/news/updated-cpr-guidelines-released-for-pediatric-and-neonatal-emergency-care-and-resuscitation"],
+["jaundice-pe","AAP 2022: escalate at 2 mg below the exchange line","https://www.mdcalc.com/guidelines/10719/other/management-of-hyperbilirubinemia-in-the-newborn-infant-35-or-more-weeks-of-gestation"],
+["rheum-pe","AHA 2024: Kawasaki, who is at high risk","https://professional.heart.org/en/science-news/update-on-diagnosis-and-management-of-kawasaki-disease/top-things-to-know"],
+["renal-pe","Indian guideline 2021: steroid plan for the first episode","https://pmc.ncbi.nlm.nih.gov/articles/PMC8139225"],
+["resp-pe","GINA 2026: no salbutamol-only treatment at 6 to 11 years","https://thelimbic.com/?p=20607988"],
+["resp-pe","Nirsevimab, Indian product information","https://www.sanofi.com/assets/countries/india/docs/science-and-innovation/for-healthcare-professionals/product-information/vaccines/Beyfortus-PI-12-26.pdf"],
+["endo-pe","Ketoacidosis in children: fluid first, insulin an hour later","https://pmc.ncbi.nlm.nih.gov/articles/PMC10127934/table/T3"],
+["neuro-pe","Gene therapy for spinal muscular atrophy from 2 years, USA, November 2025","https://www.fda.gov/news-events/press-announcements/fda-approves-gene-therapy-treatment-spinal-muscular-atrophy"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
