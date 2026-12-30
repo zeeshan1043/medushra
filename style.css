@@ -517,3 +517,13 @@ body{--pg:light-dark(#f4ecdd,#15100e)}body.hued{--pg:light-dark(color-mix(in srg
 
 .ptb :is(th,td){overflow-wrap:break-word}
 .lad+.sl{margin-top:9px}
+
+/* Reading one step at a time, and compact two-way comparisons */
+button.dcd{border:0;width:100%;text-align:left;font:inherit;line-height:1.3}.dcd.rdb{background:radial-gradient(120% 180% at 95% 0,color-mix(in oklab,var(--su,#8f1d1a) 70%,#fff),var(--su,#8f1d1a) 62%);box-shadow:0 10px 24px color-mix(in srgb,var(--su,#8f1d1a) 22%,transparent);margin-bottom:4px}
+.rdw{gap:16px}.w section.rdp{padding:10px 0 8px;border-radius:18px;display:block}.rdp .ftb{margin-inline:12px}.rdw>.txt{justify-self:start}.rdc1{margin:8px 18px 4px;color:var(--mut);font-size:15px}
+.rte .rvc{color:transparent!important;background:repeating-linear-gradient(-45deg,var(--soft) 0 7px,var(--card) 7px 14px);border-radius:8px;cursor:pointer;min-height:34px;user-select:none}.rte span:not(.rvc){animation:fdin .3s}@keyframes fdin{from{opacity:.2}}
+.gapc{background:var(--card);border-radius:20px;padding:30px 22px;font:600 24px/1.42 Cormorant,Georgia,serif;font-variant-numeric:lining-nums;box-shadow:0 10px 26px #0000000f;border:1px solid var(--line);overflow-wrap:anywhere}.gapc i{display:inline-block;min-width:92px;height:1.05em;vertical-align:-.16em;border-radius:7px;background:repeating-linear-gradient(-45deg,var(--soft) 0 7px,var(--card) 7px 14px);border:1px solid var(--line)}.gapc b{color:var(--su,var(--btn));animation:pop .3s}.foot .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.foot .two button{min-height:52px;justify-content:center}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .gapc b{color:#f3b8a8}}[data-theme=dark] .gapc b{color:#f3b8a8}
+.nw1 .tag{flex:none;white-space:nowrap}
+@media(max-width:619px){.ptw:has(.vs){border:1px solid var(--line);overflow:hidden}.ptb.cd.vs thead{display:block}.ptb.cd.vs thead tr{display:grid;grid-template-columns:1fr 1fr;border:0;border-radius:0}.ptb.cd.vs thead th{padding:9px 13px;overflow-wrap:anywhere}.ptb.cd.vs thead th:first-child{display:none}.ptb.cd.vs tbody{gap:0}.ptb.cd.vs tbody tr{grid-template-columns:1fr 1fr;border:0;border-radius:0;border-top:1px solid var(--line)}.ptb.cd.vs tbody th{grid-column:1/-1;padding:6px 13px!important;font-size:14px;border:0!important}.ptb.cd.vs tbody td{display:block;padding:8px 13px 10px;border:0}.ptb.cd.vs tbody td+td{border-left:1px solid var(--line)}.ptb.cd.vs td::before{content:none}}
+@media(max-width:619px){.ftb .ptb:is(.c4,.c5,.c6,.c7,.c8,.cd):not(.vs) :is(td,tbody th){grid-template-columns:86px minmax(0,1fr)}.ftb .ptb:is(.c4,.c5,.c6,.c7,.c8,.cd):not(.vs) tbody th{display:block}.ftb .ptb :is(td,th){overflow-wrap:anywhere}}

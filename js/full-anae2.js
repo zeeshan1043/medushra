@@ -218,7 +218,7 @@ FULL["special-as"]={n:[
 {r:[["Fainting + 0.6 cm²","SEVERE aortic stenosis"],["Quick spinal: vessels open, pressure drops, heart muscle starves, arrest","Put the syringe down"],["Delay for a new valve?","A hip should not wait weeks; talk with heart team: TAVI after"],["Arterial line AWAKE; phenylephrine running before anything","-"],["FASCIA ILIACA block; slow gentle general: etomidate, fentanyl, small rocuronium","Or spinal by catheter, 0.5 mL at a time"],["Keep: pulse 60 to 70, sinus, mean pressure 75+; full","AF: shock at once"],["Cement: tell each other; pressure 90: phenylephrine 100 mcg","-"],["Bed with monitor 24 h; paracetamol, block","TAVI at week 5"],["'Safer for the old'","Which old? With what valve?"]]}]]],
 q:[
 ["Severe aortic stenosis: avoid","Rapid spinal","Phenylephrine","Slow pulse","Arterial line","Pressure collapse."],
-["Term baby of the mother: first aid when she goes pale lying flat","Tilt left","Head down only","Oxygen only","Adrenaline","Vein squeezed."],
+["Woman at term turns pale while lying flat. First aid","Tilt left","Head down only","Oxygen only","Adrenaline","Vein squeezed."],
 ["Child under anaesthesia: pulse 52, SpO2 74","Ventilate with oxygen","Atropine first","Adrenaline 1 mg","Stop surgery only","Hypoxia."],
 ["Weight of a child of 6","20 kg","12","30","26","(6 + 4) x 2."],
 ["Ex-preterm of 46 weeks from conception, hernia repair","Admit for apnoea watch","Day case, home the same evening","Refuse","Adult ward","To 60 weeks."],
