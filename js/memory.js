@@ -51,6 +51,7 @@ var M=(()=>{
   /* Most at risk first, weighted by how high-yield the topic is; then interleave topics. */
   function due(){
     const q=all().filter(x=>x.c.due<endToday()).sort((a,b)=>((1-(R(b)??.5))*weight(b))-((1-(R(a)??.5))*weight(a)));
+    let nd=0;for(let i=0;i<q.length;i++)if(q[i].id[0]==='d'&&++nd>8)q.splice(i--,1);
     const out=[];while(q.length){const last=out.length?topicOf(out[out.length-1].id):'';let i=q.findIndex(x=>topicOf(x.id)!==last);out.push(q.splice(i<0?0:i,1)[0])}
     return out;
   }
@@ -58,11 +59,13 @@ var M=(()=>{
   function answer(q,ok,o){ // q:{key,tp,card}
     log({k:'q',id:q.key,tp:q.tp,ok:ok?1:0,ms:Math.min(o.ms||0,3e5),src:o.src||'qb',...(o.cf==null?{}:{cf:o.cf})});
     /* cf: 2 sure, 1 think so, 0 guessing. A lucky guess is asked again tomorrow, like a wrong answer. */
-    if((ok&&o.cf!==0)||!TOPIC[q.tp])return;
+    if((ok&&o.cf!==0)||!TOPIC[q.tp])return;if(o.src==='dis'||o.src==='same'){if(!ok&&q.card!=null)rate('c-'+q.tp+'-'+q.card,1,0,'mcq');return}
     if(!ok&&q.card!=null){const id='c-'+q.tp+'-'+q.card;rate(id,1,0,'mcq')}
     const id='r-'+q.tp,r=rec(id)||fresh();       // retest tomorrow with a different question
     const c=FSRS.createEmptyCard(new Date());c.due=new Date(midnight()+DAY);r.c=pack(c);r.avoid=q.key;setRec(id,r);
   }
+  /* A fact that comes back as another patient: after 4 days if it was known, tomorrow if only the options gave it away. */
+  function later(q,soon){if(!TOPIC[q.tp]||q.key.startsWith('gen:')||q.key.startsWith('dis:'))return;const[t,i]=q.key.split(':'),two=DIS[t]&&DIS[t][i]||DIS2[q.key];if(!two&&!soon)return;const id='d-'+t+'-'+i,r=rec(id);if(r&&(r.h||[]).length&&!soon)return;const n=r||fresh(),c=FSRS.createEmptyCard(new Date());c.due=new Date(midnight()+(soon?1:4)*DAY);n.c=pack(c);setRec(id,n)}
   function topicStats(tid){
     const it=all().filter(x=>topicOf(x.id)===tid&&x.id[0]==='c'),L=logs().filter(l=>l.tp===tid);
     const rv=L.filter(l=>l.k==='r'),del=rv.filter(l=>l.e!==null&&l.e>=.8&&l.src!=='mcq'),qs=L.filter(l=>l.k==='q');
@@ -111,7 +114,7 @@ var M=(()=>{
     return{goal,need,today,left:left.length,hyLeft:hy.length,only,tight,d,rev,st,own,wk,scope,fin,late:st!==null&&fin>st}}
   const PQ=10; // mixed questions in the daily plan
   function plan(){ // today's three steps
-    const pc=pace(),L=logs().filter(l=>l.t>=midnight()),d=due().length,n=newTopic(),q=L.filter(l=>l.k==='q'&&l.src!=='lesson'&&l.src!=='retest').length;
+    const pc=pace(),L=logs().filter(l=>l.t>=midnight()),d=due().length,n=newTopic(),q=L.filter(l=>l.k==='q'&&l.src!=='lesson'&&!/^(retest|dis|same)$/.test(l.src)).length;
     return[{k:'rev',done:!d,n:d},{k:'learn',done:pc.today>=pc.goal||!n,t:n,n:pc.today,of:pc.goal},{k:'mcq',done:q>=PQ,n:Math.min(q,PQ),of:PQ}]}
   function week(){const has=new Set(S.list('log-').filter(d=>(d.rows||[]).length).map(d=>d._id.slice(4)));return Array.from({length:7},(_,i)=>{const t=midnight()-(6-i)*DAY+DAY/2;return{t,on:has.has(dkey(t))}})}
   function next(){ // the single most useful thing to do now
@@ -121,10 +124,10 @@ var M=(()=>{
     const bad=Object.entries(forg).sort((a,b)=>b[1]-a[1])[0];
     if(bad&&bad[1]>=3&&!L.some(l=>l.k==='l'&&l.tp===bad[0]&&l.t>midnight()))return{h:TOPIC[bad[0]].name,p:`You have missed facts here ${bad[1]} times in three weeks. Relearn it with a different method before more questions.`,go:'topic-'+bad[0],b:'Relearn topic'};
     if(D.length)return{h:`Revise ${D.length} item${D.length>1?'s':''}`,p:`About ${Math.max(1,Math.round(D.length*.3))} min. The ones you are most likely to forget come first.`,go:'revise',b:'Start revision'};
-    const learned=new Set(all().filter(x=>x.id[0]!=='k').map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x]));
+    const learned=new Set(all().filter(x=>x.id[0]!=='k'&&x.id[0]!=='d').map(x=>topicOf(x.id))),ss=Object.fromEntries(subjStats().map(x=>[x.s,x]));
     const n=TOPICS.filter(t=>!learned.has(t.id)).sort((a,b)=>{const w=t=>{const s=ss[t.subj];return t.hy+(s.n>=2?2*(1-s.ok/s.n):0)};return w(b)-w(a)})[0];
     if(n){const s=ss[n.subj];return{h:n.name,p:s.n>=2&&s.ok/s.n<.6?`${n.subj} is a weak area: ${s.ok} of ${s.n} correct so far.`:`New ${n.subj} topic. Nothing is due, so this is a good time to learn.`,go:'topic-'+n.id,b:'Learn a topic'}}
     return{h:'Mixed questions',p:'Every topic is in your revision schedule and nothing is due today.',go:'qbank',b:'Practise'};
   }
-  return{dkey,midnight,prof,daysLeft,rec,setRec,all,add,learnTopic,preview,rate,undo,R,due,overdue,answer,topicOf,topicStats,subjStats,streak,coach,suggestTech,curve,next,newTopic,pace,plan,week,log,logs};
+  return{dkey,midnight,prof,daysLeft,rec,setRec,all,add,learnTopic,preview,rate,undo,R,due,overdue,answer,later,topicOf,topicStats,subjStats,streak,coach,suggestTech,curve,next,newTopic,pace,plan,week,log,logs};
 })();
