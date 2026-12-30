@@ -138,5 +138,8 @@ var FCHK=[
 ["contrast-ra","Shellfish allergy does not matter; past reactions: change the agent","https://www.merckmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions?media=full"],
 ["glycolysis","Corrected: which G6PD variants are common in India (Mediterranean, Orissa, Kerala-Kalyan)","https://link.springer.com/doi/10.1007/s10038-007-0225-3"],
 ["adr","India drug reaction helpline 1800 180 3024 and form","https://ipc.gov.in/PvPI/adr.html"],
-["molar-og","Follow-up after a mole depends on type and on how fast hCG falls","https://www.cancerresearchuk.org/about-cancer/gestational-trophoblastic-disease-gtd/molar-pregnancy/treatment/follow-up"]];
+["molar-og","Follow-up after a mole depends on type and on how fast hCG falls","https://www.cancerresearchuk.org/about-cancer/gestational-trophoblastic-disease-gtd/molar-pregnancy/treatment/follow-up"],
+["hiv","Corrected: the adult TLD tablet is for 30 kg and over; 20 to 30 kg gets abacavir, lamivudine, dolutegravir","https://cdn.who.int/media/docs/default-source/hq-hiv-hepatitis-and-stis-library/arv_guidelines-2018-annex3a.pdf"],
+["cirrhosis","Updated: obeticholic acid withdrawn from the US market too (September 2025)","https://epocrates.com/online/article/manufacturer-pulls-ocaliva-from-u-s-market-at-request-of-fda"],
+["ie-med","Corrected and matched across topics: length of rheumatic fever prevention (ICMR)","https://icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

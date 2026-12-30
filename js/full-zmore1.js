@@ -25,7 +25,7 @@ add("antiep","Think it through",
 add("antipsych","Think it through",
 "Almost every benefit and harm can be read from the {receptors a drug blocks}. D2 in the limbic path: voices fade. D2 in the basal ganglia: stiffness and restlessness. D2 in the pituitary stalk: prolactin rises. H1 and 5-HT2C: sleep and weight. Alpha 1: dizzy on standing. M1: dry, blurred and constipated.",
 {p:"Drugs with strong anticholinergic action, such as chlorpromazine and olanzapine, cause less stiffness, because blocking acetylcholine balances the loss of dopamine. Haloperidol grips D2 hard and has almost no anticholinergic effect, so it causes the most."},
-"About {65 to 80% of D2 receptors} must be covered for the voices to fade; above 80% stiffness begins. More drug beyond this adds harm and no benefit. {Clozapine} works at only 40 to 50%, a sign that it does something the others do not.",
+"About {60 to 75% of D2 receptors} must be covered for the voices to fade; above 80% stiffness begins. More drug beyond this adds harm and no benefit. {Clozapine} works at only 40 to 50%, a sign that it does something the others do not.",
 "Choose with the patient: weight and sugar matter most to one, a clear head for work to another, sexual effects to a third. The best drug is {the one that he will still be taking next year}.",
 {x:"New restlessness after a dose rise is often akathisia, not worse illness. Raising the dose again makes it worse and can lead to despair: ask, lower the dose, add propranolol."});
 add("raas","Think it through",

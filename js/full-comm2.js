@@ -193,7 +193,7 @@ FULL["ncd-cm"]={n:[
 "{India Hypertension Control Initiative}: one simple plan (amlodipine 5, telmisartan 40, then add), free drugs for 30 to 60 days, team care, one number to watch: {share controlled}. {HEARTS} is the WHO version. {Best buys}: tax on tobacco, salt cut, HPV vaccine, drugs for high risk."]],
 ["Heart and stroke: studies and terms",[
 "{Framingham} (1948) gave us 'risk factor'. {North Karelia} (Finland) showed a whole community can cut deaths. {MONICA} watched trends; {INTERHEART}: nine factors explain 90% of attacks; {MRFIT, Oslo}: high-risk trials. Indians have attacks {5 to 10 years earlier}.",
-"{Rheumatic fever}: 5 to 15 years, crowding; {primary}: penicillin for sore throat; {secondary}: benzathine penicillin each 3 weeks: 1.2 MU over 27 kg: 5 years or to 18; with carditis 10 or to 25; with valve damage to 40 or life. {Stroke}: BP is the greatest cause.",
+"{Rheumatic fever}: 5 to 15 years, crowding; {primary}: penicillin for sore throat; {secondary}: benzathine penicillin each 3 weeks: 1.2 MU over 27 kg: 5 years or to 21 (18 in some guides); with carditis 10 or to 25; with valve damage to 40 or life. {Stroke}: BP is the greatest cause.",
 {t:[["Body measure","Risk in Indians"],[["BMI","23 / 25"],["WAIST","90 cm men, 80 women"],["WAIST-HIP","0.90 / 0.85"]]]}]],
 ["Cancer and tobacco",[
 "India: men {mouth, lung}; women {BREAST, cervix}. Half come late. Registries: population-based (true incidence) and hospital-based. {Seven to eight warning signs: CAUTION}.",
