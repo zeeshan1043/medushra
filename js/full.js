@@ -160,5 +160,11 @@ var FCHK=[
 ["resp-cm","UPDATED: the 2026 goal for measles and rubella will be missed (WHO, November 2026)","https://daijiworld.com/news/newsDisplay?newsID=1336502"],
 ["hiv-cm","ADDED: phase 6 of the AIDS programme, 2026 to 2031","https://cmeindia.in/hiv-in-2026-what-every-physician-in-india-needs-to-know/"],
 ["sexual-fm","Exception for marriage in BNS 63: Supreme Court hearing listed for December 2026, no judgment found","https://lawbeat.in/top-stories/marital-rape-exception-under-section-63-bns-supreme-court-to-hear-challenge-in-december-1653175"],
-["vector-cm","Kala-azar: line reached in all 633 blocks in 2023, WHO validation still being sought: correct as written","https://borgenproject.org/kala-azar-in-india/"]];
+["vector-cm","Kala-azar: line reached in all 633 blocks in 2023, WHO validation still being sought: correct as written","https://borgenproject.org/kala-azar-in-india/"],
+["nms","CORRECTED: how often neuroleptic malignant syndrome occurs (the old line was muddled)","https://psychiatryonline.org/doi/10.1176/ps.49.9.1163"],
+["mood-ps","CORRECTED: when to dialyse in lithium poisoning (EXTRIP)","https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"],
+["airway-as","UPDATED: Difficult Airway Society 2025: video laryngoscope first, midline vertical cut for the emergency neck airway","https://pubmed.ncbi.nlm.nih.gov/41339170"],
+["leprosy","Prevalence in India 0.57 per 10,000 (2025): correct as written","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025105657201.pdf"],
+["sleep-ps","Oveporexton for narcolepsy type 1, USA, August 2026: correct as written","https://www.ajmc.com/view/fda-approves-first-orexin-agonist-narcolepsy-type-1"],
+["child-ps","Centanafadine for ADHD, USA, July 2026: correct as written","https://www.psychiatrictimes.com/view/fda-approves-centanafadine-for-adhd-in-children-adolescents-and-adults"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
