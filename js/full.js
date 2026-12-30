@@ -147,5 +147,9 @@ var FCHK=[
 ["pe-med","Classes A to E read against the 2026 AHA/ACC guideline: correct as written","https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know"],
 ["ckd-med","Iron and haemoglobin limits read against KDIGO 2026: correct as written","https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-Anemia-Guideline-Central-Illustration-1-Hemodialysis.pdf"],
 ["copd-med","Group E after one flare read against GOLD 2026: correct as written","https://www.pharmacy.umn.edu/optimizing-copd-care-updates-2026-gold-report"],
-["lipid","Muscle aches on statins: over 90% not caused by the drug in blind trials","https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583"]];
+["lipid","Muscle aches on statins: over 90% not caused by the drug in blind trials","https://pmc.ncbi.nlm.nih.gov/articles/PMC7613583"],
+["stomach-sx","CORRECTED: body mass index limits for obesity surgery in Asians (27.5 or more, 2022 ASMBS/IFSO)","https://pubmed.ncbi.nlm.nih.gov/36336720/"],
+["append","CORRECTED: antibiotics after surgery for a burst appendix, 2 to 3 days (WSES 2025)","https://jamanetwork.com/journals/jamasurgery/fullarticle/2844195"],
+["splint-or","CORRECTED: risk of amputation on the other leg in diabetes is about 1 in 5 in 5 years, not half","https://pubmed.ncbi.nlm.nih.gov/34112651/"],
+["upper-or","Scaphoid waist fracture moved 2 mm or less: plaster first (SWIFFT, 1 and 5 years): correct as written","https://pubmed.ncbi.nlm.nih.gov/32771106/"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

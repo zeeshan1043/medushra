@@ -247,7 +247,7 @@ FULL["stomach-sx"]={n:[
 {r:[["T1a, small, well: ESD","Japan"],["Low third: SUBTOTAL; upper, diffuse: TOTAL","5 cm edge; D2 nodes (16+)"],["T2+ or N+","FLOT + DURVALUMAB, surgery, again (MATTERHORN)"],["MSI-high","Immunotherapy first"],["Late: HER2 TRASTUZUMAB (+ pembrolizumab); CLDN18.2 ZOLBETUXIMAB; NIVOLUMAB","Stent, bypass"],["CDH1 carrier","Total at 20 to 30"]]},
 "{Lymphoma MALT}: cure H. pylori (80%; not t(11;18)). {GIST}: KIT; wedge, no nodes; over 5 (10) cm or mitoses: {IMATINIB 3 years}. {NET}: 1 low acid, 2 MEN, 3 alone (bad). {Menetrier}: big folds, protein loss."]],
 ["Obesity surgery",[
-{t:[["BMI","West (2022)","Asian"],[["Surgery advised","35+","27.5+ with diabetes; 32.5+ others (India: 35, or 30 to 32.5 with disease)"],["Think","30 to 35 with disease","27.5 to 32.5"]]]},
+{t:[["BMI","West (2022)","Asian"],[["Surgery advised","35+","27.5+"],["Think","30 to 35 with disease","Older Asian limits, still asked: 32.5 with disease, 37.5 without"]]]},
 {t:[["Operation","How","Loss","Mind"],[["SLEEVE (most done)","80% of stomach off; ghrelin","60%","REFLUX, leak at the top"],["ROUX-Y bypass","30 mL pouch","70%; best for diabetes, reflux","INTERNAL HERNIA, ulcer, dumping"],["ONE-JOIN bypass","","70+","Bile"],["DUODENAL switch","","80","Protein, vitamins"]]]},
 "For life: {B12, iron, calcium citrate, D, thiamine}. Vomits weeks: {THIAMINE before glucose}. No pregnancy 12 to 18 months. Tirzepatide: 20% loss, comes back when stopped."]],
 ["Twist, bezoar, foreign bodies",[

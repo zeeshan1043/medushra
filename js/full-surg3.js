@@ -43,7 +43,7 @@ FULL["append"]={n:[
 "{Ultrasound first in child, pregnant, thin}: over {6 mm}, will not press flat, no movement. {CT best (95%)}: low dose; appendicolith, fat haze. Pregnant, unsure: {MRI}.",
 "Looks like it: {mesenteric nodes} (child, cold), {ovary, ectopic, PID}, Crohn, TB, {Meckel}, right ureter stone, {caecal cancer over 40}, typhoid, right lung base."]],
 ["Treat (WSES 2025)",[
-{t:[["State","Do"],[["SIMPLE","KEYHOLE removal, within 24 h is safe; ONE dose of antibiotic"],["Simple, NO faecolith on CT, wishes","ANTIBIOTIC alone (30 to 40% need surgery in 5 years); not in pregnancy, mostly not in the old"],["HOLE, pus","Surgery; antibiotics 2 to 5 days"],["ABSCESS","Drain + antibiotic, or keyhole by skilled"],["MASS (day 3 to 5), well","OCHSNER-SHERREN: drip, antibiotic, mark the edge"]]]},
+{t:[["State","Do"],[["SIMPLE","KEYHOLE removal, within 24 h is safe; ONE dose of antibiotic"],["Simple, NO faecolith on CT, wishes","ANTIBIOTIC alone (30 to 40% need surgery in 5 years); not in pregnancy, mostly not in the old"],["HOLE, pus","Surgery; antibiotics 2 to 3 days once clean"],["ABSCESS","Drain + antibiotic, or keyhole by skilled"],["MASS (day 3 to 5), well","OCHSNER-SHERREN: drip, antibiotic, mark the edge"]]]},
 "Stop waiting if: pulse up, pain up, mass up, fever. {After a mass over 40: scope + CT} (cancer in 3 to 17%). Routine removal later: not for all.",
 "Normal appendix, pain fits: take it out; look 60 cm for {Meckel}, ovaries. Base black: caecal cuff."]],
 ["Special",[
