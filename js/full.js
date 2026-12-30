@@ -89,5 +89,14 @@ var FCHK=[
 ["cervix-og","INTERLACE: short chemotherapy before chemoradiation","https://pubmed.ncbi.nlm.nih.gov/39419054/"],
 ["endoca-og","FIGO 2023 stages and gene groups","https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588"],
 ["infect-og","CMV: valaciclovir 8 g a day after early first infection (European group 2024)","https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10999471/"],
-["preterm-og","WHO 2022: steroids before 34 weeks when birth is likely","https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658"]];
+["preterm-og","WHO 2022: steroids before 34 weeks when birth is likely","https://pmc.ncbi.nlm.nih.gov/articles/PMC9681658"],
+["demog-cm","Census 2027: reference moment 1 March 2027, digital, castes counted","https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"],
+["nutri-cm","NFHS-6 (2023 to 24): stunting 29.3%, births in institutions 90.6%","https://currentaffairspulse.com/important-current-affairs/nfhs-6-2023-24"],
+["mch-cm","SRS 2024: infant mortality 24, under-5 28, fertility 1.9","https://nhm.tn.gov.in/wp-content/uploads/2026/Key_Statistics/SRS/SRS_STAT_2024.pdf"],
+["vacc-cm","India vaccine programme and the 2026 additions","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026317827201.pdf"],
+["tb-cm","WHO TB report, November 2026: India","https://www.drishtiias.com/daily-updates/daily-news-analysis/who-global-tuberculosis-report-2026"],
+["hiv-cm","HIV figures and 95-95-95, November 2026","https://www.newsmobile.in/health/95-95-95-in-sight-how-india-is-advancing-its-fight-against-hiv/"],
+["water-cm","Solid Waste Management Rules 2026: four bins","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246814"],
+["occup-cm","ESI pay limit kept at Rs 21,000 under the new Code, November 2026","https://www.corplawupdates.in/updates/esi-wage-ceiling-21000-code-social-security-2026"],
+["vector-cm","Malaria and kala-azar progress","https://risingkashmir.com/health/malaria-kala-azar-show-sharp-decline-in-india-report-12416937"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);
