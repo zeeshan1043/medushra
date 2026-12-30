@@ -151,5 +151,9 @@ var FCHK=[
 ["stomach-sx","CORRECTED: body mass index limits for obesity surgery in Asians (27.5 or more, 2022 ASMBS/IFSO)","https://pubmed.ncbi.nlm.nih.gov/36336720/"],
 ["append","CORRECTED: antibiotics after surgery for a burst appendix, 2 to 3 days (WSES 2025)","https://jamanetwork.com/journals/jamasurgery/fullarticle/2844195"],
 ["splint-or","CORRECTED: risk of amputation on the other leg in diabetes is about 1 in 5 in 5 years, not half","https://pubmed.ncbi.nlm.nih.gov/34112651/"],
-["upper-or","Scaphoid waist fracture moved 2 mm or less: plaster first (SWIFFT, 1 and 5 years): correct as written","https://pubmed.ncbi.nlm.nih.gov/32771106/"]];
+["upper-or","Scaphoid waist fracture moved 2 mm or less: plaster first (SWIFFT, 1 and 5 years): correct as written","https://pubmed.ncbi.nlm.nih.gov/32771106/"],
+["renal-pe","CORRECTED: urine infection in children now follows the Indian guideline of 2023 (ultrasound for all; MCUG and DMSA only for some; lower culture counts)","https://indianjnephrol.org/management-of-urinary-tract-infections-and-vesicoureteric-reflux-key-updates-from-revised-indian-society-of-pediatric-nephrology-guidelines-2023/"],
+["resp-pe","UPDATED: oxygen in an asthma attack: start under 92%, upper limit 95% (GINA 2026)","https://www.guidelinecentral.com/insights/may-2026-gina-asthma-guideline-spotlight/"],
+["infect-og","CLEARER: two drugs for a high-risk baby: 12 weeks if breastfed, 6 if not (NACO 2021)","https://naco.mohfw.gov.in/files/National_Guidelines_for_HIV_Care_and_Treatment%202021.pdf"],
+["emerg-pe","Infant compressions and choking steps read against the 2025 AHA/AAP guideline: correct as written","https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support"]];
 if(typeof CHANGES!=='undefined')for(const x of FCHK)CHANGES.push(x);

@@ -295,7 +295,7 @@ FULL["hiv"]={n:[
 {t:[["Infection","Start ART after"],[["TB","2 weeks (up to 8 if CD4 over 50)"],["TB meningitis","4 to 8 weeks"],["CRYPTOCOCCUS","4 to 6 weeks"],["PCP, others","2 weeks"]]]},
 "{IRIS}: worse 2 to 12 weeks after ART as immunity returns: go on, NSAID or prednisolone. Prednisolone in the first month prevents TB-IRIS if CD4 is 100 or less."]],
 ["After and before contact",[
-{t:[["","What"],[["Needle risk","HIV 0.3%, HCV 1.8 (0.2 in new data), HBV up to 30"],["PEP","TLD within 2 h, up to 72 h; 28 DAYS; test 0, 6, 12 weeks (India 3 and 6 months)"],["PrEP","TDF + FTC or 3TC daily; CABOTEGRAVIR every 2 months; LENACAPAVIR every 6 months (WHO, 2025)"],["MOTHER","TLD for life; baby NEVIRAPINE 6 weeks (+ zidovudine if high risk, 12 weeks); breastfeed with ART; test at 6 weeks, 6, 12, 18 months"]]]},
+{t:[["","What"],[["Needle risk","HIV 0.3%, HCV 1.8 (0.2 in new data), HBV up to 30"],["PEP","TLD within 2 h, up to 72 h; 28 DAYS; test 0, 6, 12 weeks (India 3 and 6 months)"],["PrEP","TDF + FTC or 3TC daily; CABOTEGRAVIR every 2 months; LENACAPAVIR every 6 months (WHO, 2025)"],["MOTHER","TLD for life; baby NEVIRAPINE 6 weeks (high risk: + zidovudine, 12 weeks if breastfed); breastfeed with ART; test at 6 weeks, 6, 12, 18 months"]]]},
 {p:"In PURPOSE 1, no woman given lenacapavir every six months caught HIV. Daily tablets work as well on paper, but only in those who take them."}]],
 ["Case: worse after starting well",[
 "Man of 36, CD4 42, TB nodes on HRZE for 3 weeks, TLD (dolutegravir twice a day) for 2 weeks. Now fever, nodes twice the size, breathless.",

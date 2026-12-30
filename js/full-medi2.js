@@ -122,7 +122,7 @@ FULL["copd-med"]={n:[
 "{Cystic fibrosis}: CFTR F508del; sweat Cl {60}; {elexacaftor-tezacaftor-ivacaftor}. {Coughing blood over 200 mL/day}: bad side DOWN, tranexamic acid, CT, {bronchial artery embolism}."]],
 ["Asthma in adults, in one table",[
 {t:[["","Moderate","SEVERE","LIFE at risk"],[["Peak flow","Over 50%","33 to 50%","Under 33%"],["Talk","Sentences","Words","None"],["RR; pulse","Under 25; under 110","25+; 110+","Slow, silent chest"],["SpO2","92+","92+","Under 92; CO2 NORMAL or high"]]]},
-"Oxygen to 93 to 95, salbutamol + ipratropium back to back, {steroid in the first hour}, {magnesium 2 g IV}; ICU. Tube: ketamine; slow rate (6 to 10), long breath out."]],
+"Oxygen if under 92%, to no more than 95, salbutamol + ipratropium back to back, {steroid in the first hour}, {magnesium 2 g IV}; ICU. Tube: ketamine; slow rate (6 to 10), long breath out."]],
 ["Case: quiet after oxygen",[
 "Man of 68, COPD, breathless 2 days. Ambulance gave 15 L by mask. Now sleepy, flapping hands, SpO2 100%. pH 7.22, PaCO2 92, HCO3 36.",
 {r:[["Too much oxygen","Do not pull it off: SpO2 will crash. Change to Venturi 24 to 28%, aim 88 to 92"],["HCO3 36","He lives with high CO2"],["pH 7.22","BiPAP now: 12/5, go up to 20/5"],["Salbutamol + ipratropium, prednisolone","Antibiotic: pus"],["Gas at 1 hour: pH 7.29, awake","Going well; 4 hours next"],["If pH falls or he sleeps","Tube: ask what he wanted beforehand"],["Before home","Alert card, inhaler technique, quit help, rehab in 4 weeks, home oxygen test after 6 to 8 weeks"]]},

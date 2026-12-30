@@ -12,9 +12,9 @@ FULL["renal-pe"]={n:[
 "{Dark urine, puffy, BP}: fits from pressure ({PRES}). ASO (throat), anti-DNase B (skin); {C3 low, back to normal by 6 to 8 weeks: if not, biopsy (C3 disease)}. Water limit, {FUROSEMIDE}, nifedipine 0.25 mg/kg or labetalol; penicillin only to clear the germ; no steroid. 95% get well; trace blood to 1 to 2 years.",
 {t:[["Blood in urine","Clue"],[["IgA disease","WITH the cold, same day, again and again; C3 normal"],["ALPORT","Boy, deaf, lens cone; family dialysis"],["THIN membrane","Family, never ill"],["CALCIUM in urine","Ratio over 0.2"],["HSP; HUS","Rash; pale, no platelets"],["Wilms","Lump"]]]}]],
 ["Urine infection and reflux",[
-"Fever {with no source} under 2: test the urine. Clean sample: {catheter} (over 50,000), needle above pubis (any), midstream (100,000). Bag: only if negative. {E. coli 80 to 90%}.",
+"Fever {with no source} under 2: test the urine. Clean sample: {catheter} (10,000 or more), needle above pubis (1,000 or more), midstream (10,000 to 100,000): Indian guideline 2023. Older books, still asked: catheter 50,000, midstream 100,000. Bag: only if negative. {E. coli 80 to 90%}.",
 {t:[["Who","Do"],[["Under 3 months, ill, vomits","CEFTRIAXONE 50 to 75 mg/kg IV, 10 to 14 days"],["Others with fever","CEFIXIME 8 to 10 mg/kg/day or co-amoxiclav, 7 to 10 days"],["Bladder only","3 to 5 days"]]]},
-{t:[["After the first (Indian plan)","Test"],[["Under 1 year","ULTRASOUND, DMSA; MCUG if scan or DMSA is odd (or odd germ)"],["1 to 5","ULTRASOUND + DMSA"],["Over 5","ULTRASOUND"]]]},
+{t:[["After a urine infection (India, 2023)","Test"],[["EVERY child","ULTRASOUND"],["MCUG, 2 to 3 weeks after treatment","ONLY if the ultrasound is odd, infection returns, or under 2 years with a germ other than E. coli"],["DMSA, 4 to 6 months later","ONLY if infection returns or reflux is high grade; never in the acute phase"],["Old plan (2011), may be asked","Under 1: all three; 1 to 5: ultrasound + DMSA; over 5: ultrasound"]]]},
 "{Reflux} 1 to 2 go; 3 to 5: cotrimoxazole 1 to 2 mg/kg (trimethoprim) or nitrofurantoin at night; surgery for repeat infection. Treat {CONSTIPATION}; empty often. Scars: BP, kidney failure. {MCUG}: valves, reflux; {DMSA}: scars (after 4 to 6 months); {MAG3/DTPA}: block."]],
 ["Kidney failing, and tubes",[
 {t:[["Trouble","Clue"],[["ACUTE injury","Loose stool, sepsis; potassium: calcium gluconate 0.5 mL/kg, salbutamol, insulin + glucose; dialysis"],["CHRONIC","Short, pale, bones; boys: DYSPLASIA, VALVES; girls: reflux. EPO, calcitriol, GH; transplant"],["RTA 1 (distal)","Stones, urine pH OVER 5.5, K low"],["RTA 2 / FANCONI","Sugar, phosphate, amino acids in urine: cystinosis (crystals in the eye)"],["RTA 4","K HIGH"],["BARTTER / GITELMAN","Acts like furosemide / thiazide: K low, alkali; BP normal"],["Nephrogenic DI","Boy, thirsty, Na high"]]]},
@@ -28,7 +28,7 @@ q:[
 ["Dark urine 10 days after sore throat, C3 low. At 10 weeks C3 still low","Biopsy","Wait a year","Penicillin","Steroid","C3 glomerulopathy."],
 ["Cola urine on day 1 of a cold, third time, C3 normal","IgA nephropathy","Post-strep","Alport","HUS","Synpharyngitic."],
 ["Commonest germ in peritonitis of nephrotic syndrome","Pneumococcus","E. coli","Staph","Klebsiella","Then gram negatives."],
-["8-month boy, first febrile urine infection. Scan first","Ultrasound","CT","MAG3","None","Then DMSA."],
+["8-month boy, first febrile urine infection. Scan first","Ultrasound","CT","MAG3","None","Others only if it is odd or infection returns."],
 ["Best scan for kidney scars","DMSA","DTPA","Ultrasound","MCUG","After 4 to 6 months."],
 ["eGFR: 120 cm, creatinine 1.0","50","100","25","75","0.413 x 120."],
 ["Steroid resistant is said after","6 weeks of daily steroid","2 weeks of daily steroid","12 weeks","6 months","Then biopsy."],

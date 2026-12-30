@@ -308,7 +308,7 @@ FULL["resp-pe"]={n:[
 "{Under 5}: call it asthma if: attacks of wheeze again and again, no other likely cause, and reply to treatment. {6 to 11}: test the breath too.",
 {t:[["Steps, 6 to 11 years (GINA 2026: no plain salbutamol alone)","Give"],[["1, 2","Low steroid with each relief dose, or low steroid daily (or budesonide-formoterol as needed)"],["3","Low steroid + LABA; or very low budesonide-formoterol daily + relief"],["4","Medium; refer"],["5","Biologic (omalizumab, mepolizumab, dupilumab)"]]]},
 {t:[["Spacer","Age"],[["+ MASK","Under 4"],["Mouthpiece","4 to 5+"],["Dry powder","6+"]]]},
-{r:[["ATTACK: cannot speak, SpO2 under 92, silent chest, drowsy","Severe"],["SALBUTAMOL 4 to 10 puffs by spacer each 20 min x 3 (or 2.5 mg, 5 mg if over 20 kg)","+ IPRATROPIUM 250 mcg if severe"],["PREDNISOLONE 1 to 2 mg/kg, 3 to 5 days","Most 40 mg (20 under 2 years, 30 to 5)"],["Oxygen to 94 to 98 (GINA: from 92)",""],["MAGNESIUM 40 to 50 mg/kg IV in 20 min (to 2 g)","Then ICU"]]},
+{r:[["ATTACK: cannot speak, SpO2 under 92, silent chest, drowsy","Severe"],["SALBUTAMOL 4 to 10 puffs by spacer each 20 min x 3 (or 2.5 mg, 5 mg if over 20 kg)","+ IPRATROPIUM 250 mcg if severe"],["PREDNISOLONE 1 to 2 mg/kg, 3 to 5 days","Most 40 mg (20 under 2 years, 30 to 5)"],["Oxygen if SpO2 is under 92: aim 92 to 95 (GINA 2026; older books 94 to 98)",""],["MAGNESIUM 40 to 50 mg/kg IV in 20 min (to 2 g)","Then ICU"]]},
 "Watch height once a year: low steroid costs about 1 cm in all."]],
 ["Case: 'asthma' for five weeks",[
 "Boy, 2 years, wheeze and cough for 5 weeks, three courses of nebuliser and syrup. Never wheezed before; no eczema. Right side quiet, wheeze there only. Film read as 'normal'. SpO2 95%.",
