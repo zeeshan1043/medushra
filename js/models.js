@@ -82,8 +82,8 @@ nephron:{n:'The nephron',s:'From filter to collecting duct',dir:[0,.05,1],t:['di
  'Efferent arteriole':'Narrowed by angiotensin II. ACE inhibitors widen it.',
  'Proximal convoluted tubule':'Takes back about two-thirds of sodium and water, and nearly all glucose. SGLT2 inhibitors and acetazolamide act here.',
  'Descending limb of Henle':'Lets water out, not salt.',
- 'Ascending limb of Henle':'Lets salt out, not water. Loop diuretics block its Na-K-2Cl pump.',
- 'Distal convoluted tubule':'Thiazides block its Na-Cl pump. Parathyroid hormone saves calcium here.',
+ 'Ascending limb of Henle':'Lets salt out, not water. Loop diuretics block its Na-K-2Cl carrier.',
+ 'Distal convoluted tubule':'Thiazides block its Na-Cl carrier. Parathyroid hormone saves calcium here.',
  'Collecting duct':'Aldosterone acts on principal cells. ADH puts in aquaporin 2.',
  'Vasa recta':'Slow blood flow that keeps the medulla salty.'}},
 dna:{n:'DNA',s:'Two strands and four bases',dir:[1,.1,.3],t:['genetic-path','dna-bc','rna-bc','nucleo-bc','genetic-pe','tools-bc','oncogenes','gsd'],p:{

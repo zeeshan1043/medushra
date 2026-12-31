@@ -769,7 +769,7 @@ tsec(){const L=S.get('live'),u=L.qs.slice(L.sec*L.sz,(L.sec+1)*L.sz).filter(x=>x
 tfix(v){const r=S.get(v),k=r.qs.filter(x=>x.a!==0).map(x=>x.k);if(!k.length)return startQ(mixQ(10));const have=new Set(r.qs.map(x=>x.k)),x=[...new Set(k.map(y=>getQ(y).tp))].flatMap(t=>TOPIC[t].qs.map((_,i)=>t+':'+i)).filter(y=>!have.has(y));startQ([...shuf(k),...shuf(x)].slice(0,40))},
 tpick:v=>live(L=>{const x=L.qs[L.i];if(x.a!=null&&x.a!==+v)(x.ch=x.ch||[]).push(x.a);x.a=+v}),tsure:v=>live(L=>{const x=L.qs[L.i];x.cf=x.cf===+v?null:+v}),tclear:()=>live(L=>{L.qs[L.i].a=null;L.qs[L.i].cf=null}),tmark:()=>live(L=>{L.qs[L.i].m=!L.qs[L.i].m}),tmove:v=>live(L=>{stamp(L);const z=L.sz||L.qs.length,b=(L.sec||0)*z;L.i=Math.max(b,Math.min(Math.min(L.qs.length,b+z)-1,L.i+ +v))}),tgo:v=>live(L=>{stamp(L);L.i=+v}),
 tsub(){const L=S.get('live'),u=L.qs.filter(x=>x.a==null).length;ask('Submit this test?',u?`${pl(u,'question')} unanswered. You cannot change answers after this.`:'You cannot change answers after this.','Submit',finish)},
-wipe(){ask('Erase all progress?','Every review, note, card, palace, test and chat is deleted. This cannot be undone.','Erase everything',()=>{S.list('').forEach(d=>S.del(d._id));ses=null;ui={};go('home')})}
+wipe(){ask('Erase all progress?','Every review, note, card, palace and test is deleted. This cannot be undone.','Erase everything',()=>{S.list('').forEach(d=>S.del(d._id));ses=null;ui={};go('home')})}
 };
 
 /* ---------- shell ---------- */
